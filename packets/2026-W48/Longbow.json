@@ -1,0 +1,142 @@
+{
+  "packet_version": "v1-draft",
+  "status": "DRAFT - reviewed by the member before posting; no names, dollar amounts or account numbers",
+  "member": {
+    "call_sign": "Longbow",
+    "flags": [
+      "KS",
+      "ICT"
+    ],
+    "member_tier": "paid",
+    "closed_week": true,
+    "ce": {
+      "CE1": {
+        "status": "W",
+        "impact": null
+      },
+      "CE2": {
+        "status": "W",
+        "impact": null
+      },
+      "CE3": {
+        "status": "W",
+        "impact": null
+      },
+      "CE4": {
+        "status": "N",
+        "impact": null
+      },
+      "CE5": {
+        "status": "N",
+        "impact": null
+      },
+      "reviewed_by": null
+    },
+    "governments_counted": 2,
+    "budget_order": [
+      "Federal",
+      "State",
+      "Local",
+      "Family"
+    ]
+  },
+  "week": {
+    "iso_week": "2026-W48",
+    "close_week": {
+      "start": "2026-11-22",
+      "end": "2026-11-28",
+      "timezone": "America/Chicago"
+    },
+    "spending_share_by_group": {
+      "_label": "[C] share of closed POSTED card/bank/HSA spending; 5 pending rows (including one large furniture purchase) are left out until they post; categories [S] from Longbow 2026-11-28; rounding may not sum to 100",
+      "Family & Personal": 30.5,
+      "Transportation": 13.4,
+      "Food": 12.6,
+      "Giving": 11.3,
+      "Housing": 9.3,
+      "Subscriptions & Fun": 8.1,
+      "LLC paid personally": 5.1,
+      "Health": 4.4,
+      "Insurance & Legal": 3.4,
+      "Taxes & Government Fees (voluntary: lottery)": 1.9
+    },
+    "tax_per_100": {
+      "purchase_basis": {
+        "_label": "per $100 of closed posted spending; only receipt-backed tax lines counted",
+        "federal": null,
+        "state": null,
+        "county": null,
+        "city": null,
+        "school": null,
+        "sales_tax_unsplit": null,
+        "voluntary_tax_lottery": 1.93,
+        "_notes": "No receipt-backed sales tax line on a POSTED row this week [?]: the one itemized tax line (furniture, 7.50% on goods plus delivery [C]) is still pending. Sales tax split by level UNVERIFIED. Fuel excise embedded and unitemized [?]. Lottery [V] from the bank app."
+      },
+      "payroll_basis": {
+        "_label": "no pay date in week 48",
+        "federal_income": null,
+        "federal_social_security": null,
+        "federal_medicare": null,
+        "federal_total": null,
+        "state_income": null,
+        "county": null,
+        "city": null,
+        "school": null
+      }
+    },
+    "trail_depth": {
+      "sales_tax": "T1 (receipt on file, pending)",
+      "fuel_excise_federal_and_state": "T0 (paid, amount not itemized)",
+      "federal_income_withholding": "none this week (no pay date)",
+      "social_security_and_medicare_withholding": "none this week",
+      "kansas_income_withholding": "none this week",
+      "voluntary_tax_lottery": "T1"
+    },
+    "smoke_tests": {
+      "posted_totals_tie_to_plaid": "PASS for checking: bank app balance equals the export plus one row not yet synced (a lottery purchase) [C]. Cards and savings: balances from bank and card sites recorded [V]; card opening balances not tied out this week.",
+      "no_double_counts": "PASS - own-account transfers (savings to checking, a brokerage deposit) and card payments are linked pairs and excluded from spending; one card-side duplicate (a pending copy of a posted meal) removed from the week",
+      "every_tax_line_split_or_flagged": "PASS - the one receipt tax line is flagged UNVERIFIED for split",
+      "pending_out_of_closed_total": "PASS - 5 pending rows excluded from the shares",
+      "net_pay_ties_to_deposits": "N/A - no pay date this week"
+    },
+    "late_items_count": 2,
+    "pending_count": 5,
+    "letters_planned": 0
+  },
+  "quality": {
+    "data_as_of": {
+      "plaid_via_chatgpt": "exports retrieved 2026-11-28 (bank, two cards, savings, line of credit); a card export refreshed 2026-11-28 evening [V]",
+      "bank_app_screens": "Bank and card apps 2026-11-28 17:17-20:10 CST [V]",
+      "card_statements": "Store cards checked on the issuer site 2026-11-28 20:05 CST [V]",
+      "hsa": "HSA export as of 2026-11-28 [V]",
+      "receipts": "furniture order (11/27), grocery (11/28), two meal/coffee receipts matched",
+      "ledger": "private receipts-log ledger updated by pull request, open for review"
+    },
+    "telemetry_gaps": [
+      "Store cards and the HSA are not linked to Plaid; they come from site screenshots and exports",
+      "A new installment loan is approved but not funded; no balance yet",
+      "Four rows seen only in bank-app screenshots will arrive with the next export",
+      "The ledger import script does not read the new export columns; rows were mapped by hand this week",
+      "Most card/bank purchases have no receipt, so their sales tax is unknown",
+      "Sales tax split by government level not verified against official rates"
+    ],
+    "open_questions_count": 0,
+    "bbt_idea": "Before calling any bill due, check the bank history for a payment after the statement date (this week a paid-off card was almost paid twice).",
+    "ai_used": {
+      "_label": "[S] AIs that helped with this close; shared so every member sees how the work was done",
+      "tools": [
+        {
+          "service": "Claude",
+          "model": "Opus 5.5",
+          "role": "close-out, tagging, balances, Main deck, spending plan, packet"
+        },
+        {
+          "service": "ChatGPT",
+          "model": null,
+          "role": "Plaid exports and the ledger pull request (model not recorded)"
+        }
+      ]
+    }
+  },
+  "notice": "© Lean Office Pro LLC — format is LLC intellectual property until the license plan is settled."
+}
