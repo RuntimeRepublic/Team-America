@@ -1,0 +1,90 @@
+name: Onboard progress
+
+# Saves a member's onboarding progress so any AI can pick up where they left off.
+# The member comments "STEP 7 done" on their ONBOARD issue (open or closed).
+# This bot ticks steps 1 through 7 in members/<login>.md and replies with the next step.
+# It writes only that one file, and only for the member named in the issue title
+# (or when an admin posts the comment).
+
+on:
+  issue_comment:
+    types: [created]
+
+permissions:
+  contents: write
+  issues: write
+
+jobs:
+  progress:
+    name: Save onboarding step
+    if: >-
+      github.event.issue.pull_request == null
+      && startsWith(github.event.issue.title, 'ONBOARD:')
+    runs-on: ubuntu-latest
+    concurrency: onboard-progress-${{ github.event.issue.number }}
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Tick the step
+        uses: actions/github-script@v7
+        with:
+          script: |
+            const logic = require(`${process.env.GITHUB_WORKSPACE}/.github/onboarding/logic.js`);
+            const owner = context.repo.owner;
+            const repo = context.repo.repo;
+            const issueNumber = context.payload.issue.number;
+            const comment = context.payload.comment;
+
+            if (logic.isBot(comment.user)) return;
+            const step = logic.parseStepDone(comment.body);
+            if (!step) return;
+
+            const login = logic.loginFromTitle(context.payload.issue.title);
+            if (!login) return;
+
+            const commenter = comment.user.login;
+            let allowed = commenter.toLowerCase() === login.toLowerCase();
+            if (!allowed) {
+              try {
+                const perm = await github.rest.repos.getCollaboratorPermissionLevel({ owner, repo, username: commenter });
+                allowed = ['admin', 'maintain'].includes(perm.data.permission);
+              } catch (error) {
+                allowed = false;
+              }
+            }
+            if (!allowed) return;
+
+            const path = `members/${login}.md`;
+            let file;
+            try {
+              file = await github.rest.repos.getContent({ owner, repo, path, ref: 'main' });
+            } catch (error) {
+              if (logic.httpStatus(error) !== 404) throw error;
+              await github.rest.issues.createComment({
+                owner, repo, issue_number: issueNumber,
+                body: `No member file for ${login} yet. Finish Step 4 (the Join form) first: https://github.com/RuntimeRepublic/Team-America/issues/new?template=join.yml`
+              });
+              return;
+            }
+
+            const before = logic.decodeGithubContent(file.data);
+            const after = logic.markThrough(before, step);
+            if (after !== before) {
+              await github.rest.repos.createOrUpdateFileContents({
+                owner, repo, path,
+                message: `Onboarding progress: ${login} step ${step} done`,
+                content: Buffer.from(after, 'utf8').toString('base64'),
+                sha: file.data.sha,
+                branch: 'main'
+              });
+            }
+
+            const next = logic.nextStep(after);
+            const nextText = next
+              ? `Next: Step ${next.step} (${next.label}). Ask your AI to continue.`
+              : 'All 8 steps are done. Welcome to Team America!';
+            await github.rest.issues.createComment({
+              owner, repo, issue_number: issueNumber,
+              body: `Saved: ${login} finished Step ${step}. ${nextText}\nProgress: https://github.com/RuntimeRepublic/Team-America/blob/main/${path}`
+            });

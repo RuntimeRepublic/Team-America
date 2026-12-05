@@ -68,6 +68,28 @@ function parseListMe(body) {
   return /(?:^|\n)-\s+\[[xX]\]\s+OK to list my GitHub username in MEMBERS\.md\./.test(normalize(body));
 }
 
+const PROGRESS_HEADING = '## Onboarding progress';
+
+const STEPS = [
+  'Read what Team America is',
+  'Signed in to GitHub',
+  'Found ONBOARD issue',
+  'Join form done',
+  'Check word posted',
+  'ACK received',
+  'Invite accepted',
+  'Master plan started'
+];
+
+function progressSection(doneThrough = 0) {
+  const lines = [PROGRESS_HEADING, ''];
+  STEPS.forEach((label, index) => {
+    const step = index + 1;
+    lines.push(`- [${step <= doneThrough ? 'x' : ' '}] ${step}. ${label}`);
+  });
+  return lines.join('\n');
+}
+
 function memberFile({ login, joined, ai, issueNumber }) {
   return [
     `# ${login}`,
@@ -76,8 +98,35 @@ function memberFile({ login, joined, ai, issueNumber }) {
     `Joined: ${joined}`,
     `AI: ${ai}`,
     `Onboarding issue: #${issueNumber}`,
+    '',
+    progressSection(4),
     ''
   ].join('\n');
+}
+
+function parseStepDone(commentBody) {
+  const match = normalize(commentBody).trim().match(/^STEP\s+([1-8])\s+done\b/i);
+  return match ? Number(match[1]) : null;
+}
+
+function loginFromTitle(title) {
+  const match = (title || '').match(/^ONBOARD:\s*([A-Za-z0-9-]+)\s*$/);
+  return match && validLogin(match[1]) ? match[1] : null;
+}
+
+function markThrough(markdown, step) {
+  let text = normalize(markdown);
+  if (!text.includes(PROGRESS_HEADING)) {
+    text = `${text.replace(/\s*$/, '')}\n\n${progressSection(0)}\n`;
+  }
+  return text.replace(/^- \[([ xX])\] ([1-8])\. (.*)$/gm, (line, mark, num, label) => {
+    return Number(num) <= step ? `- [x] ${num}. ${label}` : line;
+  });
+}
+
+function nextStep(markdown) {
+  const match = normalize(markdown).match(/^- \[ \] ([1-8])\. (.*)$/m);
+  return match ? { step: Number(match[1]), label: match[2] } : null;
 }
 
 function sameIssueMember(existing, issueNumber) {
@@ -185,6 +234,12 @@ module.exports = {
   isBot,
   judgeComment,
   memberFile,
+  markThrough,
+  nextStep,
+  loginFromTitle,
+  parseStepDone,
+  progressSection,
+  STEPS,
   parseAi,
   parseListMe,
   readCheckWord,
