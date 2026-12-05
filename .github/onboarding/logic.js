@@ -17,19 +17,11 @@ const ADMIN_INVITE_COMMENT = 'An admin will send the invite.';
 const INVALID_LOGIN_COMMENT = 'This GitHub login cannot be used for a member file. An admin will look at this issue.';
 
 const FALLBACK_WELCOME = [
-  'Welcome. Follow these steps to finish joining.',
+  'Welcome. Your AI will lead you through the rest, one step at a time.',
   '',
-  "1. Make sure you're signed in to GitHub.",
-  '2. Open your AI (Claude recommended; free is fine) and paste this prompt:',
+  'Open your AI (Claude, ChatGPT or Grok; free is fine) and paste this one line:',
   '',
-  'Read these three files:',
-  'https://raw.githubusercontent.com/RuntimeRepublic/Team-America/main/README.md',
-  'https://raw.githubusercontent.com/RuntimeRepublic/Team-America/main/DATA-RULES.md',
-  'https://raw.githubusercontent.com/RuntimeRepublic/Team-America/main/ONBOARDING.md',
-  'In 3 bullet points, tell me what this team does and what I must never put in the repo. Then tell me the smoke test check word from ONBOARDING.md.',
-  '',
-  '3. On your ONBOARD: issue, comment exactly: onboarded <check word>',
-  '4. Accept the invite GitHub emails you (or open https://github.com/RuntimeRepublic/Team-America/invitations).',
+  'Read https://raw.githubusercontent.com/RuntimeRepublic/Team-America/main/ONBOARDING.md and follow the AI Guide in it. Lead me one step at a time.',
   ''
 ].join('\n');
 
