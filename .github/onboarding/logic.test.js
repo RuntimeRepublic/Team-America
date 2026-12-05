@@ -51,7 +51,7 @@ test('form answers keep only the AI choice and the list-me checkbox', () => {
 test('member file is the public record and nothing else', () => {
   assert.equal(
     logic.memberFile({ login: 'octocat', joined: '2026-11-20', ai: 'Grok', issueNumber: 12 }),
-    '# octocat\n\nRole: Member\nJoined: 2026-11-20\nAI: Grok\nOnboarding issue: #12\n'
+    '# octocat\n\nRole: Member\nJoined: 2026-11-20\nAI: Grok\nOnboarding issue: #12\n\n' + logic.progressSection(4) + '\n'
   );
   const file = logic.memberFile({ login: 'octocat', joined: '2026-11-20', ai: 'Grok', issueNumber: 12 });
   assert.equal(logic.sameIssueMember(file, 12), true);
@@ -196,4 +196,24 @@ test('workflows do not print the check word or the token', () => {
   const verify = read('.github/workflows/onboard-verify.yml');
   assert.match(verify, /secrets\.ONBOARD_TOKEN/);
   assert.equal(verify.includes('secrets.GITHUB_TOKEN'), false);
+});
+
+test('progress: STEP comments tick boxes and the next step is found', () => {
+  assert.equal(logic.parseStepDone('STEP 7 done'), 7);
+  assert.equal(logic.parseStepDone('step 5 Done!'), 5);
+  assert.equal(logic.parseStepDone('I think STEP 7 done'), null);
+  assert.equal(logic.parseStepDone('STEP 9 done'), null);
+  assert.equal(logic.loginFromTitle('ONBOARD: FAIRTaxFrank'), 'FAIRTaxFrank');
+  assert.equal(logic.loginFromTitle('ONBOARD: '), null);
+  assert.equal(logic.loginFromTitle('LTR: something'), null);
+
+  const old = '# octocat\n\nRole: Member\n';
+  const added = logic.markThrough(old, 6);
+  assert.match(added, /- \[x\] 6\. ACK received/);
+  assert.match(added, /- \[ \] 7\. Invite accepted/);
+  assert.deepEqual(logic.nextStep(added), { step: 7, label: 'Invite accepted' });
+
+  const fresh = logic.memberFile({ login: 'octocat', joined: '2026-11-20', ai: 'Grok', issueNumber: 12 });
+  assert.deepEqual(logic.nextStep(fresh), { step: 5, label: 'Check word posted' });
+  assert.equal(logic.nextStep(logic.markThrough(fresh, 8)), null);
 });
