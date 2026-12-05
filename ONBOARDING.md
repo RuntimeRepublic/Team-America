@@ -40,6 +40,7 @@ Ask: "What is your GitHub username?" Choices: **type your username** / **I don't
   - If the file opens and has an "Onboarding progress" checklist: say "Welcome back", list the steps already checked, and continue at the first unchecked step.
   - If the file opens but has no checklist: they joined before progress tracking. Continue at Step 7.
   - If the file doesn't exist: go to Step 1.
+  - Test users: if the username starts with "test-", open https://raw.githubusercontent.com/RuntimeRepublic/Team-America/main/members/test/USERNAME.md instead. Test users get no invite at Step 7.
   - The file can take up to 5 minutes to show a new change. If something they just finished isn't checked yet, trust the member and move on.
 
 

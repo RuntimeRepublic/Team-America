@@ -44,7 +44,28 @@ jobs:
 
             if (logic.isBot(issue.user)) return;
 
-            const login = issue.user.login;
+            const testLogin = logic.parseTestLogin(issue.body || '');
+            if (testLogin) {
+              let isAdmin = false;
+              try {
+                const perm = await github.rest.repos.getCollaboratorPermissionLevel({ owner, repo, username: issue.user.login });
+                isAdmin = ['admin', 'maintain'].includes(perm.data.permission);
+              } catch (error) {
+                isAdmin = false;
+              }
+              if (!isAdmin) {
+                await github.rest.issues.createComment({
+                  owner, repo, issue_number: issueNumber,
+                  body: 'The Test login field is for admins only. Please open the Join form again and leave that field blank.'
+                });
+                await github.rest.issues.update({ owner, repo, issue_number: issueNumber, state: 'closed', state_reason: 'not_planned' });
+                return;
+              }
+              await ensureLabel('test', 'fbca04');
+              await github.rest.issues.addLabels({ owner, repo, issue_number: issueNumber, labels: ['test'] });
+            }
+
+            const login = testLogin || issue.user.login;
             if (!logic.validLogin(login)) {
               await github.rest.issues.createComment({
                 owner,
@@ -55,7 +76,7 @@ jobs:
               return;
             }
 
-            const memberPath = `members/${login}.md`;
+            const memberPath = logic.memberPathFor(login);
 
             async function readMemberFile() {
               try {
@@ -106,7 +127,7 @@ jobs:
                   owner,
                   repo,
                   path: memberPath,
-                  message: `Add members/${login}.md\n\nOnboarding issue #${issueNumber}`,
+                  message: `Add ${memberPath}\n\nOnboarding issue #${issueNumber}`,
                   content: Buffer.from(content, 'utf8').toString('base64'),
                   branch: 'main'
                 });

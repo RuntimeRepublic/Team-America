@@ -37,12 +37,13 @@ Steps: [letters/README.md](letters/README.md)
 | packets/ | Each member's weekly team packet (call signs only) |
 | data/group-counts.csv | Weekly team totals for the dashboard |
 | data/study/ | Study files each member reviewed and pushed by hand |
-| members/ | One file per member, written by the onboarding bot |
+| members/ | One file per member, written by the onboarding bot (members/test/ holds practice runs) |
 | letters/ | Open letters, one folder per card, member and office |
 | news/ | Team goals and team news (wins, findings, issues) |
 | DATA-RULES.md | What may and may not go in this repository |
 | MEMBERS.md | Members who said yes to being listed, and the team's admins |
 | ONBOARDING.md | How a new member joins |
+| ADMIN-TEST-MODE.md | How admins run a practice onboarding as a test member |
 | Work-Cards/ | Work card register for this repository |
 
 Government data this team uses: [Gov-US](https://github.com/RuntimeRepublic/Gov-US), [Gov-KS](https://github.com/RuntimeRepublic/Gov-KS), [Gov-KS-Sedgwick-County](https://github.com/RuntimeRepublic/Gov-KS-Sedgwick-County).

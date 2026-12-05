@@ -39,3 +39,9 @@ body:
       label: Members list
       options:
         - label: OK to list my GitHub username in MEMBERS.md.
+  - type: input
+    id: test_login
+    attributes:
+      label: Test login (admins only)
+      description: "Leave this blank. Admins only: type a test name like test-01 to run a practice onboarding. It writes to members/test/ and sends no invite."
+      placeholder: leave blank

@@ -129,6 +129,23 @@ function nextStep(markdown) {
   return match ? { step: Number(match[1]), label: match[2] } : null;
 }
 
+
+function parseTestLogin(body) {
+  const match = normalize(body).match(/^### Test login[^\n]*\n+([^\n]+)/m);
+  if (!match) return null;
+  const value = match[1].trim();
+  if (value === '_No response_') return null;
+  return isTestLogin(value) ? value.toLowerCase() : null;
+}
+
+function isTestLogin(login) {
+  return typeof login === 'string' && /^test-[a-z0-9](?:[a-z0-9-]{0,18}[a-z0-9])?$/i.test(login);
+}
+
+function memberPathFor(login) {
+  return isTestLogin(login) ? `members/test/${login.toLowerCase()}.md` : `members/${login}.md`;
+}
+
 function sameIssueMember(existing, issueNumber) {
   if (!/^\d+$/.test(String(issueNumber))) return false;
   return new RegExp(`^Onboarding issue: #${issueNumber}$`, 'm').test(normalize(existing));
@@ -234,6 +251,9 @@ module.exports = {
   isBot,
   judgeComment,
   memberFile,
+  memberPathFor,
+  isTestLogin,
+  parseTestLogin,
   markThrough,
   nextStep,
   loginFromTitle,

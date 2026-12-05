@@ -98,7 +98,10 @@ jobs:
               core.warning('Onboarding settings could not be read. An admin will be asked to send the invite.');
             }
 
-            const login = live.data.user.login;
+            const isTest = labels.some((label) => label.name === 'test');
+            const titleLogin = logic.loginFromTitle(live.data.title);
+            const login = isTest && logic.isTestLogin(titleLogin) ? titleLogin : live.data.user.login;
+            core.setOutput('test', isTest ? 'true' : 'false');
             if (!logic.validLogin(login)) {
               await github.rest.issues.createComment({
                 owner,
@@ -117,7 +120,7 @@ jobs:
               body: logic.ackLine({ login, teamName, teamLead, date })
             });
 
-            if (logic.parseListMe(live.data.body || '')) {
+            if (!isTest && logic.parseListMe(live.data.body || '')) {
               for (let attempt = 0; attempt < 2; attempt += 1) {
                 const members = await github.rest.repos.getContent({
                   owner,
@@ -148,7 +151,7 @@ jobs:
 
             core.setOutput('matched', 'true');
             core.setOutput('login', login);
-            if (logic.roleAllowed(role)) {
+            if (!isTest && logic.roleAllowed(role)) {
               core.setOutput('invite', 'true');
               core.setOutput('invite_role', role);
             }
@@ -182,6 +185,7 @@ jobs:
         uses: actions/github-script@v7
         env:
           INVITE_OUTCOME: ${{ steps.invite.outcome }}
+          TEST_MODE: ${{ steps.verify.outputs.test }}
         with:
           script: |
             const logic = require(`${process.env.GITHUB_WORKSPACE}/.github/onboarding/logic.js`);
@@ -198,7 +202,12 @@ jobs:
               }
             }
 
-            if (process.env.INVITE_OUTCOME !== 'success') {
+            if (process.env.TEST_MODE === 'true') {
+              await github.rest.issues.createComment({
+                owner, repo, issue_number: issueNumber,
+                body: 'Test mode: no invite sent and MEMBERS.md not changed. For Step 7, reply "I already have access".'
+              });
+            } else if (process.env.INVITE_OUTCOME !== 'success') {
               await ensureLabel('needs-admin', 'b60205');
               await github.rest.issues.addLabels({
                 owner,
