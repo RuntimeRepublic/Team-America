@@ -217,3 +217,16 @@ test('progress: STEP comments tick boxes and the next step is found', () => {
   assert.deepEqual(logic.nextStep(fresh), { step: 5, label: 'Check word posted' });
   assert.equal(logic.nextStep(logic.markThrough(fresh, 8)), null);
 });
+
+test('admin test mode: test logins and member paths', () => {
+  const body = '### AI\n\nGrok\n\n### Test login (admins only)\n\ntest-01\n';
+  assert.equal(logic.parseTestLogin(body), 'test-01');
+  assert.equal(logic.parseTestLogin('### Test login (admins only)\n\n_No response_\n'), null);
+  assert.equal(logic.parseTestLogin('### Test login (admins only)\n\nFAIRTaxFrank\n'), null);
+  assert.equal(logic.parseTestLogin('no field'), null);
+  assert.equal(logic.isTestLogin('test-grok-2'), true);
+  assert.equal(logic.isTestLogin('test-'), false);
+  assert.equal(logic.isTestLogin('octocat'), false);
+  assert.equal(logic.memberPathFor('test-01'), 'members/test/test-01.md');
+  assert.equal(logic.memberPathFor('FAIRTaxFrank'), 'members/FAIRTaxFrank.md');
+});
