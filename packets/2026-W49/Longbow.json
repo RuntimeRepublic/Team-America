@@ -1,0 +1,98 @@
+{
+  "packet_version": "v1-draft",
+  "status": "REAL - reviewed by James 2026-12-06",
+  "member": {
+    "call_sign": "Longbow",
+    "flags": ["KS", "ICT"],
+    "member_tier": "paid",
+    "closed_week": true,
+    "ce": {
+      "CE1": {"status": "W", "impact": null},
+      "CE2": {"status": "W", "impact": null},
+      "CE3": {"status": "W", "impact": null},
+      "CE4": {"status": "N", "impact": null},
+      "CE5": {"status": "N", "impact": null},
+      "reviewed_by": null
+    },
+    "governments_counted": 6,
+    "budget_order": ["Federal", "State", "Local", "Family"]
+  },
+  "week": {
+    "iso_week": "2026-W49",
+    "close_week": {"start": "2026-11-29", "end": "2026-12-05", "timezone": "America/Chicago"},
+    "spending_share_by_group": {
+      "_label": "[C] share of closed personal spending",
+      "Family & Personal": 17.3,
+      "Housing": 15.9,
+      "Utilities": 14.7,
+      "Shopping": 13.5,
+      "Food": 11.8,
+      "Health": 11.6,
+      "Insurance & Protection": 9.5,
+      "Transportation": 2.0,
+      "Personal care": 1.7,
+      "Entertainment": 1.4,
+      "Software": 0.7
+    },
+    "tax_per_100": {
+      "payroll_basis": {
+        "_label": "[V]/[C] per $100 gross pay, 2026-12-03 pay stub",
+        "federal_income": 13.13,
+        "federal_social_security": 6.16,
+        "federal_medicare": 1.44,
+        "federal_total": 20.73,
+        "state_income": 5.95,
+        "county": null,
+        "city": null,
+        "school": null,
+        "employer_match_social_security": 6.16,
+        "employer_match_medicare": 1.44,
+        "all_in_with_employer_match": 34.28
+      },
+      "purchase_basis": {
+        "_label": "per $100 of personal spending; receipt-backed lines",
+        "sales_tax_unsplit": 1.56,
+        "other_gov_fees": 1.45,
+        "_notes": "Sales tax split by level UNVERIFIED. Fuel taxes calculated from gallons.",
+        "embedded_tax_estimate_us_businesses": 22.0,
+        "_embedded_note": "[E] Jorgenson 1997 average; not measured"
+      }
+    },
+    "trail_depth": {
+      "sales_tax": "T1",
+      "fuel_excise_federal_and_state": "T0 (hidden in price; calculated)",
+      "federal_income_withholding": "T1",
+      "social_security_and_medicare_withholding": "T2 (trust funds by law)",
+      "kansas_income_withholding": "T1",
+      "city_franchise_fee": "T1",
+      "voluntary_tax_lottery": "none this week"
+    },
+    "smoke_tests": {
+      "posted_totals_tie_to_bank": "PASS - checking, savings and HSA ledgers tie to the banks' own running balances",
+      "no_double_counts": "PASS - own-account transfers, wallet loads, card payments, a family loan and an LLC deposit excluded",
+      "every_tax_line_split_or_flagged": "PASS - every payment checked: receipt or bill, prior invoice, member statement, or estimate from matching receipts",
+      "net_pay_ties_to_deposits": "PASS - pay stub net pay equals the two direct deposits"
+    },
+    "late_items_count": 0,
+    "pending_count": 3,
+    "letters_planned": 0
+  },
+  "quality": {
+    "data_as_of": "2026-12-06 (bank apps); Plaid pull 06:01 CT",
+    "telemetry_gaps": [
+      "Plaid balances were stale on three accounts; bank apps used",
+      "One utility payment marked paid but not yet drafted",
+      "Some wallet sends after mid-week not yet confirmed"
+    ],
+    "open_questions_count": 12,
+    "bbt_idea": "Read biller payment histories before closing so paid-not-posted bills are caught",
+    "ai_used": {
+      "_label": "[S] AIs that helped with this close",
+      "tools": [
+        {"service": "Claude", "model": "Opus 5.5", "role": "close-out, ledger, deck, tax checks, packet"},
+        {"service": "ChatGPT", "model": "GPT-6 Luna", "role": "pulled Plaid transactions to CSV"}
+      ]
+    }
+  },
+  "notice": "© Lean Office Pro LLC — format is LLC intellectual property until the license plan is settled."
+}
