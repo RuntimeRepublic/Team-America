@@ -1,0 +1,14 @@
+# The FairTax across Congresses. Track the lineage, not one bill number.
+# When the FairTax is refiled in a new Congress, add an entry by pull request.
+name: FairTax Act
+goal_date: 2028-04-15
+bills:
+  - congress: 119
+    type: hr
+    number: 25
+    version: ih              # ih = introduced in House
+    name: FairTax Act of 2025
+    status: active           # becomes "died" after 2027-01-03 unless passed
+    text: true               # the bill-text Action saves the official text
+    draft: FairTax-Act-draft.md
+  # 120th Congress entry added by pull request when refiled
