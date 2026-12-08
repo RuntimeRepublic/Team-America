@@ -10,6 +10,7 @@ Team goal: pass the FairTax on or before April 15, 2028. See [news/goals.md](../
 | `119/hr25/official/BILLS-119hr25ih.txt` | Official text of H.R. 25 as introduced (119th Congress), unchanged | The FairTax bill text Action |
 | `119/hr25/official/source.md` | Where and when the official text was downloaded | The FairTax bill text Action |
 | `drafts/FairTax-Act-draft.md` | The team's working draft, started from the official text | Members, by pull request |
+| `amendments/` | Proposed amendments to the draft, one file each (AMD-001: Jubilee rebate for people 65 and older) | Members, by pull request |
 
 ## Official text vs. draft
 
