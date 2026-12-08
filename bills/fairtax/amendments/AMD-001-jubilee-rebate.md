@@ -120,10 +120,14 @@ All amounts monthly, single person, using a $15,960 annual poverty line (UNVERIF
 | Enumerates and limits government power | Yes. Tagging is opt-in, the ledger does not see items bought, and every payment has an address. |
 | Future generations | Cost is published monthly; the team should watch it as the population ages. |
 
+## Decided
+
+- **Couples:** each spouse who is 65 or older has their own cap (subsection (d)), not one cap per household. Confirmed by James, December 8, 2026.
+- **Duration:** permanent.
+
 ## Open items
 
-1. **Couples:** this draft gives each spouse their own cap (subsection (d)). The other option is one cap per household, like the prebate. Team to confirm.
-2. **Penalty amounts and the reporting reward** (subsection (l)(2)).
-3. **Name in the bill text:** keep "Jubilee rebate" or use "senior rebate."
-4. **Placement and section number** once the draft's numbering is final.
-5. **Check the poverty line and the 65-and-older population figure** against HHS and Census sources before publishing the worked examples.
+1. **Penalty amounts and the reporting reward** (subsection (l)(2)).
+2. **Name in the bill text:** keep "Jubilee rebate" or use "senior rebate."
+3. **Placement and section number** once the draft's numbering is final.
+4. **Check the poverty line and the 65-and-older population figure** against HHS and Census sources before publishing the worked examples.
