@@ -1,0 +1,44 @@
+name: FairTax bill text
+
+# Saves the official text of each FairTax bill listed in bills/fairtax/lineage.yml,
+# and starts an editable draft the first time. Runs when the list or script changes,
+# once a week to catch a new official version, and on the Run workflow button.
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - bills/fairtax/lineage.yml
+      - scripts/fetch_bill_text.py
+      - .github/workflows/fairtax-bill-text.yml
+  schedule:
+    - cron: "17 11 * * 1"   # Mondays, about 5:17 am Central
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency: fairtax-bill-text
+
+jobs:
+  text:
+    name: Save official bill text
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Download official text
+        run: python3 scripts/fetch_bill_text.py
+
+      - name: Commit if changed
+        run: |
+          git add bills/fairtax
+          if git diff --cached --quiet; then
+            echo "No changes."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "FairTax: save official bill text"
+          git push

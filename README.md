@@ -40,6 +40,7 @@ Steps: [letters/README.md](letters/README.md)
 | members/ | One file per member, written by the onboarding bot (members/test/ holds practice runs) |
 | letters/ | Open letters, one folder per card, member and office |
 | news/ | Team goals and team news (wins, findings, issues) |
+| bills/fairtax/ | Official H.R. 25 text and the team's working draft of the FairTax |
 | DATA-RULES.md | What may and may not go in this repository |
 | MEMBERS.md | Members who said yes to being listed, and the team's admins |
 | ONBOARDING.md | How a new member joins |
