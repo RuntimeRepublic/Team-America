@@ -1,6 +1,6 @@
 # AMD-001: Senior Liberty Rebate for People 65 and Older
 
-**Status:** Draft v0.4 for team review, December 9, 2026 (earlier versions: December 8–9, 2026)
+**Status:** Draft v0.5 for team review, December 9, 2026 (earlier versions: December 8–9, 2026)
 **Amends:** the team draft in [`../drafts/FairTax-Act-draft.md`](../drafts/FairTax-Act-draft.md), based on H.R. 25 (119th Congress)
 **Depends on:** the tax ledger in the Every-Tax-Dollar bill (RuntimeRepublic/Every-Tax-Dollar)
 **Work card:** TA-CWC-007
@@ -105,6 +105,8 @@ The cap covers the tax on spending between the poverty level and twice the pover
 
 (n) Constitutional Basis.--This section is enacted under Article I, Section 8, Clause 1 of the Constitution of the United States. The power to lay taxes includes the power to set what is not taxed.
 
+(o) No Borrowing.--The revenue reduction under this section may not be financed by borrowing. It is covered from funds available, in the priority order set by the Congress.
+
 ## Worked examples
 
 All amounts monthly, single person, using the 2026 HHS poverty guideline of $15,960 a year for one person in the 48 contiguous states and the 23% tax-inclusive rate.
@@ -134,7 +136,8 @@ Sources: [HHS 2026 poverty guidelines](https://aspe.hhs.gov/topics/poverty-econo
 | 00C Property / 00D Exit / 00G Ledger | Pass. Returns the senior's own tax; opt-in; paid only to the senior; monthly public totals. |
 | 00A Authority and Expiration | Pass (v0.3). The section limits government's power to tax, so it is permanent; a sunset would restore the taxing power, the opposite of 00A's purpose. The SSA's administering authority is delegated and ends with the Act (Rule A7), stated in subsection (m). |
 | 00H Constitutional Compatibility | Pass (v0.3). Article I, Section 8, Clause 1 cited in subsection (n). |
-| 00E Debt / 00F Stress | Open. Needs a funding source or offset and an aging-population stress scenario. |
+| 00E Debt | Pass (v0.5). Subsection (o) forbids financing the rebate by borrowing; it is covered from funds available. |
+| 00F Stress | Open. Needs an aging-population stress scenario. |
 | 000 Rule S8, RP4 (no respect of persons) | Pass (v0.3). One class of taxpayer: every person, rich or poor, is under the same rule for life; basic spending is taxed only above the prebate and only until age 65. Founder's reasoning, December 9, 2026. |
 | 000 Rules S4 and S6 | Pass (v0.4). Renamed Senior Liberty; the amendment makes no Scripture claim to cite. |
 
@@ -144,18 +147,20 @@ Sources: [HHS 2026 poverty guidelines](https://aspe.hhs.gov/topics/poverty-econo
 - **Duration:** permanent. The amendment limits the power to tax; it creates no new power, so 00A's expiration rule does not call for a sunset. The SSA's administration ends with the Act. Confirmed by James, December 9, 2026.
 - **Name:** Senior Liberty rebate (replaces "Jubilee"). James, December 9, 2026.
 - **RP4:** one class of taxpayer over a lifetime; no respect of persons. James, December 9, 2026.
+- **Funding (00E):** no borrowing; spending follows funds available. James, December 9, 2026.
 - **Privacy design (v0.2):** receipt wallet on the senior's own device, one-time claim codes, SSA sees totals only, no "Unusual Months" hold. Chosen by James, December 9, 2026.
 
 ## Open items
 
 1. **Penalty amounts and the reporting reward** (subsection (k)(2)).
 2. **Placement and section number** once the draft's numbering is final.
-3. **Funding source** (00E): how the revenue reduction is covered (rate or spending offset).
+3. **Funding plan (optional):** improper payments (GAO: $186 billion, FY 2025), fraud (GAO: $233–521 billion a year, FY 2018–2022 data), ledger-driven recovery, government sinking fund income, and budget priority order (AMD-003). Not required to pass 00E.
 4. **Stress scenario** (00F): cost as the 65+ share grows toward 23.4% by 2060.
 5. **Personal-use check:** v0.1 required shipped purchases to go to the senior's own address. v0.2 drops that rule because it would link a person to a vendor. Decide whether another check is needed.
 
 ## Change log
 
+- v0.5 (December 9, 2026): new subsection (o) No Borrowing. AGCL check: 00E now passes; 00F listed on its own. Funding ideas recorded as an optional plan.
 - v0.4 (December 9, 2026): renamed from Jubilee rebate to Senior Liberty rebate; file renamed to AMD-001-senior-liberty-rebate.md. AGCL check: Rules S4 and S6 now pass.
 - v0.3 (December 9, 2026): subsection (m) Duration clarified (limit on the taxing power is permanent; SSA administration ends with the Act); new subsection (n) Constitutional Basis. AGCL check: 00A, 00H and RP4 now pass. Open items renumbered.
 - v0.2 (December 9, 2026): privacy redesign to pass AGCL Point 07 and RP3. Purchases are no longer tagged to a person at checkout; receipt wallet and one-time claim codes added; old subsection (h) "Unusual Months" removed; new subsection (h) Privacy; shipping-address rule removed; later subsections relettered. Poverty line verified; 65+ population corrected from 60 million to 64.6 million; cost upper limit from $220 billion to $237 billion. AGCL check rewritten.
