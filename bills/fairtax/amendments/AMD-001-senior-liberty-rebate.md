@@ -1,6 +1,6 @@
 # AMD-001: Senior Liberty Rebate for People 65 and Older
 
-**Status:** Draft v0.5 for team review, December 9, 2026 (earlier versions: December 8–9, 2026)
+**Status:** Draft v0.6 for team review, December 9, 2026 (earlier versions: December 8–9, 2026)
 **Amends:** the team draft in [`../drafts/FairTax-Act-draft.md`](../drafts/FairTax-Act-draft.md), based on H.R. 25 (119th Congress)
 **Depends on:** the tax ledger in the Every-Tax-Dollar bill (RuntimeRepublic/Every-Tax-Dollar)
 **Work card:** TA-CWC-007
@@ -107,6 +107,32 @@ The cap covers the tax on spending between the poverty level and twice the pover
 
 (o) No Borrowing.--The revenue reduction under this section may not be financed by borrowing. It is covered from funds available, in the priority order set by the Congress.
 
+(p) Stress and Failure.--
+
+(1) Funding shortfall.--If funds available in a month are less than all obligations, the Senior Liberty rebate is paid in full first, and spending not authorized by an enumerated power is reduced in the priority order set by the Congress. The rebate is never reduced by proration and never deferred.
+
+(2) System outage.--If the tax ledger or the claim system is unavailable, the claim deadline in subsection (f)(3) is extended by the length of the outage.
+
+(3) Privacy breach.--If the link between claim codes and individuals is exposed or misused, the link is suspended until secured, and each affected individual is notified within 30 days.
+
+(4) Severability.--If any part of this section is held invalid, the rest remains in force.
+
+(5) Yearly stress test.--Each year the Social Security Administration publishes on the tax ledger the worst-case cost (every qualified individual claiming the full cap) and projections for 10, 25 and 50 years.
+
+(q) Processors.--
+
+(1) Who may process.--Any bank, credit union, or the United States Postal Service may become a Senior Liberty processor by registering and posting a bond. Entry is open to any processor that meets this subsection.
+
+(2) Duties.--A processor confirms the individual's identity once at sign-up, accepts receipts by phone, paper, mail, or card-linked matching, submits claims for the individual, and deposits the rebate as the individual elects.
+
+(3) Privacy.--A processor sends the Social Security Administration only the claim code and the total. A processor may not sell, share, or use claim data for any other purpose.
+
+(4) Compensation.--A processor receives a processing credit for each claim, taken against the tax it remits under this Act in the same manner as the administration credit for sellers. The individual pays nothing, and no fee is taken from the rebate.
+
+(5) Choice.--An individual may switch processors or file on their own at any time. No processor may require the purchase of any product or service to claim.
+
+(6) Penalties.--A processor that certifies false claims repays them from its bond. A processor that breaks paragraph (3) loses its registration and its credit.
+
 ## Worked examples
 
 All amounts monthly, single person, using the 2026 HHS poverty guideline of $15,960 a year for one person in the 48 contiguous states and the 23% tax-inclusive rate.
@@ -137,7 +163,7 @@ Sources: [HHS 2026 poverty guidelines](https://aspe.hhs.gov/topics/poverty-econo
 | 00A Authority and Expiration | Pass (v0.3). The section limits government's power to tax, so it is permanent; a sunset would restore the taxing power, the opposite of 00A's purpose. The SSA's administering authority is delegated and ends with the Act (Rule A7), stated in subsection (m). |
 | 00H Constitutional Compatibility | Pass (v0.3). Article I, Section 8, Clause 1 cited in subsection (n). |
 | 00E Debt | Pass (v0.5). Subsection (o) forbids financing the rebate by borrowing; it is covered from funds available. |
-| 00F Stress | Open. Needs an aging-population stress scenario. |
+| 00F Stress | Pass (v0.6). Subsection (p): rebate paid first in a shortfall, outage and breach responses, severability, yearly published stress test. Subsection (q): many processors, so no single point of failure; paper and in-person claims for seniors without smartphones. |
 | 000 Rule S8, RP4 (no respect of persons) | Pass (v0.3). One class of taxpayer: every person, rich or poor, is under the same rule for life; basic spending is taxed only above the prebate and only until age 65. Founder's reasoning, December 9, 2026. |
 | 000 Rules S4 and S6 | Pass (v0.4). Renamed Senior Liberty; the amendment makes no Scripture claim to cite. |
 
@@ -148,6 +174,8 @@ Sources: [HHS 2026 poverty guidelines](https://aspe.hhs.gov/topics/poverty-econo
 - **Name:** Senior Liberty rebate (replaces "Jubilee"). James, December 9, 2026.
 - **RP4:** one class of taxpayer over a lifetime; no respect of persons. James, December 9, 2026.
 - **Funding (00E):** no borrowing; spending follows funds available. James, December 9, 2026.
+- **Shortfall rule (00F):** option A, the rebate is paid first; non-enumerated spending is cut. James, December 9, 2026.
+- **Processors:** banks, credit unions and the Postal Service may process claims, compensated like sellers. James, December 9, 2026.
 - **Privacy design (v0.2):** receipt wallet on the senior's own device, one-time claim codes, SSA sees totals only, no "Unusual Months" hold. Chosen by James, December 9, 2026.
 
 ## Open items
@@ -155,11 +183,12 @@ Sources: [HHS 2026 poverty guidelines](https://aspe.hhs.gov/topics/poverty-econo
 1. **Penalty amounts and the reporting reward** (subsection (k)(2)).
 2. **Placement and section number** once the draft's numbering is final.
 3. **Funding plan (optional):** improper payments (GAO: $186 billion, FY 2025), fraud (GAO: $233–521 billion a year, FY 2018–2022 data), ledger-driven recovery, government sinking fund income, and budget priority order (AMD-003). Not required to pass 00E.
-4. **Stress scenario** (00F): cost as the 65+ share grows toward 23.4% by 2060.
+4. **Processor credit amount** (subsection (q)(4)): set the per-claim credit, or tie it to the seller credit formula.
 5. **Personal-use check:** v0.1 required shipped purchases to go to the senior's own address. v0.2 drops that rule because it would link a person to a vendor. Decide whether another check is needed.
 
 ## Change log
 
+- v0.6 (December 9, 2026): new subsections (p) Stress and Failure and (q) Processors. AGCL check: 00F now passes; no open AGCL items.
 - v0.5 (December 9, 2026): new subsection (o) No Borrowing. AGCL check: 00E now passes; 00F listed on its own. Funding ideas recorded as an optional plan.
 - v0.4 (December 9, 2026): renamed from Jubilee rebate to Senior Liberty rebate; file renamed to AMD-001-senior-liberty-rebate.md. AGCL check: Rules S4 and S6 now pass.
 - v0.3 (December 9, 2026): subsection (m) Duration clarified (limit on the taxing power is permanent; SSA administration ends with the Act); new subsection (n) Constitutional Basis. AGCL check: 00A, 00H and RP4 now pass. Open items renumbered.
