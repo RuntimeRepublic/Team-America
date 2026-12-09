@@ -12,5 +12,5 @@ Onboarding issue: ONBOARD: FAIRTaxFrank
 - [x] 4. Join form done
 - [x] 5. Check word posted
 - [x] 6. ACK received
-- [ ] 7. Invite accepted
+- [x] 7. Invite accepted
 - [ ] 8. Master plan started
