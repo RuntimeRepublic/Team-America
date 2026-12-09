@@ -1,6 +1,6 @@
-# AMD-001: Jubilee Rebate for People 65 and Older
+# AMD-001: Senior Liberty Rebate for People 65 and Older
 
-**Status:** Draft v0.3 for team review, December 9, 2026 (v0.2 and v0.1: December 8–9, 2026)
+**Status:** Draft v0.4 for team review, December 9, 2026 (earlier versions: December 8–9, 2026)
 **Amends:** the team draft in [`../drafts/FairTax-Act-draft.md`](../drafts/FairTax-Act-draft.md), based on H.R. 25 (119th Congress)
 **Depends on:** the tax ledger in the Every-Tax-Dollar bill (RuntimeRepublic/Every-Tax-Dollar)
 **Work card:** TA-CWC-007
@@ -19,21 +19,21 @@ Once you turn 65, you can claim back each month the FairTax you paid on last mon
 
 Insert the following new section in the title of the draft that covers the family consumption allowance (prebate), with the section number to be assigned:
 
-### SEC. ___. JUBILEE REBATE FOR INDIVIDUALS AGE 65 AND OLDER.
+### SEC. ___. SENIOR LIBERTY REBATE FOR INDIVIDUALS AGE 65 AND OLDER.
 
-(a) In General.--Each qualified individual is entitled to a Jubilee rebate for each month, equal to the lesser of--
+(a) In General.--Each qualified individual is entitled to a Senior Liberty rebate for each month, equal to the lesser of--
 
 (1) the tax imposed by this Act and paid on the individual's qualified purchases made during the preceding month, reduced by the individual's share of the family consumption allowance for that month; or
 
-(2) the Jubilee cap for that month.
+(2) the Senior Liberty cap for that month.
 
 (b) Qualified Individual.--The term "qualified individual" means an individual who--
 
 (1) has attained age 65 on or before the first day of the month for which the rebate is claimed; and
 
-(2) has registered with the Social Security Administration for the Jubilee rebate.
+(2) has registered with the Social Security Administration for the Senior Liberty rebate.
 
-(c) Jubilee Cap.--The Jubilee cap for a month is the product of--
+(c) Senior Liberty Cap.--The Senior Liberty cap for a month is the product of--
 
 (1) the sales tax rate in effect for that month; and
 
@@ -99,7 +99,7 @@ The cap covers the tax on spending between the poverty level and twice the pover
 
 (2) Fraud.--Penalties apply only to organized or repeated fraud. [Penalty amounts and the reporting reward to be set; UNVERIFIED pending counsel review.]
 
-(l) Public Reporting.--The Social Security Administration publishes each month the total Jubilee rebates paid, by State, with no information about any individual.
+(l) Public Reporting.--The Social Security Administration publishes each month the total Senior Liberty rebates paid, by State, with no information about any individual.
 
 (m) Duration.--This section limits the power to tax and is permanent. The Social Security Administration's authority to administer it ends when this Act is repealed.
 
@@ -109,7 +109,7 @@ The cap covers the tax on spending between the poverty level and twice the pover
 
 All amounts monthly, single person, using the 2026 HHS poverty guideline of $15,960 a year for one person in the 48 contiguous states and the 23% tax-inclusive rate.
 
-| Person | Spending (tax included) | FairTax paid | Covered by prebate | Jubilee rebate | Net FairTax |
+| Person | Spending (tax included) | FairTax paid | Covered by prebate | Senior Liberty rebate | Net FairTax |
 |---|---|---|---|---|---|
 | Ruth, retiree | $1,636 | $376 | $306 | $71 | $0 |
 | Senior at the cap | $2,660 | $612 | $306 | $306 | $0 |
@@ -136,26 +136,27 @@ Sources: [HHS 2026 poverty guidelines](https://aspe.hhs.gov/topics/poverty-econo
 | 00H Constitutional Compatibility | Pass (v0.3). Article I, Section 8, Clause 1 cited in subsection (n). |
 | 00E Debt / 00F Stress | Open. Needs a funding source or offset and an aging-population stress scenario. |
 | 000 Rule S8, RP4 (no respect of persons) | Pass (v0.3). One class of taxpayer: every person, rich or poor, is under the same rule for life; basic spending is taxed only above the prebate and only until age 65. Founder's reasoning, December 9, 2026. |
-| 000 Rules S4 and S6 | Open. "Jubilee" (Leviticus 25) is an Analogy at most; cite it as one or rename. |
+| 000 Rules S4 and S6 | Pass (v0.4). Renamed Senior Liberty; the amendment makes no Scripture claim to cite. |
 
 ## Decided
 
 - **Couples:** each spouse who is 65 or older has their own cap (subsection (d)), not one cap per household. Confirmed by James, December 8, 2026.
 - **Duration:** permanent. The amendment limits the power to tax; it creates no new power, so 00A's expiration rule does not call for a sunset. The SSA's administration ends with the Act. Confirmed by James, December 9, 2026.
+- **Name:** Senior Liberty rebate (replaces "Jubilee"). James, December 9, 2026.
 - **RP4:** one class of taxpayer over a lifetime; no respect of persons. James, December 9, 2026.
 - **Privacy design (v0.2):** receipt wallet on the senior's own device, one-time claim codes, SSA sees totals only, no "Unusual Months" hold. Chosen by James, December 9, 2026.
 
 ## Open items
 
 1. **Penalty amounts and the reporting reward** (subsection (k)(2)).
-2. **Name in the bill text:** keep "Jubilee rebate" or use "senior rebate."
-3. **Placement and section number** once the draft's numbering is final.
-4. **Funding source** (00E): how the revenue reduction is covered (rate or spending offset).
-5. **Stress scenario** (00F): cost as the 65+ share grows toward 23.4% by 2060.
-6. **Personal-use check:** v0.1 required shipped purchases to go to the senior's own address. v0.2 drops that rule because it would link a person to a vendor. Decide whether another check is needed.
+2. **Placement and section number** once the draft's numbering is final.
+3. **Funding source** (00E): how the revenue reduction is covered (rate or spending offset).
+4. **Stress scenario** (00F): cost as the 65+ share grows toward 23.4% by 2060.
+5. **Personal-use check:** v0.1 required shipped purchases to go to the senior's own address. v0.2 drops that rule because it would link a person to a vendor. Decide whether another check is needed.
 
 ## Change log
 
+- v0.4 (December 9, 2026): renamed from Jubilee rebate to Senior Liberty rebate; file renamed to AMD-001-senior-liberty-rebate.md. AGCL check: Rules S4 and S6 now pass.
 - v0.3 (December 9, 2026): subsection (m) Duration clarified (limit on the taxing power is permanent; SSA administration ends with the Act); new subsection (n) Constitutional Basis. AGCL check: 00A, 00H and RP4 now pass. Open items renumbered.
 - v0.2 (December 9, 2026): privacy redesign to pass AGCL Point 07 and RP3. Purchases are no longer tagged to a person at checkout; receipt wallet and one-time claim codes added; old subsection (h) "Unusual Months" removed; new subsection (h) Privacy; shipping-address rule removed; later subsections relettered. Poverty line verified; 65+ population corrected from 60 million to 64.6 million; cost upper limit from $220 billion to $237 billion. AGCL check rewritten.
 - v0.1 (December 8, 2026): first draft.
