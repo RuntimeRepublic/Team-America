@@ -1,6 +1,6 @@
 # AMD-001: Jubilee Rebate for People 65 and Older
 
-**Status:** Draft for team review, December 8, 2026
+**Status:** Draft v0.2 for team review, December 9, 2026 (v0.1: December 8, 2026)
 **Amends:** the team draft in [`../drafts/FairTax-Act-draft.md`](../drafts/FairTax-Act-draft.md), based on H.R. 25 (119th Congress)
 **Depends on:** the tax ledger in the Every-Tax-Dollar bill (RuntimeRepublic/Every-Tax-Dollar)
 **Work card:** TA-CWC-007
@@ -9,7 +9,9 @@
 
 ## In plain words
 
-Once you turn 65, you can claim back each month the FairTax you paid on last month's spending, above what your prebate already covers. The rebate covers spending up to twice the poverty line. For one person that is at most about $306 a month (UNVERIFIED, using a $15,960 poverty line). Claims run through the tax ledger: you tap your Jubilee card or phone at checkout, approve the claim on your phone, and the money comes with your next prebate. You can take it as cash or put it in your federal R72 account. The rebate is permanent.
+Once you turn 65, you can claim back each month the FairTax you paid on last month's spending, above what your prebate already covers. The rebate covers spending up to twice the poverty line. For one person that is at most about $306 a month. You scan the QR code on your receipts into your own phone. Once a month, your phone sends one claim with the receipt numbers and the total tax. The money comes with your next prebate. You can take it as cash or put it in your federal R72 account. The rebate is permanent.
+
+**Privacy:** no record anywhere joins you to a store, a date or an item. Your receipts stay on the ledger with no name on them, the same as everyone's. The Social Security Administration sees only your monthly total.
 
 **Why:** seniors live on fixed incomes. Most of today's seniors also paid income and payroll tax on the money they now spend. Under the FairTax as written, a retiree with little federal tax today can end up paying more (see the "Ruth" household on runtimerepublic.com/demo). This amendment fixes that for spending up to twice the poverty line.
 
@@ -43,35 +45,43 @@ The cap covers the tax on spending between the poverty level and twice the pover
 
 (e) Qualified Purchases.--
 
-(1) In general.--A qualified purchase is a purchase of taxable property or services for personal use by the qualified individual that is recorded on the tax ledger with the individual's identifier--
+(1) In general.--A qualified purchase is a purchase of taxable property or services for personal use by the qualified individual, shown by a receipt recorded on the tax ledger.
 
-(A) at the time of sale; or
+(2) Receipt wallet.--The individual keeps their receipts in a receipt wallet on their own registered device, by scanning the receipt's code at or after the time of sale. No identifier of the individual is given to the vendor or recorded with the sale.
 
-(B) within 24 hours after the sale, from the individual's own registered device.
+(3) Exclusions.--The following are not qualified purchases: gift cards, prepaid cards, money orders, stored-value instruments, precious metals held as investments, and any property purchased for resale or for use in a business.
 
-(2) Exclusions.--The following are not qualified purchases: gift cards, prepaid cards, money orders, stored-value instruments, precious metals held as investments, and any property purchased for resale or for use in a business.
-
-(3) Delivery.--A purchase delivered by shipment is a qualified purchase only if shipped to the individual's own address on file with the Social Security Administration.
-
-(4) Returns.--If a qualified purchase is returned or refunded, the tax on it is removed from the month in which it was claimed or, if already paid, from the next month's rebate.
+(4) Returns.--If a claimed receipt is later refunded, the ledger records the refund against the claim code under which the receipt was claimed, and the amount is subtracted from the individual's next rebate.
 
 (f) Claims.--
 
 (1) Approval.--A rebate is paid only after the qualified individual approves the claim for that month on their registered device. No rebate is paid automatically.
 
-(2) Deadline.--A claim for a month must be approved within 12 months after the end of that month.
+(2) Contents.--A claim contains only a one-time claim code, the receipt numbers, and the total tax claimed.
 
-(3) One claim per receipt.--A receipt recorded on the tax ledger may be included in only one claim.
+(3) Deadline.--A claim for a month must be approved within 12 months after the end of that month.
+
+(4) One claim per receipt.--A receipt may be included in only one claim. The ledger marks each claimed receipt as claimed, under the claim code only.
 
 (g) Verification.--
 
 (1) Tax actually received.--A rebate may be paid only on tax that the vendor has remitted and the ledger shows as received by the Treasury, matched to the receipt.
 
-(2) Age.--The Social Security Administration confirms to the ledger only whether an identifier belongs to an individual aged 65 or older. The ledger does not store dates of birth.
+(2) Age.--The Social Security Administration confirms age at registration. The ledger does not store dates of birth.
 
-(3) Death.--An identifier is closed upon the individual's death, as shown in Social Security Administration records.
+(3) Death.--Registration ends upon the individual's death, as shown in Social Security Administration records.
 
-(h) Unusual Months.--If an individual's qualified purchases for a month exceed 150 percent of the median of their monthly qualified purchases over the preceding 12 months, the portion of the rebate above that level is held until the individual gives a short explanation, such as a move, a medical need, or replacing a major household item. For an individual with less than 12 months of history, the median for individuals of the same household size and region is used.
+(h) Privacy.--
+
+(1) Receipts stay anonymous.--Each receipt is recorded on the tax ledger without any personal identifier, as for every receipt under this Act.
+
+(2) Claim codes.--The individual's device creates a new claim code for each claim. The Social Security Administration links a claim code to the individual only to make the payment and to apply any refund under subsection (e)(4).
+
+(3) What the Administration receives.--The Social Security Administration receives from the ledger only the claim code and the verified total for each claim. It does not receive receipt numbers, vendors, dates, or items.
+
+(4) Deletion.--After a claim is verified, the receipt list in the claim is deleted from every system except the individual's own device.
+
+(5) No joining of records.--No officer, agency, or contractor may join or attempt to join an individual's identity to any vendor, date, or item, or build a record of an individual's spending.
 
 (i) Payment.--
 
@@ -79,25 +89,23 @@ The cap covers the tax on spending between the poverty level and twice the pover
 
 (2) Destination.--At the individual's election, the rebate is paid to the individual's own account or deposited in the individual's federal Rule of 72 (R72) account. A rebate may not be paid to any other person.
 
-(3) Ledger record.--Each payment is recorded on the tax ledger as a draw with its own address.
+(3) Ledger record.--Each payment is recorded on the tax ledger as a draw with its own address, showing the amount and month only.
 
-(j) Alerts.--The individual receives a notice on their registered device for each tagged purchase and each claim, and may name one trusted contact to receive a monthly summary.
+(j) Alerts.--The individual receives a notice on their registered device for each claim and each payment, and may name one trusted contact to receive a monthly summary of claim and payment totals.
 
-(k) Privacy.--For the Jubilee rebate, the tax ledger records only the individual's identifier, the receipt identifier, the vendor, the date, and the amount of tax. It does not record the items purchased.
-
-(l) Corrections and Penalties.--
+(k) Corrections and Penalties.--
 
 (1) Self-correction.--An individual who reports an incorrect claim within 12 months after payment repays the excess with no penalty.
 
 (2) Fraud.--Penalties apply only to organized or repeated fraud. [Penalty amounts and the reporting reward to be set; UNVERIFIED pending counsel review.]
 
-(m) Public Reporting.--The Social Security Administration publishes each month the total Jubilee rebates paid, by State, with no information about any individual.
+(l) Public Reporting.--The Social Security Administration publishes each month the total Jubilee rebates paid, by State, with no information about any individual.
 
-(n) Duration.--This section is permanent.
+(m) Duration.--This section is permanent.
 
 ## Worked examples
 
-All amounts monthly, single person, using a $15,960 annual poverty line (UNVERIFIED) and the 23% tax-inclusive rate.
+All amounts monthly, single person, using the 2026 HHS poverty guideline of $15,960 a year for one person in the 48 contiguous states and the 23% tax-inclusive rate.
 
 | Person | Spending (tax included) | FairTax paid | Covered by prebate | Jubilee rebate | Net FairTax |
 |---|---|---|---|---|---|
@@ -108,26 +116,43 @@ All amounts monthly, single person, using a $15,960 annual poverty line (UNVERIF
 
 ## Cost
 
-- Upper limit (UNVERIFIED): about 60 million people aged 65 or older × $306 × 12 ≈ $220 billion a year, if every senior claimed the full cap.
+- Upper limit: about 64.6 million people aged 65 or older (18.9% of the July 2025 U.S. population of 341.8 million, Census) × $306 × 12 ≈ $237 billion a year, if every senior claimed the full cap.
 - The real cost is lower: many seniors spend less than twice the poverty line, and some will not claim.
+- The cost will grow: Census projects the 65-and-older share to reach 23.4% by 2060.
 - The ledger publishes the actual amount every month, so Congress works from real numbers, not estimates.
+
+Sources: [HHS 2026 poverty guidelines](https://aspe.hhs.gov/topics/poverty-economic-mobility/poverty-guidelines); [Census QuickFacts](https://www.census.gov/quickfacts/fact/table/US/AGE775216); [Census, An Aging World: 2025](https://www.census.gov/library/stories/2026/09/an-aging-world.html).
 
 ## AGCL check
 
-| Test | Result |
+| Control | Result |
 |---|---|
-| Protects life, liberty and property | Yes. Keeps spending up to twice the poverty line tax-free for seniors on fixed incomes. |
-| Enumerates and limits government power | Yes. Tagging is opt-in, the ledger does not see items bought, and every payment has an address. |
-| Future generations | Cost is published monthly; the team should watch it as the population ages. |
+| Point 07, citizen privacy | Pass (v0.2). Receipts carry no name; claims use one-time codes; SSA sees totals only; joining records is forbidden (subsection (h)). |
+| 000 Rule S8, RP3 (no added conditions) | Pass (v0.2). The v0.1 "Unusual Months" hold and spending-history check are removed. |
+| 00C Property / 00D Exit / 00G Ledger | Pass. Returns the senior's own tax; opt-in; paid only to the senior; monthly public totals. |
+| 00A Authority and Expiration | Open. Needs a duration or review date, performance metrics, an exit condition and a constitutional basis. |
+| 00H Constitutional Compatibility | Open. Needs a citation (likely Article I, Section 8, Clause 1). |
+| 00E Debt / 00F Stress | Open. Needs a funding source or offset and an aging-population stress scenario. |
+| 000 Rule S8, RP4 (no respect of persons) | Open. Age-based rebate; needs a founder Ruling under Rule S3. |
+| 000 Rules S4 and S6 | Open. "Jubilee" (Leviticus 25) is an Analogy at most; cite it as one or rename. |
 
 ## Decided
 
 - **Couples:** each spouse who is 65 or older has their own cap (subsection (d)), not one cap per household. Confirmed by James, December 8, 2026.
 - **Duration:** permanent.
+- **Privacy design (v0.2):** receipt wallet on the senior's own device, one-time claim codes, SSA sees totals only, no "Unusual Months" hold. Chosen by James, December 9, 2026.
 
 ## Open items
 
-1. **Penalty amounts and the reporting reward** (subsection (l)(2)).
+1. **Penalty amounts and the reporting reward** (subsection (k)(2)).
 2. **Name in the bill text:** keep "Jubilee rebate" or use "senior rebate."
 3. **Placement and section number** once the draft's numbering is final.
-4. **Check the poverty line and the 65-and-older population figure** against HHS and Census sources before publishing the worked examples.
+4. **00A items:** duration or review date, metrics, exit condition.
+5. **Constitutional citation** (00H) and **funding source** (00E).
+6. **Founder Ruling on RP4** (age-based rebate).
+7. **Personal-use check:** v0.1 required shipped purchases to go to the senior's own address. v0.2 drops that rule because it would link a person to a vendor. Decide whether another check is needed.
+
+## Change log
+
+- v0.2 (December 9, 2026): privacy redesign to pass AGCL Point 07 and RP3. Purchases are no longer tagged to a person at checkout; receipt wallet and one-time claim codes added; old subsection (h) "Unusual Months" removed; new subsection (h) Privacy; shipping-address rule removed; later subsections relettered. Poverty line verified; 65+ population corrected from 60 million to 64.6 million; cost upper limit from $220 billion to $237 billion. AGCL check rewritten.
+- v0.1 (December 8, 2026): first draft.
