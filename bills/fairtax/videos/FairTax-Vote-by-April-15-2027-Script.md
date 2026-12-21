@@ -2,9 +2,9 @@
 
 **Review:** open for team comments. Comment on the pull request that added this file.
 
-**Format:** Essay video, 8–10 minutes (about 1,450–1,500 spoken words at 150 words a minute; v3 runs right at 10:00)
+**Format:** Essay video, 8–10 minutes (about 1,450–1,500 spoken words at 150 words a minute; v4 runs about 10:20, so a trim is needed)
 **Voice:** Artaius, Calm British Narrator (ElevenLabs)
-**Status:** Brainstorm draft v3, Dec 21, 2026. Not approved. v2 added the Lean Civics section and the scope rule; v3 adds the open-work invitation to FairTax.org.
+**Status:** Brainstorm draft v4, Dec 21, 2026. Not approved. v2 added the Lean Civics section and the scope rule; v3 added the open-work invitation to FairTax.org; v4 adds the "Open Congress" ask (House, Senate, White House).
 **Series fit:** AGCL Point 1. A milestone on the way to the team goal: pass the FairTax by April 15, 2028.
 **YouTube keywords:** FairTax (first tag), H.R. 25, discharge petition, Lean Civics, AGCL, Team America, Runtime Republic
 
@@ -56,7 +56,7 @@ A floor vote takes **218 signatures on a discharge petition**. The full plan is 
 >
 > Fourteen bills. Zero votes.
 >
-> The FairTax was first filed in Congress in July 1999. It's been filed again in every Congress since: fourteen bills in a row. In 2023, a Speaker of the House promised it a floor vote. It never came. In twenty-seven years, the FairTax has never had a vote on the House floor. Not once.
+> The FairTax was first filed in Congress in July 1999. It's been filed again in every Congress since: fourteen bills in a row. In 2023, a Speaker of the House promised it a floor vote. It never came.
 >
 > So tonight, a different question. Not "will it pass?" But: what would it take, by April fifteenth, 2027, to force a floor vote, or to get two hundred eighteen names on the petition that forces one? And how many of us would it take?
 
@@ -152,6 +152,8 @@ Then: 1 → 2 → 4 → … → 512 squares filling a U.S. map.
 >
 > And publish a policy for your essays and videos, so teams know how to share your work the way you want it shown.
 >
+> Then let's make the same ask together, the FairTax board and every national team. Every member of the House. Every senator. The White House. Open a GitHub team and post what you plan to do this week to pass the FairTax. We post our plan every week. So can they.
+>
 > Work in the open, and nobody has to wonder what the plan is. We'll be the first to comment.
 
 **On screen:** A mock GitHub commit page labeled "FairTax.org / campaign," with comment bubbles from team call signs. Caption: "Work in the open." Label it "Mock-up" on screen, and don't use FairTax.org's logo, so nobody thinks they've already agreed.
@@ -182,6 +184,7 @@ Then: 1 → 2 → 4 → … → 512 squares filling a U.S. map.
 - "Adopt a District" map that turns green when a district has a team.
 - Pledge card: members ask their congressman to pledge to sign before the petition opens.
 - Invite FairTax.org's board to set up a public GitHub org and campaign repo, with independent national teams commenting on their pushes.
+- **Open Congress:** the FairTax board and every national team ask each House member, each senator and the White House to open a GitHub team and post, every week, what they plan to do that week to pass the FairTax. Team letters ask one thing (sign the petition), so this ask goes in its own single-issue letter. Coordinate the White House part with Stop the Debt Clock (Team America 007).
 - Partner with existing state FairTax groups instead of building every team from scratch.
 - Text-check bot: when the 2027 bill is filed, compare it to the 2025 text and post any differences.
 
