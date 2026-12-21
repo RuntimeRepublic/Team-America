@@ -2,7 +2,7 @@
 
 **Review:** open for team comments. Comment on the pull request that added this file.
 
-**Format:** Essay video, 8–10 minutes (about 1,450–1,500 spoken words at 150 words a minute; v4 runs about 10:20, so a trim is needed)
+**Format:** Essay video, 8–10 minutes (about 1,450–1,500 spoken words at 150 words a minute; v4 runs about 10:20; James chose to keep that length, Dec 21, 2026)
 **Voice:** Artaius, Calm British Narrator (ElevenLabs)
 **Status:** Brainstorm draft v4, Dec 21, 2026. Not approved. v2 added the Lean Civics section and the scope rule; v3 added the open-work invitation to FairTax.org; v4 adds the "Open Congress" ask (House, Senate, White House).
 **Series fit:** AGCL Point 1. A milestone on the way to the team goal: pass the FairTax by April 15, 2028.
