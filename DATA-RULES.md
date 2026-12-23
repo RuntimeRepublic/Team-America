@@ -8,6 +8,8 @@ Names, initials, addresses, employers, account numbers, dollar amounts, or any s
 
 Exception — letters/: a member's own name and signature on their own open letter, by their choice. Home addresses, phone numbers and account numbers are never allowed there either; crop or cover the return address before uploading.
 
+Exception — public officials: the names, offices, districts, votes and other official actions of elected officials, taken from the official public record (for example Congress.gov, clerk.house.gov, the Congressional Record, GovInfo, or a state legislature or county website), with a link to that record. This covers officials only, never team members, and never an official's home address, phone number or family.
+
 ## What goes where
 
 | Path | Holds | Who writes it |
