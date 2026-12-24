@@ -49,14 +49,31 @@
       "id": "00A",
       "name": "Authority and Expiration",
       "url": "https://github.com/RuntimeRepublic/AGCL-Control-Documents/blob/main/00A_Authority_and_Expiration_Control.txt",
-      "principle": null,
-      "today": null,
-      "today_why": [],
-      "agcl": null,
-      "agcl_why": [],
-      "sources": [],
-      "status": "UNVERIFIED",
-      "checked": null
+      "principle": "All authority is conditional, temporary, and revocable by structure.",
+      "today": "FAIL",
+      "today_why": [
+        "The income tax and payroll taxes have no expiration date; they run until Congress repeals them (Rule A1).",
+        "The 2025 One Big Beautiful Bill Act made the tax brackets permanent instead of giving them an expiration date.",
+        "The Internal Revenue Code makes none of the six declarations 00A requires at creation (purpose, scope, duration, performance metrics, exit condition, constitutional basis)."
+      ],
+      "agcl": "WARN",
+      "agcl_why": [
+        "Vote 9 (Federal NBBF) gives every program a review date, metrics and an exit every four months; the Enumerated Credit Act ends continuing resolutions (AGCL proposals).",
+        "H.R. 25, Title IV ends the sales tax if the Sixteenth Amendment is not repealed within 7 years (current law if passed).",
+        "After that, the FairTax rate itself has no regular authorization window; a companion bill would be needed, not a change to H.R. 25."
+      ],
+      "sources": [
+        {
+          "cite": "Smart Fair Tax Act, H.R. 25, 119th Cong. (2025), tit. IV, sec. 401.",
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr25ih/xhtml/BILLS-119hr25ih.html"
+        },
+        {
+          "cite": "Internal Revenue Service, \"IRS Releases Tax Inflation Adjustments for Tax Year 2026, Including Amendments from the One, Big, Beautiful Bill,\" accessed December 24, 2026.",
+          "url": "https://www.irs.gov/newsroom/irs-releases-tax-inflation-adjustments-for-tax-year-2026-including-amendments-from-the-one-big-beautiful-bill"
+        }
+      ],
+      "status": "APPROVED BY JAMES 2026-12-24 (sources UNVERIFIED until a team member checks them)",
+      "checked": "2026-12-24"
     },
     {
       "id": "00B",
@@ -278,6 +295,27 @@
       "verified_by": null,
       "verified": null,
       "note": "Drafted by Claude 2026-12-24 from the KJV; approved in content by James 2026-12-24; a person checks the wording against a printed KJV before setting verified_by."
+    },
+    "00A": {
+      "economist": "Milton Friedman",
+      "economist_why": "AGCL lineage: rules outperform discretion over time; automatic expiration removes discretion.",
+      "quote": null,
+      "quote_source": "Summary from AGCL_Doctrinal_Foundations_and_Economic_Lineage.txt; no quote until checked against a Friedman book (under copyright).",
+      "scripture": [
+        {
+          "text": "At the end of every seven years thou shalt make a release.",
+          "ref": "Deut. 15:1 (KJV)",
+          "class": "Command to Israel; applied by Analogy (000, A10)"
+        },
+        {
+          "text": "And ye shall hallow the fiftieth year, and proclaim liberty throughout all the land unto all the inhabitants thereof: it shall be a jubile unto you.",
+          "ref": "Lev. 25:10 (KJV)",
+          "class": "Analogy (000, RP5)"
+        }
+      ],
+      "verified_by": null,
+      "verified": null,
+      "note": "Approved in content by James 2026-12-24; wording to be checked against a printed KJV."
     }
   },
   "citation_style": "Chicago Manual of Style (Turabian), notes and bibliography; Scripture as book chapter:verse (KJV)."
