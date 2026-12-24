@@ -330,14 +330,32 @@
       "id": "00J",
       "name": "System Amendment and Version",
       "url": "https://github.com/RuntimeRepublic/AGCL-Control-Documents/blob/main/00J_System_Amendment_and_Version_Control.txt",
-      "principle": null,
-      "today": null,
-      "today_why": [],
-      "agcl": null,
-      "agcl_why": [],
-      "sources": [],
-      "status": "UNVERIFIED",
-      "checked": null
+      "principle": "Governance without version control becomes arbitrary. What changes without record ceases to be law.",
+      "today": "FAIL",
+      "today_why": [
+        "No tax form lock (Rule J12): the income tax form lives in statute (26 U.S.C.) and can be rewritten by an ordinary bill, even a budget reconciliation bill such as the One Big Beautiful Bill Act of 2025. A tax whose form is set only by statute fails.",
+        "Not an open process (Rule J13): major text is negotiated behind closed doors, voice votes record no names, and bills often get little public reading time before the vote.",
+        "Silent change (Rules J2, J3): Treasury regulations and IRS guidance change how the tax law applies without a vote."
+      ],
+      "agcl": "WARN",
+      "agcl_why": [
+        "Vote 16, Taxpayer Supremacy Lock: no new income tax, the lockbox and no new debt go into the Constitution, beyond the next Congress (AGCL proposal).",
+        "Async Convention: one recorded vote per state, online and in the open (AGCL proposal).",
+        "The AGCL itself is versioned on GitHub with a 7-day notice interval (Rule J6), modeling this control.",
+        "Gap: the Lock does not yet write the full FairTax form (base, collection, receipt display) into the Constitution, and no federal bill requires named votes and published text at every step; team brainstorm needed."
+      ],
+      "sources": [
+        {
+          "cite": "Internal Revenue Code, Title 26, U.S. Code.",
+          "url": "https://www.law.cornell.edu/uscode/text/26"
+        },
+        {
+          "cite": "An Act to provide for reconciliation pursuant to title II of H. Con. Res. 14 (One Big Beautiful Bill Act), Pub. L. No. 119-21 (2025).",
+          "url": "https://www.congress.gov/bill/119th-congress/house-bill/1"
+        }
+      ],
+      "status": "APPROVED BY JAMES 2026-12-24 (sources UNVERIFIED until a team member checks them)",
+      "checked": "2026-12-24"
     },
     {
       "id": "00K",
@@ -604,6 +622,27 @@
       "verified_by": null,
       "verified": null,
       "note": "Approved in content by James 2026-12-24; Bastiat edition and KJV wording to be checked."
+    },
+    "00J": {
+      "economist": "James Madison",
+      "economist_why": "AGCL lineage: law that changes without notice cannot be known, so it cannot be consented to.",
+      "quote": "...undergo such incessant changes that no man, who knows what the law is to-day, can guess what it will be to-morrow.",
+      "quote_source": "James Madison, The Federalist No. 62 (1788). Public domain. Check against a printed edition or Founders Online.",
+      "scripture": [
+        {
+          "text": "Remove not the ancient landmark, which thy fathers have set.",
+          "ref": "Prov. 22:28 (KJV)",
+          "class": "Principle"
+        },
+        {
+          "text": "Establish the decree, and sign the writing, that it be not changed, according to the law of the Medes and Persians, which altereth not.",
+          "ref": "Dan. 6:8 (KJV)",
+          "class": "Counter-text: a locked decree trapped Daniel; Rule J12 locks only limits on government, never grants of power"
+        }
+      ],
+      "verified_by": null,
+      "verified": null,
+      "note": "Approved in content by James 2026-12-24; quote and KJV wording to be checked."
     }
   },
   "citation_style": "Chicago Manual of Style (Turabian), notes and bibliography; Scripture as book chapter:verse (KJV)."
