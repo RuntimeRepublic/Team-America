@@ -295,14 +295,36 @@
       "id": "00I",
       "name": "Enforcement and Remedy",
       "url": "https://github.com/RuntimeRepublic/AGCL-Control-Documents/blob/main/00I_Enforcement_and_Remedy_Control.txt",
-      "principle": null,
-      "today": null,
-      "today_why": [],
-      "agcl": null,
-      "agcl_why": [],
-      "sources": [],
-      "status": "UNVERIFIED",
-      "checked": null
+      "principle": "Law without consequence is suggestion. Remedy must follow violation automatically.",
+      "today": "FAIL",
+      "today_why": [
+        "Taxpayers cannot sue (Rules I1, I6): under Frothingham v. Mellon, 262 U.S. 447 (1923), a taxpayer generally has no standing to challenge federal spending, so invalid spending is never voided by the people who paid for it.",
+        "Penalties on paper only (Rules I3, I8): the Antideficiency Act (31 U.S.C. 1341, 1350) makes spending without an appropriation a crime, but agencies only report violations. UNVERIFIED: no one is believed to have ever been prosecuted under it.",
+        "Little money comes back (Rules I6, I11): GAO estimates federal improper payments at about $162 billion for fiscal year 2024 (UNVERIFIED), and no fund repays taxpayers.",
+        "Immunity (Rule I5): qualified immunity remains in place (see 00H)."
+      ],
+      "agcl": "WARN",
+      "agcl_why": [
+        "Control India (AMD-009, effective December 26, 2026): automatic voidance, suspension, and restitution before punishment (AGCL proposal).",
+        "Rule I11 with Point 05.1: one clawback from a Taxpayer Repayment Sinking Fund; taxpayers repaid in full, with interest, within 90 days into their Sinking Liberty Fund accounts (AGCL proposal).",
+        "Gap: no bill yet gives taxpayers standing to sue or ends qualified immunity; team brainstorm needed (shared with 00H)."
+      ],
+      "sources": [
+        {
+          "cite": "Frothingham v. Mellon, 262 U.S. 447 (1923).",
+          "url": "https://supreme.justia.com/cases/federal/us/262/447/"
+        },
+        {
+          "cite": "Antideficiency Act, 31 U.S.C. sections 1341 and 1350.",
+          "url": "https://www.law.cornell.edu/uscode/text/31/1350"
+        },
+        {
+          "cite": "U.S. Government Accountability Office, \"Improper Payments\" (fiscal year 2024 estimate). UNVERIFIED: confirm report number and figure.",
+          "url": "https://www.gao.gov/improper-payments"
+        }
+      ],
+      "status": "APPROVED BY JAMES 2026-12-24 (two facts and sources UNVERIFIED until a team member checks them)",
+      "checked": "2026-12-24"
     },
     {
       "id": "00J",
@@ -556,6 +578,32 @@
       "verified_by": null,
       "verified": null,
       "note": "Approved in content by James 2026-12-24; quote and KJV wording to be checked."
+    },
+    "00I": {
+      "economist": "Frederic Bastiat",
+      "economist_why": "AGCL lineage: legal plunder; law that protects violation instead of remedying it.",
+      "quote": "When plunder becomes a way of life for a group of men in a society, over the course of time they create for themselves a legal system that authorizes it and a moral code that glorifies it.",
+      "quote_source": "Frederic Bastiat, The Law (1850). Public domain. UNVERIFIED: wording varies by English translation; name the edition and page (Online Library of Liberty or FEE).",
+      "scripture": [
+        {
+          "text": "Because sentence against an evil work is not executed speedily, therefore the heart of the sons of men is fully set in them to do evil.",
+          "ref": "Eccl. 8:11 (KJV)",
+          "class": "Principle"
+        },
+        {
+          "text": "He shall restore five oxen for an ox, and four sheep for a sheep.",
+          "ref": "Exod. 22:1 (KJV)",
+          "class": "Command: restitution comes first"
+        },
+        {
+          "text": "If I have taken any thing from any man by false accusation, I restore him fourfold.",
+          "ref": "Luke 19:8 (KJV)",
+          "class": "Precedent: Zacchaeus"
+        }
+      ],
+      "verified_by": null,
+      "verified": null,
+      "note": "Approved in content by James 2026-12-24; Bastiat edition and KJV wording to be checked."
     }
   },
   "citation_style": "Chicago Manual of Style (Turabian), notes and bibliography; Scripture as book chapter:verse (KJV)."
