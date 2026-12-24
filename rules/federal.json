@@ -108,14 +108,30 @@
       "id": "00C",
       "name": "Property Rights and Pooling",
       "url": "https://github.com/RuntimeRepublic/AGCL-Control-Documents/blob/main/00C_Property_Rights_and_Pooling_Control.txt",
-      "principle": null,
-      "today": null,
-      "today_why": [],
-      "agcl": null,
-      "agcl_why": [],
-      "sources": [],
-      "status": "UNVERIFIED",
-      "checked": null
+      "principle": "Ownership precedes authority.",
+      "today": "FAIL",
+      "today_why": [
+        "One Tax, One Bite (Rule C14): no tax may fall on income or on savings already taxed. The federal system taxes income, and it taxes interest on savings bought with already-taxed pay.",
+        "A pool with no title (Rules C2, C4): in Flemming v. Nestor (1960) the Supreme Court held that workers have no accrued property right in Social Security benefits. It is a permanent pool you cannot leave and do not own."
+      ],
+      "agcl": "PASS",
+      "agcl_why": [
+        "Vote 1, FairTax: the federal share becomes one sales tax, with no tax on income or savings (current law if passed).",
+        "Vote 5, Social Security Gold Lockbox: benefits cannot be borrowed from (AGCL proposal).",
+        "Vote 6, R72 accounts: individual title, held in your name (AGCL proposal)."
+      ],
+      "sources": [
+        {
+          "cite": "Flemming v. Nestor, 363 U.S. 603 (1960).",
+          "url": "https://supreme.justia.com/cases/federal/us/363/603/"
+        },
+        {
+          "cite": "Smart Fair Tax Act, H.R. 25, 119th Cong. (2025).",
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr25ih/xhtml/BILLS-119hr25ih.html"
+        }
+      ],
+      "status": "APPROVED BY JAMES 2026-12-24 (sources UNVERIFIED until a team member checks them)",
+      "checked": "2026-12-24"
     },
     {
       "id": "00D",
@@ -348,6 +364,27 @@
           "text": "He that is first in his own cause seemeth just; but his neighbour cometh and searcheth him.",
           "ref": "Prov. 18:17 (KJV)",
           "class": "Principle, applied by Analogy: an official's own report is not the signal until others can check it"
+        }
+      ],
+      "verified_by": null,
+      "verified": null,
+      "note": "Approved in content by James 2026-12-24; wording to be checked against a printed KJV."
+    },
+    "00C": {
+      "economist": "Ludwig von Mises",
+      "economist_why": "AGCL lineage: systems without real prices and ownership cannot allocate resources rationally.",
+      "quote": null,
+      "quote_source": "Summary from AGCL_Doctrinal_Foundations_and_Economic_Lineage.txt; no quote until checked against a Mises work.",
+      "scripture": [
+        {
+          "text": "Thou shalt not steal.",
+          "ref": "Exod. 20:15 (KJV)",
+          "class": "Command (000, RP5)"
+        },
+        {
+          "text": "And Naboth said to Ahab, The LORD forbid it me, that I should give the inheritance of my fathers unto thee.",
+          "ref": "1 Kings 21:3 (KJV)",
+          "class": "Precedent: even a king cannot take a family's land"
         }
       ],
       "verified_by": null,
