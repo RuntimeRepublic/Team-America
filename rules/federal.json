@@ -361,14 +361,41 @@
       "id": "00K",
       "name": "Citizen Supremacy and Border Integrity",
       "url": "https://github.com/RuntimeRepublic/AGCL-Control-Documents/blob/main/00K_Citizen_Supremacy_and_Border_Integrity_Control.txt",
-      "principle": null,
-      "today": null,
-      "today_why": [],
-      "agcl": null,
-      "agcl_why": [],
-      "sources": [],
-      "status": "UNVERIFIED",
-      "checked": null
+      "principle": "A government exists to protect. Protection comes before tribute. A border that is not controlled is not defended.",
+      "today": "FAIL",
+      "today_why": [
+        "Border (Rule K6), improving: CBP preliminary fiscal 2026 data shows 379,243 nationwide encounters, the lowest in agency history. But this rests on executive policy, not law, and the next administration could reverse it (see 00J).",
+        "Foreign work programs (Rules K2-K5): the H-1B program offers 65,000 visas a year plus 20,000 for advanced degrees, approved for three to six years: no 4-month window, weekly smoke test or public ledger.",
+        "Rule by proclamation: a federal court ruled the $100,000 H-1B fee unlawful on June 8, 2026, and after the First Circuit reinstated that ruling on July 24, 2026, the fee is not currently required. A labor rule set by proclamation, not Congress, also fails 00H."
+      ],
+      "agcl": "WARN",
+      "agcl_why": [
+        "Point 06, Labor Sovereignty: ends federal work-visa programs, meeting Rules K1 and K2 (AGCL proposal).",
+        "Rule K7: each level is tested on its own powers; Kansas: Kansas Constitution Article 8, Section 4; K.S.A. 48-203; K.S.A. 48-238 (AGCL proposal).",
+        "Gap: no AGCL bill yet writes border control into law so it does not depend on who is President; team brainstorm needed."
+      ],
+      "sources": [
+        {
+          "cite": "U.S. Customs and Border Protection, preliminary fiscal year 2026 data, as reported in \"Southwest illegal border crossings reach lowest level for one year in U.S. history,\" The Center Square, October 18, 2026.",
+          "url": "https://justthenews.com/index%2ephp/nation/states/center-square/southwest-illegal-border-crossing-reach-lowest-level-one-year-us"
+        },
+        {
+          "cite": "CBP, \"Southwest Land Border Encounters.\"",
+          "url": "https://www.cbp.gov/newsroom/stats/southwest-land-border-encounters"
+        },
+        {
+          "cite": "University of Colorado Boulder ISSS, \"$100,000 H-1B fee - Current status,\" October 7, 2026.",
+          "url": "https://www.colorado.edu/isss/2026/10/07/100000-h-1b-fee-current-status"
+        },
+        {
+          "cite": "\"US proposes hiking H-1B visa fee to over $100,000 for highly skilled foreign workers,\" Khaleej Times, August 24, 2026.",
+          "url": "https://www.khaleejtimes.com/world/americas/us-proposal-h-1b-visa-fee-increase"
+        }
+      ],
+      "status": "APPROVED BY JAMES 2026-12-24 (draft control; sources UNVERIFIED until a team member checks them)",
+      "checked": "2026-12-24",
+      "draft_control": true,
+      "notes": "00K is a draft control (version 0.1, not adopted). Grades show as provisional until it is adopted."
     },
     {
       "id": "00L",
@@ -638,6 +665,32 @@
           "text": "Establish the decree, and sign the writing, that it be not changed, according to the law of the Medes and Persians, which altereth not.",
           "ref": "Dan. 6:8 (KJV)",
           "class": "Counter-text: a locked decree trapped Daniel; Rule J12 locks only limits on government, never grants of power"
+        }
+      ],
+      "verified_by": null,
+      "verified": null,
+      "note": "Approved in content by James 2026-12-24; quote and KJV wording to be checked."
+    },
+    "00K": {
+      "economist": "John Jay",
+      "economist_why": "AGCL lineage: protection is the first duty of government, the condition on which tribute is owed (Rule K8).",
+      "quote": "Among the many objects to which a wise and free people find it necessary to direct their attention, that of providing for their safety seems to be the first.",
+      "quote_source": "John Jay, The Federalist No. 3 (1787). Public domain. Check against a printed edition or Founders Online.",
+      "scripture": [
+        {
+          "text": "Come, and let us build up the wall of Jerusalem, that we be no more a reproach.",
+          "ref": "Neh. 2:17 (KJV)",
+          "class": "Precedent"
+        },
+        {
+          "text": "The wages of him that is hired shall not abide with thee all night until the morning.",
+          "ref": "Lev. 19:13 (KJV)",
+          "class": "Command: the worker is paid fairly"
+        },
+        {
+          "text": "But the stranger that dwelleth with you shall be unto you as one born among you, and thou shalt love him as thyself.",
+          "ref": "Lev. 19:34 (KJV)",
+          "class": "Counter-text: a lawful sojourner is treated justly; Rule K4, no one is trapped"
         }
       ],
       "verified_by": null,
