@@ -261,14 +261,35 @@
       "id": "00H",
       "name": "Constitutional Compatibility",
       "url": "https://github.com/RuntimeRepublic/AGCL-Control-Documents/blob/main/00H_Constitutional_Compatibility_Control.txt",
-      "principle": null,
-      "today": null,
-      "today_why": [],
-      "agcl": null,
-      "agcl_why": [],
-      "sources": [],
-      "status": "UNVERIFIED",
-      "checked": null
+      "principle": "Structure precedes intent. If authority cannot be traced to the Constitution, it does not exist.",
+      "today": "FAIL",
+      "today_why": [
+        "Implied powers (Rules H2, H8): federal spending rests on a broad reading of \"general welfare,\" adopted in United States v. Butler, 297 U.S. 1 (1936), and used in Helvering v. Davis, 301 U.S. 619 (1937), to uphold Social Security.",
+        "Delegation (Rules H3, H4): agencies write rules with the force of law. Loper Bright Enterprises v. Raimondo, 603 U.S. 369 (2024), ended Chevron deference but did not stop Congress from delegating its power.",
+        "No personal liability (Rule H12): qualified immunity still shields officials who act outside their bounds."
+      ],
+      "agcl": "WARN",
+      "agcl_why": [
+        "Vote 9, Federal NBBF, and the Enumerated Credit Act: every program must cite its enumerated power or end (AGCL proposal).",
+        "Tenth Amendment at every level (Rules H14, H15, H18): the Regulative Principles of Liberty from 000; government may not innovate at any level (AGCL proposal).",
+        "Gap: no AGCL bill yet ends qualified immunity (Rule H12) or requires every rule to cite its clause (Rule H1); team brainstorm needed."
+      ],
+      "sources": [
+        {
+          "cite": "United States v. Butler, 297 U.S. 1 (1936).",
+          "url": "https://supreme.justia.com/cases/federal/us/297/1/"
+        },
+        {
+          "cite": "Helvering v. Davis, 301 U.S. 619 (1937).",
+          "url": "https://supreme.justia.com/cases/federal/us/301/619/"
+        },
+        {
+          "cite": "Loper Bright Enterprises v. Raimondo, 603 U.S. 369 (2024).",
+          "url": "https://www.supremecourt.gov/opinions/23pdf/22-451_7m58.pdf"
+        }
+      ],
+      "status": "APPROVED BY JAMES 2026-12-24 (sources UNVERIFIED until a team member checks them)",
+      "checked": "2026-12-24"
     },
     {
       "id": "00I",
@@ -514,6 +535,27 @@
       "verified_by": null,
       "verified": null,
       "note": "Approved in content by James 2026-12-24; Knight page and KJV wording to be checked."
+    },
+    "00H": {
+      "economist": "James Madison",
+      "economist_why": "AGCL lineage: enumerated, limited powers; the Tenth Amendment as a binding rule, not a suggestion.",
+      "quote": "The powers delegated by the proposed Constitution to the federal government are few and defined.",
+      "quote_source": "James Madison, The Federalist No. 45 (1788). Public domain. Check against a printed edition or Founders Online.",
+      "scripture": [
+        {
+          "text": "Ye shall not add unto the word which I command you, neither shall ye diminish ought from it.",
+          "ref": "Deut. 4:2 (KJV)",
+          "class": "Regulative Principle, applied to civil government by Analogy (000, A11)"
+        },
+        {
+          "text": "He shall write him a copy of this law in a book... that his heart be not lifted up above his brethren.",
+          "ref": "Deut. 17:18-20 (KJV)",
+          "class": "Precedent: the king is bound by a written law"
+        }
+      ],
+      "verified_by": null,
+      "verified": null,
+      "note": "Approved in content by James 2026-12-24; quote and KJV wording to be checked."
     }
   },
   "citation_style": "Chicago Manual of Style (Turabian), notes and bibliography; Scripture as book chapter:verse (KJV)."
