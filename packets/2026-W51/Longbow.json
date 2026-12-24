@@ -1,0 +1,123 @@
+{
+  "packet_version": "v1-draft",
+  "status": "REAL - approved by James 2026-12-24",
+  "member": {
+    "call_sign": "Longbow",
+    "flags": [
+      "KS",
+      "ICT"
+    ],
+    "member_tier": "paid",
+    "closed_week": true,
+    "ce": {
+      "CE1": {
+        "status": "W",
+        "impact": null
+      },
+      "CE2": {
+        "status": "W",
+        "impact": null
+      },
+      "CE3": {
+        "status": "W",
+        "impact": null
+      },
+      "CE4": {
+        "status": "N",
+        "impact": null
+      },
+      "CE5": {
+        "status": "N",
+        "impact": null
+      },
+      "reviewed_by": null
+    },
+    "governments_counted": 3,
+    "budget_order": [
+      "Federal",
+      "State",
+      "Local",
+      "Family"
+    ]
+  },
+  "week": {
+    "iso_week": "2026-W51",
+    "close_week": {
+      "start": "2026-12-13",
+      "end": "2026-12-19",
+      "timezone": "America/Chicago"
+    },
+    "spending_share_by_group": {
+      "_label": "[C] share of closed spending, LLC costs paid personally included",
+      "Family & Personal": 33.9,
+      "LLC paid personally": 22.9,
+      "Food": 19.4,
+      "Housing": 15.0,
+      "Personal care": 6.7,
+      "Subscriptions & Fun": 1.3,
+      "Insurance": 0.9
+    },
+    "tax_per_100": {
+      "payroll_basis": {
+        "_label": "[V]/[C] per $100 gross pay, 2026-12-17 pay stub",
+        "federal_income": 13.13,
+        "federal_social_security": 6.16,
+        "federal_medicare": 1.44,
+        "federal_total": 20.74,
+        "state_income": 5.95,
+        "county": null,
+        "city": null,
+        "school": null
+      },
+      "purchase_basis": {
+        "_label": "per $100 before tax, on the 3 receipts that show tax",
+        "sales_tax_unsplit": 7.49,
+        "_notes": "Sales tax split by level UNVERIFIED. 26 payments have no receipt showing tax: unknown, not zero."
+      }
+    },
+    "trail_depth": {
+      "sales_tax": "T1",
+      "federal_income_withholding": "T1",
+      "social_security_and_medicare_withholding": "T2 (trust funds by law)",
+      "kansas_income_withholding": "T1",
+      "city_property_tax": "T3 (partial)",
+      "voluntary_tax_lottery": "none this week"
+    },
+    "smoke_tests": {
+      "posted_totals_tie_to_bank": "PASS - checking ties to the bank's running balance",
+      "no_double_counts": "PASS - transfers, wallet loads and a card payment excluded",
+      "every_tax_line_split_or_flagged": "PASS - missing receipts flagged as unknown",
+      "net_pay_ties_to_deposits": "PASS"
+    },
+    "late_items_count": 0,
+    "pending_count": 0,
+    "letters_planned": 0
+  },
+  "quality": {
+    "data_as_of": "2026-12-24 (bank statement, card file, Plaid pull 10:55 CT)",
+    "telemetry_gaps": [
+      "Closed late, after the Sunday deadline",
+      "Plaid stopped two days short; bank statement used",
+      "One store card, HSA, a payment wallet and LLC checking not pulled",
+      "Most purchases have no receipt showing tax"
+    ],
+    "open_questions_count": 20,
+    "bbt_idea": "Search every mailbox for receipts before the close",
+    "ai_used": {
+      "_label": "[S] AIs that helped with this close",
+      "tools": [
+        {
+          "service": "Claude",
+          "model": "Opus 5.6",
+          "role": "close-out, ledger, email search, deck, packet"
+        },
+        {
+          "service": "ChatGPT",
+          "model": "GPT-6 Luna",
+          "role": "pulled Plaid transactions to CSV"
+        }
+      ]
+    }
+  },
+  "notice": "© Lean Office Pro LLC — format is LLC intellectual property until the license plan is settled."
+}
