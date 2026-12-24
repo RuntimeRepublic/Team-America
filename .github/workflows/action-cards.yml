@@ -53,12 +53,13 @@ jobs:
             }
 
             // 1. Check a card when it is opened or edited.
-            if (ev === 'issues' && isCard(issue) && ['opened', 'edited'].includes(context.payload.action)) {
+            if (ev === 'issues' && isCard(issue) && ['opened', 'edited', 'labeled', 'reopened'].includes(context.payload.action)) {
               const card = L.parseCard(issue.body || '');
               const p = L.problems(card, today);
               if (p.length) {
-                if (!has(issue, 'needs-fix')) await addLabel(issue.number, 'needs-fix');
-                await say(issue.number, 'This card needs a fix before it can be verified:\n\n' + p.map((x) => '- ' + x).join('\n') + '\n\nEdit the card and it will be checked again.');
+                const first = !has(issue, 'needs-fix');
+                if (first) await addLabel(issue.number, 'needs-fix');
+                if (first || context.payload.action === 'edited') await say(issue.number, 'This card needs a fix before it can be verified:\n\n' + p.map((x) => '- ' + x).join('\n') + '\n\nEdit the card and it will be checked again.');
               } else if (has(issue, 'needs-fix')) {
                 await dropLabel(issue.number, 'needs-fix');
               }
