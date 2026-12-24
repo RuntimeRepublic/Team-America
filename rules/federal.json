@@ -137,14 +137,36 @@
       "id": "00D",
       "name": "Exit and Disengagement",
       "url": "https://github.com/RuntimeRepublic/AGCL-Control-Documents/blob/main/00D_Exit_and_Disengagement_Control.txt",
-      "principle": null,
-      "today": null,
-      "today_why": [],
-      "agcl": null,
-      "agcl_why": [],
-      "sources": [],
-      "status": "UNVERIFIED",
-      "checked": null
+      "principle": "Consent without exit is coercion.",
+      "today": "FAIL",
+      "today_why": [
+        "No exit by non-participation (Rule D7): the income and payroll taxes come out of pay whether or not a person wants the services.",
+        "No exit from retirement systems (Rule D8): Social Security allows only a narrow exemption for members of certain religious groups (26 U.S.C. § 1402(g)).",
+        "An exit penalty (Rule D3): a citizen who renounces citizenship can owe an expatriation tax on assets as if they were sold that day (26 U.S.C. § 877A)."
+      ],
+      "agcl": "WARN",
+      "agcl_why": [
+        "Exit by non-participation: under the FairTax you pay only when you buy something new; used goods and savings are not taxed (current law if passed).",
+        "H.R. 25 repeals the income tax, and with it the expatriation tax.",
+        "Vote 10 lets taxpayers opt out of funding spending the Constitution never authorized (AGCL proposal).",
+        "Gap: nothing in the plan yet lets a citizen leave Social Security itself; this needs a companion bill or a team brainstorm."
+      ],
+      "sources": [
+        {
+          "cite": "26 U.S.C. § 1402(g).",
+          "url": "https://www.law.cornell.edu/uscode/text/26/1402"
+        },
+        {
+          "cite": "26 U.S.C. § 877A.",
+          "url": "https://www.law.cornell.edu/uscode/text/26/877A"
+        },
+        {
+          "cite": "Smart Fair Tax Act, H.R. 25, 119th Cong. (2025).",
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr25ih/xhtml/BILLS-119hr25ih.html"
+        }
+      ],
+      "status": "APPROVED BY JAMES 2026-12-24 (sources UNVERIFIED until a team member checks them)",
+      "checked": "2026-12-24"
     },
     {
       "id": "00E",
@@ -385,6 +407,27 @@
           "text": "And Naboth said to Ahab, The LORD forbid it me, that I should give the inheritance of my fathers unto thee.",
           "ref": "1 Kings 21:3 (KJV)",
           "class": "Precedent: even a king cannot take a family's land"
+        }
+      ],
+      "verified_by": null,
+      "verified": null,
+      "note": "Approved in content by James 2026-12-24; wording to be checked against a printed KJV."
+    },
+    "00D": {
+      "economist": "Friedrich Hayek",
+      "economist_why": "AGCL lineage: planners cannot know what citizens know locally, so exit mechanics must let citizens walk away.",
+      "quote": null,
+      "quote_source": "Summary from AGCL_Doctrinal_Foundations_and_Economic_Lineage.txt; no quote until checked against a Hayek work.",
+      "scripture": [
+        {
+          "text": "Thus saith the LORD God of Israel, Let my people go.",
+          "ref": "Exod. 5:1 (KJV)",
+          "class": "Precedent: exit from bondage"
+        },
+        {
+          "text": "Thou shalt not deliver unto his master the servant which is escaped from his master unto thee.",
+          "ref": "Deut. 23:15 (KJV)",
+          "class": "Principle, applied by Analogy: the law protects the one who leaves"
         }
       ],
       "verified_by": null,
