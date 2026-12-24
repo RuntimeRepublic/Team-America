@@ -1,0 +1,97 @@
+name: Weekly action vote
+
+on:
+  schedule:
+    - cron: '5 23 * * 5'    # Friday 6:05 PM Central in summer (CDT)
+    - cron: '5 0 * * 6'     # Friday 6:05 PM Central in winter (CST)
+    - cron: '17 14 * * 6'   # Saturday morning backup
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency: action-vote
+
+jobs:
+  vote:
+    name: Close the vote, publish the top 3, open next week's vote
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Vote
+        uses: actions/github-script@v7
+        with:
+          script: |
+            const onboarding = require(`${process.env.GITHUB_WORKSPACE}/.github/onboarding/logic.js`);
+            const V = require(`${process.env.GITHUB_WORKSPACE}/.github/action-vote/logic.js`);
+            const owner = context.repo.owner;
+            const repo = context.repo.repo;
+            const now = new Date();
+            const cp = V.chicagoParts(now);
+
+            try { await github.rest.issues.createLabel({ owner, repo, name: V.LABEL, color: '5319e7' }); }
+            catch (error) { if (onboarding.httpStatus(error) !== 422) throw error; }
+
+            const memberCache = {};
+            async function isActiveMember(login) {
+              const k = login.toLowerCase();
+              if (k in memberCache) return memberCache[k];
+              let ok = false;
+              try { await github.rest.repos.getContent({ owner, repo, path: onboarding.memberPathFor(login), ref: 'main' }); ok = true; }
+              catch (error) { if (onboarding.httpStatus(error) !== 404) throw error; }
+              memberCache[k] = ok;
+              return ok;
+            }
+
+            const open = (await github.paginate(github.rest.issues.listForRepo, { owner, repo, labels: V.LABEL, state: 'open', per_page: 100 }))
+              .filter((i) => !i.pull_request);
+
+            let stillOpen = 0;
+            for (const issue of open) {
+              const closeDate = V.closeDateFromTitle(issue.title);
+              if (!closeDate || !V.isClosed(closeDate, now)) { stillOpen++; continue; }
+
+              const comments = await github.paginate(github.rest.issues.listComments, { owner, repo, issue_number: issue.number, per_page: 100 });
+              const proposals = [];
+              for (const c of comments) {
+                if (onboarding.isBot(c.user)) continue;
+                if (!V.parseProposal(c.body)) continue;
+                const reactions = await github.paginate(github.rest.reactions.listForIssueComment, { owner, repo, comment_id: c.id, content: '+1', per_page: 100 });
+                const voters = [];
+                for (const r of reactions) {
+                  if (!r.user || onboarding.isBot(r.user)) continue;
+                  if (await isActiveMember(r.user.login)) voters.push(r.user.login);
+                }
+                proposals.push({ id: c.id, author: c.user.login, body: c.body, voters });
+              }
+              const result = V.tally(proposals, () => true);
+
+              if (result.moves.length) {
+                const data = V.output({ closeDate, issue: issue.number, result, today: cp.date });
+                const next = JSON.stringify(data, null, 2) + '\n';
+                for (let attempt = 1; attempt <= 4; attempt++) {
+                  let sha;
+                  try { sha = (await github.rest.repos.getContent({ owner, repo, path: V.OUT_PATH, ref: 'main' })).data.sha; }
+                  catch (error) { if (onboarding.httpStatus(error) !== 404) throw error; }
+                  try {
+                    await github.rest.repos.createOrUpdateFileContents({ owner, repo, path: V.OUT_PATH, branch: 'main', sha,
+                      message: `Weekly action vote: results from #${issue.number}`, content: Buffer.from(next, 'utf8').toString('base64') });
+                    break;
+                  } catch (error) {
+                    const s = onboarding.httpStatus(error);
+                    if (s !== 409 && s !== 422) throw error;
+                    await new Promise((r) => setTimeout(r, 1500 * attempt));
+                  }
+                }
+              }
+              await github.rest.issues.createComment({ owner, repo, issue_number: issue.number, body: V.resultComment(result) });
+              await github.rest.issues.update({ owner, repo, issue_number: issue.number, state: 'closed', state_reason: 'completed' });
+            }
+
+            if (stillOpen === 0) {
+              const closeDate = V.closingFriday(cp.date, cp.hour);
+              await github.rest.issues.create({ owner, repo, title: V.title(closeDate), body: V.ISSUE_BODY, labels: [V.LABEL] });
+            }

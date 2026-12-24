@@ -1,0 +1,11 @@
+{
+  "format": "actions/1",
+  "bill": "FairTax",
+  "week_of": null,
+  "vote_closed": null,
+  "vote_issue": null,
+  "updated": "2026-12-24",
+  "rule": "Your move this week: the top 3 proposals by active members' thumbs-up votes in the weekly vote issue. Ties at third place are decided by the team's co-leads. Built automatically; do not edit by hand.",
+  "tie_needs_co_leads": false,
+  "moves": []
+}

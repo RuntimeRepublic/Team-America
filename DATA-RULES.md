@@ -27,6 +27,8 @@ Exception — public officials: the names, offices, districts, votes and other o
 | `bills/fairtax/drafts/` | The team's working draft of the bill | Members, by pull request |
 | Action card issues (`action-card` label) | One action by one official, with the official-record link | Any member; a different member verifies with `/verify` |
 | `bills/fairtax/onboard.json`, `onboard.sample.json` | On board list for the website, rebuilt automatically | The action-cards Action |
+| Weekly vote issues (`action-vote` label) | Proposed actions for the week (comments starting `Action:`) and thumbs-up votes | Any member proposes; active members vote |
+| `bills/fairtax/actions.json` | This week's top 3 moves for the website | The weekly action vote Action |
 
 ## data/group-counts.csv columns
 
