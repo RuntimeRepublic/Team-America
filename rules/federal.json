@@ -1,0 +1,229 @@
+{
+  "format": "rules/1",
+  "level": "federal",
+  "government": "United States",
+  "updated": "2026-12-24",
+  "grades": "PASS, WARN, FAIL, or null for not graded yet",
+  "controls": [
+    {
+      "id": "000",
+      "name": "Scripture Chief",
+      "url": "https://github.com/RuntimeRepublic/AGCL-Control-Documents/blob/main/000_Scripture_Chief_Control.txt",
+      "principle": null,
+      "today": null,
+      "today_why": [],
+      "agcl": null,
+      "agcl_why": [],
+      "sources": [],
+      "status": "UNVERIFIED",
+      "checked": null
+    },
+    {
+      "id": "00A",
+      "name": "Authority and Expiration",
+      "url": "https://github.com/RuntimeRepublic/AGCL-Control-Documents/blob/main/00A_Authority_and_Expiration_Control.txt",
+      "principle": null,
+      "today": null,
+      "today_why": [],
+      "agcl": null,
+      "agcl_why": [],
+      "sources": [],
+      "status": "UNVERIFIED",
+      "checked": null
+    },
+    {
+      "id": "00B",
+      "name": "Signal and Non-Interference",
+      "url": "https://github.com/RuntimeRepublic/AGCL-Control-Documents/blob/main/00B_Signal_and_Non-Interference_Control.txt",
+      "principle": null,
+      "today": null,
+      "today_why": [],
+      "agcl": null,
+      "agcl_why": [],
+      "sources": [],
+      "status": "UNVERIFIED",
+      "checked": null
+    },
+    {
+      "id": "00C",
+      "name": "Property Rights and Pooling",
+      "url": "https://github.com/RuntimeRepublic/AGCL-Control-Documents/blob/main/00C_Property_Rights_and_Pooling_Control.txt",
+      "principle": null,
+      "today": null,
+      "today_why": [],
+      "agcl": null,
+      "agcl_why": [],
+      "sources": [],
+      "status": "UNVERIFIED",
+      "checked": null
+    },
+    {
+      "id": "00D",
+      "name": "Exit and Disengagement",
+      "url": "https://github.com/RuntimeRepublic/AGCL-Control-Documents/blob/main/00D_Exit_and_Disengagement_Control.txt",
+      "principle": null,
+      "today": null,
+      "today_why": [],
+      "agcl": null,
+      "agcl_why": [],
+      "sources": [],
+      "status": "UNVERIFIED",
+      "checked": null
+    },
+    {
+      "id": "00E",
+      "name": "Debt and Intergenerational Liability",
+      "url": "https://github.com/RuntimeRepublic/AGCL-Control-Documents/blob/main/00E_Debt_and_Intergenerational_Liability_Control.txt",
+      "principle": null,
+      "today": null,
+      "today_why": [],
+      "agcl": null,
+      "agcl_why": [],
+      "sources": [],
+      "status": "UNVERIFIED",
+      "checked": null
+    },
+    {
+      "id": "00F",
+      "name": "Uncertainty and Black-Swan Stress",
+      "url": "https://github.com/RuntimeRepublic/AGCL-Control-Documents/blob/main/00F_Uncertainty_and_Black-Swan_Stress_Control.txt",
+      "principle": null,
+      "today": null,
+      "today_why": [],
+      "agcl": null,
+      "agcl_why": [],
+      "sources": [],
+      "status": "UNVERIFIED",
+      "checked": null
+    },
+    {
+      "id": "00G",
+      "name": "Transparency and Public Ledger",
+      "url": "https://github.com/RuntimeRepublic/AGCL-Control-Documents/blob/main/00G_Transparency_and_Public_Ledger_Control.txt",
+      "principle": "Citizens may be governed only by what they can see.",
+      "today": "FAIL",
+      "today_why": [
+        "The employer half of payroll tax never appears on the pay stub.",
+        "Federal taxes inside prices never appear on a receipt.",
+        "Your own tax dollars cannot be traced to programs: Telemetry level 3 of 5 (USASpending.gov)."
+      ],
+      "agcl": "PASS",
+      "agcl_why": [
+        "Vote 1, FairTax H.R. 25: one tax, printed on every receipt (current law if passed).",
+        "Vote 10, public ledger: every tax dollar traced to the program that spent it (AGCL proposal)."
+      ],
+      "sources": [
+        {
+          "label": "USASpending.gov",
+          "url": "https://www.usaspending.gov/"
+        },
+        {
+          "label": "H.R. 25 (119th Congress)",
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr25ih/xhtml/BILLS-119hr25ih.html"
+        }
+      ],
+      "status": "UNVERIFIED",
+      "checked": "2026-12-24"
+    },
+    {
+      "id": "00H",
+      "name": "Constitutional Compatibility",
+      "url": "https://github.com/RuntimeRepublic/AGCL-Control-Documents/blob/main/00H_Constitutional_Compatibility_Control.txt",
+      "principle": null,
+      "today": null,
+      "today_why": [],
+      "agcl": null,
+      "agcl_why": [],
+      "sources": [],
+      "status": "UNVERIFIED",
+      "checked": null
+    },
+    {
+      "id": "00I",
+      "name": "Enforcement and Remedy",
+      "url": "https://github.com/RuntimeRepublic/AGCL-Control-Documents/blob/main/00I_Enforcement_and_Remedy_Control.txt",
+      "principle": null,
+      "today": null,
+      "today_why": [],
+      "agcl": null,
+      "agcl_why": [],
+      "sources": [],
+      "status": "UNVERIFIED",
+      "checked": null
+    },
+    {
+      "id": "00J",
+      "name": "System Amendment and Version",
+      "url": "https://github.com/RuntimeRepublic/AGCL-Control-Documents/blob/main/00J_System_Amendment_and_Version_Control.txt",
+      "principle": null,
+      "today": null,
+      "today_why": [],
+      "agcl": null,
+      "agcl_why": [],
+      "sources": [],
+      "status": "UNVERIFIED",
+      "checked": null
+    },
+    {
+      "id": "00K",
+      "name": "Citizen Supremacy and Border Integrity",
+      "url": "https://github.com/RuntimeRepublic/AGCL-Control-Documents/blob/main/00K_Citizen_Supremacy_and_Border_Integrity_Control.txt",
+      "principle": null,
+      "today": null,
+      "today_why": [],
+      "agcl": null,
+      "agcl_why": [],
+      "sources": [],
+      "status": "UNVERIFIED",
+      "checked": null
+    },
+    {
+      "id": "00L",
+      "name": "Smoke Test and Citizen Trigger",
+      "url": "https://github.com/RuntimeRepublic/AGCL-Control-Documents/blob/main/00L_Smoke_Test_and_Citizen_Trigger_Control.txt",
+      "principle": null,
+      "today": null,
+      "today_why": [],
+      "agcl": null,
+      "agcl_why": [],
+      "sources": [],
+      "status": "UNVERIFIED",
+      "checked": null
+    },
+    {
+      "id": "00M",
+      "name": "Lesser Magistrate and Interposition",
+      "url": "https://github.com/RuntimeRepublic/AGCL-Control-Documents/blob/main/00M_Lesser_Magistrate_and_Interposition_Control.txt",
+      "principle": null,
+      "today": null,
+      "today_why": [],
+      "agcl": null,
+      "agcl_why": [],
+      "sources": [],
+      "status": "UNVERIFIED",
+      "checked": null
+    }
+  ],
+  "fixed_quotes": {
+    "00G": {
+      "economist": "Adam Smith",
+      "economist_why": "AGCL lineage: visible taxation and voluntary exchange; coercion destroys the signal.",
+      "quote": "The tax which each individual is bound to pay ought to be certain, and not arbitrary.",
+      "quote_source": "The Wealth of Nations (1776), Book V, Chapter 2, second maxim. Public domain.",
+      "scripture": [
+        {
+          "text": "A false balance is abomination to the LORD: but a just weight is his delight.",
+          "ref": "Proverbs 11:1",
+          "class": "Command (000, A4)"
+        },
+        {
+          "text": "Ye shall do no unrighteousness in judgment, in meteyard, in weight, or in measure.",
+          "ref": "Leviticus 19:35",
+          "class": "Command (000, A4)"
+        }
+      ],
+      "verified_by": "James Hodges",
+      "verified": "2026-12-24"
+    }
+  }
+}
