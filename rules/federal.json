@@ -172,14 +172,30 @@
       "id": "00E",
       "name": "Debt and Intergenerational Liability",
       "url": "https://github.com/RuntimeRepublic/AGCL-Control-Documents/blob/main/00E_Debt_and_Intergenerational_Liability_Control.txt",
-      "principle": null,
-      "today": null,
-      "today_why": [],
-      "agcl": null,
-      "agcl_why": [],
-      "sources": [],
-      "status": "UNVERIFIED",
-      "checked": null
+      "principle": "Debt is deferred authority. If authority must expire, so must debt.",
+      "today": "FAIL",
+      "today_why": [
+        "No end date (Rules E2, E7): the national debt was $40,866,811,799,353 on December 21, 2026, and still growing. Treasury pays interest and rolls maturing debt into new debt instead of paying it down.",
+        "Promises without assets (Rules E4, E13, E14): the Social Security Trustees report the program cannot pay full scheduled benefits once its trust funds run out. A promise is a debt, and this one is left to the next generation."
+      ],
+      "agcl": "PASS",
+      "agcl_why": [
+        "Vote 14, National Debt Elimination Act: caps borrowing, requires yearly reduction, and pays the debt to zero by July 4, 2076 (AGCL proposal).",
+        "Taxpayer Supremacy Lock, Sections 1-2: no new debt, and a promise is a debt counted at full value (AGCL proposal).",
+        "Vote 6, R72 accounts: Treasury borrows first from citizens, so government becomes the borrower and citizens the lenders (AGCL proposal)."
+      ],
+      "sources": [
+        {
+          "cite": "U.S. Department of the Treasury, Bureau of the Fiscal Service, \"Debt to the Penny,\" accessed December 21, 2026.",
+          "url": "https://fiscaldata.treasury.gov/datasets/debt-to-the-penny/"
+        },
+        {
+          "cite": "Social Security Administration, Board of Trustees, \"Annual Report of the Board of Trustees of the Federal Old-Age and Survivors Insurance and Federal Disability Insurance Trust Funds,\" latest report.",
+          "url": "https://www.ssa.gov/oact/tr/"
+        }
+      ],
+      "status": "APPROVED BY JAMES 2026-12-24 (sources UNVERIFIED until a team member checks them)",
+      "checked": "2026-12-24"
     },
     {
       "id": "00F",
@@ -433,6 +449,32 @@
       "verified_by": null,
       "verified": null,
       "note": "Approved in content by James 2026-12-24; wording to be checked against a printed KJV."
+    },
+    "00E": {
+      "economist": "Alexander Hamilton",
+      "economist_why": "AGCL lineage: public credit must be bounded by discipline, time and ownership.",
+      "quote": "...the creation of debt should always be accompanied with the means of extinguishment.",
+      "quote_source": "Alexander Hamilton, report on public credit to the House of Representatives. UNVERIFIED: confirm whether the 1790 Report on Public Credit or the 1795 Report on a Plan for the Further Support of Public Credit, with page (Founders Online, founders.archives.gov). Public domain.",
+      "scripture": [
+        {
+          "text": "Owe no man any thing, but to love one another.",
+          "ref": "Rom. 13:8 (KJV)",
+          "class": "Command (000, A4)"
+        },
+        {
+          "text": "The rich ruleth over the poor, and the borrower is servant to the lender.",
+          "ref": "Prov. 22:7 (KJV)",
+          "class": "Principle; applied to government by Analogy (000, A11)"
+        },
+        {
+          "text": "The wicked borroweth, and payeth not again.",
+          "ref": "Ps. 37:21 (KJV)",
+          "class": "Counter-text (000, A10): debts are paid; release is a set term agreed in advance, never repudiation"
+        }
+      ],
+      "verified_by": null,
+      "verified": null,
+      "note": "Approved in content by James 2026-12-24; Hamilton source and KJV wording to be checked."
     }
   },
   "citation_style": "Chicago Manual of Style (Turabian), notes and bibliography; Scripture as book chapter:verse (KJV)."
