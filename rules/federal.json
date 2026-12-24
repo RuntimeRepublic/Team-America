@@ -1,0 +1,359 @@
+{
+  "format": "rules/1",
+  "level": "federal",
+  "government": "United States",
+  "updated": "2026-12-24",
+  "grades": "PASS, WARN, FAIL, or null for not graded yet",
+  "controls": [
+    {
+      "id": "000",
+      "name": "Scripture Chief",
+      "url": "https://github.com/RuntimeRepublic/AGCL-Control-Documents/blob/main/000_Scripture_Chief_Control.txt",
+      "principle": "Every authority traces to God, and every rule is tested against His Word read whole.",
+      "today": "FAIL",
+      "today_why": [
+        "Federal income and payroll taxes take about 20% of the sample household's pay ($16,158 of $80,780), double the \"tenth\" that 1 Samuel 8 records as a warning.",
+        "Credits and brackets treat households differently; the Regulative Principles of Liberty require a rule that blesses all alike (RP4).",
+        "Property is not protected: the IRS can levy pay and bank accounts without going to court first (26 U.S.C. 6331) (RP5).",
+        "Government innovates beyond the written standard at every level; silence restricts and never grants (RP2, RP3)."
+      ],
+      "agcl": "WARN",
+      "agcl_why": [
+        "The FairTax nets about 6.4% of pay after the prebate ($5,162), and the prebate is equal for every household (RP4). H.R. 25 is current law if passed.",
+        "A narrower seizure power remains for unpaid sales tax (H.R. 25, sec. 602).",
+        "The tithing question in this control is PENDING a Ruling under Rule S3."
+      ],
+      "sources": [
+        {
+          "cite": "26 U.S.C. § 6331 (levy and distraint).",
+          "url": "https://www.law.cornell.edu/uscode/text/26/6331"
+        },
+        {
+          "cite": "U.S. Const. amend. X.",
+          "url": "https://constitution.congress.gov/constitution/amendment-10/"
+        },
+        {
+          "cite": "Smart Fair Tax Act, H.R. 25, 119th Cong. (2025), sec. 602.",
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr25ih/xhtml/BILLS-119hr25ih.html"
+        }
+      ],
+      "status": "APPROVED BY JAMES 2026-12-24 (sources UNVERIFIED until a team member checks them)",
+      "checked": "2026-12-24",
+      "notes": [
+        "Tribute follows protection: Caesar's dues follow Caesar's duties, and controlling the border is one of them. No border control, no government (00K, Rule K8).",
+        "The Regulative Principles of Liberty are the Regulative Principle of Worship applied to civil government: what is not authorized is forbidden. Government may not innovate at any level (founder's statement, 2026-12-24).",
+        "A document-controlled constitutional republic must work at every level of government, or the Tenth Amendment is only a suggestion (founder's statement, 2026-12-24)."
+      ]
+    },
+    {
+      "id": "00A",
+      "name": "Authority and Expiration",
+      "url": "https://github.com/RuntimeRepublic/AGCL-Control-Documents/blob/main/00A_Authority_and_Expiration_Control.txt",
+      "principle": "All authority is conditional, temporary, and revocable by structure.",
+      "today": "FAIL",
+      "today_why": [
+        "The income tax and payroll taxes have no expiration date; they run until Congress repeals them (Rule A1).",
+        "The 2025 One Big Beautiful Bill Act made the tax brackets permanent instead of giving them an expiration date.",
+        "The Internal Revenue Code makes none of the six declarations 00A requires at creation (purpose, scope, duration, performance metrics, exit condition, constitutional basis)."
+      ],
+      "agcl": "WARN",
+      "agcl_why": [
+        "Vote 9 (Federal NBBF) gives every program a review date, metrics and an exit every four months; the Enumerated Credit Act ends continuing resolutions (AGCL proposals).",
+        "H.R. 25, Title IV ends the sales tax if the Sixteenth Amendment is not repealed within 7 years (current law if passed).",
+        "After that, the FairTax rate itself has no regular authorization window; a companion bill would be needed, not a change to H.R. 25."
+      ],
+      "sources": [
+        {
+          "cite": "Smart Fair Tax Act, H.R. 25, 119th Cong. (2025), tit. IV, sec. 401.",
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr25ih/xhtml/BILLS-119hr25ih.html"
+        },
+        {
+          "cite": "Internal Revenue Service, \"IRS Releases Tax Inflation Adjustments for Tax Year 2026, Including Amendments from the One, Big, Beautiful Bill,\" accessed December 24, 2026.",
+          "url": "https://www.irs.gov/newsroom/irs-releases-tax-inflation-adjustments-for-tax-year-2026-including-amendments-from-the-one-big-beautiful-bill"
+        }
+      ],
+      "status": "APPROVED BY JAMES 2026-12-24 (sources UNVERIFIED until a team member checks them)",
+      "checked": "2026-12-24"
+    },
+    {
+      "id": "00B",
+      "name": "Signal and Non-Interference",
+      "url": "https://github.com/RuntimeRepublic/AGCL-Control-Documents/blob/main/00B_Signal_and_Non-Interference_Control.txt",
+      "principle": "Authority must adapt to reality. Reality must never be adapted to authority.",
+      "today": "FAIL",
+      "today_why": [
+        "The tax signal is filtered before the payer sees it (Rule B1): withholding takes the tax before pay arrives, the employer half of payroll tax never shows on the pay stub, and federal tax inside prices never shows on a receipt.",
+        "Silence is interference (Rule B2): during the 2025 lapse in appropriations the Bureau of Labor Statistics did not collect October 2025 price data, so it cannot publish the 12-month change for October 2026."
+      ],
+      "agcl": "PASS",
+      "agcl_why": [
+        "Vote 1, FairTax: the tax is printed on every receipt, a direct signal to the payer at each purchase (current law if passed).",
+        "Vote 9, Federal NBBF: every program publishes what it spent and what it achieved on a fixed four-month schedule (AGCL proposal).",
+        "Vote 10, public ledger: raw spending data published without filtering (AGCL proposal)."
+      ],
+      "sources": [
+        {
+          "cite": "U.S. Bureau of Labor Statistics, \"Consumer Price Index – November 2026,\" news release USDL-26-1764, December 10, 2026.",
+          "url": "https://www.bls.gov/news.release/archives/cpi_12102026.htm"
+        },
+        {
+          "cite": "Smart Fair Tax Act, H.R. 25, 119th Cong. (2025).",
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr25ih/xhtml/BILLS-119hr25ih.html"
+        }
+      ],
+      "status": "APPROVED BY JAMES 2026-12-24 (sources UNVERIFIED until a team member checks them)",
+      "checked": "2026-12-24"
+    },
+    {
+      "id": "00C",
+      "name": "Property Rights and Pooling",
+      "url": "https://github.com/RuntimeRepublic/AGCL-Control-Documents/blob/main/00C_Property_Rights_and_Pooling_Control.txt",
+      "principle": null,
+      "today": null,
+      "today_why": [],
+      "agcl": null,
+      "agcl_why": [],
+      "sources": [],
+      "status": "UNVERIFIED",
+      "checked": null
+    },
+    {
+      "id": "00D",
+      "name": "Exit and Disengagement",
+      "url": "https://github.com/RuntimeRepublic/AGCL-Control-Documents/blob/main/00D_Exit_and_Disengagement_Control.txt",
+      "principle": null,
+      "today": null,
+      "today_why": [],
+      "agcl": null,
+      "agcl_why": [],
+      "sources": [],
+      "status": "UNVERIFIED",
+      "checked": null
+    },
+    {
+      "id": "00E",
+      "name": "Debt and Intergenerational Liability",
+      "url": "https://github.com/RuntimeRepublic/AGCL-Control-Documents/blob/main/00E_Debt_and_Intergenerational_Liability_Control.txt",
+      "principle": null,
+      "today": null,
+      "today_why": [],
+      "agcl": null,
+      "agcl_why": [],
+      "sources": [],
+      "status": "UNVERIFIED",
+      "checked": null
+    },
+    {
+      "id": "00F",
+      "name": "Uncertainty and Black-Swan Stress",
+      "url": "https://github.com/RuntimeRepublic/AGCL-Control-Documents/blob/main/00F_Uncertainty_and_Black-Swan_Stress_Control.txt",
+      "principle": null,
+      "today": null,
+      "today_why": [],
+      "agcl": null,
+      "agcl_why": [],
+      "sources": [],
+      "status": "UNVERIFIED",
+      "checked": null
+    },
+    {
+      "id": "00G",
+      "name": "Transparency and Public Ledger",
+      "url": "https://github.com/RuntimeRepublic/AGCL-Control-Documents/blob/main/00G_Transparency_and_Public_Ledger_Control.txt",
+      "principle": "Citizens may be governed only by what they can see.",
+      "today": "FAIL",
+      "today_why": [
+        "The employer half of payroll tax never appears on the pay stub.",
+        "Federal taxes inside prices never appear on a receipt.",
+        "Your own tax dollars cannot be traced to programs: Telemetry level 3 of 5 (USASpending.gov)."
+      ],
+      "agcl": "PASS",
+      "agcl_why": [
+        "Vote 1, FairTax H.R. 25: one tax, printed on every receipt (current law if passed).",
+        "Vote 10, public ledger: every tax dollar traced to the program that spent it (AGCL proposal)."
+      ],
+      "sources": [
+        {
+          "cite": "USAspending.gov, U.S. Department of the Treasury, accessed December 24, 2026.",
+          "url": "https://www.usaspending.gov/"
+        },
+        {
+          "cite": "Smart Fair Tax Act, H.R. 25, 119th Cong. (2025).",
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr25ih/xhtml/BILLS-119hr25ih.html"
+        }
+      ],
+      "status": "UNVERIFIED",
+      "checked": "2026-12-24"
+    },
+    {
+      "id": "00H",
+      "name": "Constitutional Compatibility",
+      "url": "https://github.com/RuntimeRepublic/AGCL-Control-Documents/blob/main/00H_Constitutional_Compatibility_Control.txt",
+      "principle": null,
+      "today": null,
+      "today_why": [],
+      "agcl": null,
+      "agcl_why": [],
+      "sources": [],
+      "status": "UNVERIFIED",
+      "checked": null
+    },
+    {
+      "id": "00I",
+      "name": "Enforcement and Remedy",
+      "url": "https://github.com/RuntimeRepublic/AGCL-Control-Documents/blob/main/00I_Enforcement_and_Remedy_Control.txt",
+      "principle": null,
+      "today": null,
+      "today_why": [],
+      "agcl": null,
+      "agcl_why": [],
+      "sources": [],
+      "status": "UNVERIFIED",
+      "checked": null
+    },
+    {
+      "id": "00J",
+      "name": "System Amendment and Version",
+      "url": "https://github.com/RuntimeRepublic/AGCL-Control-Documents/blob/main/00J_System_Amendment_and_Version_Control.txt",
+      "principle": null,
+      "today": null,
+      "today_why": [],
+      "agcl": null,
+      "agcl_why": [],
+      "sources": [],
+      "status": "UNVERIFIED",
+      "checked": null
+    },
+    {
+      "id": "00K",
+      "name": "Citizen Supremacy and Border Integrity",
+      "url": "https://github.com/RuntimeRepublic/AGCL-Control-Documents/blob/main/00K_Citizen_Supremacy_and_Border_Integrity_Control.txt",
+      "principle": null,
+      "today": null,
+      "today_why": [],
+      "agcl": null,
+      "agcl_why": [],
+      "sources": [],
+      "status": "UNVERIFIED",
+      "checked": null
+    },
+    {
+      "id": "00L",
+      "name": "Smoke Test and Citizen Trigger",
+      "url": "https://github.com/RuntimeRepublic/AGCL-Control-Documents/blob/main/00L_Smoke_Test_and_Citizen_Trigger_Control.txt",
+      "principle": null,
+      "today": null,
+      "today_why": [],
+      "agcl": null,
+      "agcl_why": [],
+      "sources": [],
+      "status": "UNVERIFIED",
+      "checked": null
+    },
+    {
+      "id": "00M",
+      "name": "Lesser Magistrate and Interposition",
+      "url": "https://github.com/RuntimeRepublic/AGCL-Control-Documents/blob/main/00M_Lesser_Magistrate_and_Interposition_Control.txt",
+      "principle": null,
+      "today": null,
+      "today_why": [],
+      "agcl": null,
+      "agcl_why": [],
+      "sources": [],
+      "status": "UNVERIFIED",
+      "checked": null
+    }
+  ],
+  "fixed_quotes": {
+    "00G": {
+      "economist": "Adam Smith",
+      "economist_why": "AGCL lineage: visible taxation and voluntary exchange; coercion destroys the signal.",
+      "quote": "The tax which each individual is bound to pay ought to be certain, and not arbitrary.",
+      "quote_source": "Adam Smith, An Inquiry into the Nature and Causes of the Wealth of Nations (London: W. Strahan and T. Cadell, 1776), bk. 5, chap. 2. Public domain.",
+      "scripture": [
+        {
+          "text": "A false balance is abomination to the LORD: but a just weight is his delight.",
+          "ref": "Prov. 11:1 (KJV)",
+          "class": "Command (000, A4)"
+        },
+        {
+          "text": "Ye shall do no unrighteousness in judgment, in meteyard, in weight, or in measure.",
+          "ref": "Lev. 19:35 (KJV)",
+          "class": "Command (000, A4)"
+        }
+      ],
+      "verified_by": null,
+      "verified": null,
+      "note": "Drafted by Claude 2026-12-24 from the public-domain texts; a person must check each quote against the book before setting verified_by."
+    },
+    "000": {
+      "economist": "Samuel Rutherford",
+      "economist_why": "AGCL lineage: no authority stands above the law that grants it. The title Lex, Rex means \"the law is king.\"",
+      "quote": null,
+      "quote_source": "Samuel Rutherford, Lex, Rex: or, The Law and the Prince (London: John Field, 1644). Title only; no sentence quoted until checked against the book.",
+      "scripture": [
+        {
+          "text": "Render therefore unto Caesar the things which are Caesar's; and unto God the things that are God's.",
+          "ref": "Matt. 22:21 (KJV)",
+          "class": "Command (000, A9)"
+        },
+        {
+          "text": "And he will take the tenth of your seed, and of your vineyards, and give to his officers, and to his servants.",
+          "ref": "1 Sam. 8:15 (KJV)",
+          "class": "Precedent, warning (000, A9)"
+        },
+        {
+          "text": "Render therefore to all their dues: tribute to whom tribute is due; custom to whom custom; fear to whom fear; honour to whom honour.",
+          "ref": "Rom. 13:7 (KJV)",
+          "class": "Counter-text (000, A9): tribute is owed for the function actually performed"
+        }
+      ],
+      "verified_by": null,
+      "verified": null,
+      "note": "Drafted by Claude 2026-12-24 from the KJV; approved in content by James 2026-12-24; a person checks the wording against a printed KJV before setting verified_by."
+    },
+    "00A": {
+      "economist": "Milton Friedman",
+      "economist_why": "AGCL lineage: rules outperform discretion over time; automatic expiration removes discretion.",
+      "quote": null,
+      "quote_source": "Summary from AGCL_Doctrinal_Foundations_and_Economic_Lineage.txt; no quote until checked against a Friedman book (under copyright).",
+      "scripture": [
+        {
+          "text": "At the end of every seven years thou shalt make a release.",
+          "ref": "Deut. 15:1 (KJV)",
+          "class": "Command to Israel; applied by Analogy (000, A10)"
+        },
+        {
+          "text": "And ye shall hallow the fiftieth year, and proclaim liberty throughout all the land unto all the inhabitants thereof: it shall be a jubile unto you.",
+          "ref": "Lev. 25:10 (KJV)",
+          "class": "Analogy (000, RP5)"
+        }
+      ],
+      "verified_by": null,
+      "verified": null,
+      "note": "Approved in content by James 2026-12-24; wording to be checked against a printed KJV."
+    },
+    "00B": {
+      "economist": "Friedrich Hayek",
+      "economist_why": "AGCL lineage: dispersed knowledge cannot be centralized without distortion; planners cannot know what citizens know locally.",
+      "quote": null,
+      "quote_source": "Summary from AGCL_Doctrinal_Foundations_and_Economic_Lineage.txt; no quote until checked against Hayek's text (under copyright).",
+      "scripture": [
+        {
+          "text": "For every one that doeth evil hateth the light, neither cometh to the light, lest his deeds should be reproved.",
+          "ref": "John 3:20 (KJV)",
+          "class": "Principle"
+        },
+        {
+          "text": "He that is first in his own cause seemeth just; but his neighbour cometh and searcheth him.",
+          "ref": "Prov. 18:17 (KJV)",
+          "class": "Principle, applied by Analogy: an official's own report is not the signal until others can check it"
+        }
+      ],
+      "verified_by": null,
+      "verified": null,
+      "note": "Approved in content by James 2026-12-24; wording to be checked against a printed KJV."
+    }
+  },
+  "citation_style": "Chicago Manual of Style (Turabian), notes and bibliography; Scripture as book chapter:verse (KJV)."
+}
