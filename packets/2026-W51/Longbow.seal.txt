@@ -1,0 +1,8 @@
+week: 2026-W51
+call_sign: Longbow
+seal_version: 1
+sealed_at: 2026-12-24T13:37:24-06:00
+folders: 8
+files: 20
+folder_hashmark: a9a5539c1ef424b3d1ce4a57a6d2334a304896523999389496fff2c2da62d9b3
+packet_sha256: 707b6169076aa198785f9abed68a3e6a67e95b1a989f633f2d9c63bbc1b69b08
