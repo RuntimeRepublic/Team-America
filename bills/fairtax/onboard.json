@@ -1,0 +1,21 @@
+{
+  "format": "onboard/1",
+  "bill": "FairTax",
+  "updated": "2026-12-24",
+  "rule": "On board: a verified action on the official record that moves the bill toward a recorded vote, listed for 7 days. In the way: every other member; doing nothing counts. Claims from newsletters or press releases are leads only. Built automatically from verified Action cards; do not edit by hand.",
+  "counts": {
+    "house": {
+      "on_board": 0,
+      "in_the_way": 435,
+      "seats": 435
+    },
+    "senate": {
+      "on_board": 0,
+      "in_the_way": 100,
+      "seats": 100
+    }
+  },
+  "on_board": [],
+  "recorded_opposition": [],
+  "claimed_not_in_record": []
+}

@@ -27,7 +27,7 @@ Do these once a week, before the Saturday team report.
 1. **Bill status.** Which FairTax bill number is live this Congress (see `lineage.yml`)? Is it still in committee? Count its legislative days in committee (Congress.gov "Actions" tab). The 30-day clock starts over when the bill is refiled.
 2. **Discharge petition.** Is there one? Who signed it this week, and who removed a name? (The House Clerk's discharge petition page.)
 3. **Floor action.** Was there any floor vote or motion touching the bill? Who demanded the recorded vote, and was it voice-voted? (The House Clerk's roll call votes and the Congressional Record.)
-4. **Write it down.** Open one card for each member who acted, with:
+4. **Write it down.** Open one **Action card** (see [ACTION-CARDS.md](ACTION-CARDS.md)) for each member who acted, with:
    - the member's name and district (public record),
    - the action and the date,
    - a link to the official source,
