@@ -222,8 +222,9 @@
           "class": "Command (000, A4)"
         }
       ],
-      "verified_by": "James Hodges",
-      "verified": "2026-12-24"
+      "verified_by": null,
+      "verified": null,
+      "note": "Drafted by Claude 2026-12-24 from the public-domain texts; a person must check each quote against the book before setting verified_by."
     }
   }
 }
