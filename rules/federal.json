@@ -401,14 +401,36 @@
       "id": "00L",
       "name": "Smoke Test and Citizen Trigger",
       "url": "https://github.com/RuntimeRepublic/AGCL-Control-Documents/blob/main/00L_Smoke_Test_and_Citizen_Trigger_Control.txt",
-      "principle": null,
-      "today": null,
-      "today_why": [],
-      "agcl": null,
-      "agcl_why": [],
-      "sources": [],
-      "status": "UNVERIFIED",
-      "checked": null
+      "principle": "A standard without a test is a suggestion. A test without a citizen trigger is a report no one must read.",
+      "today": "FAIL",
+      "today_why": [
+        "No test cards (Rules L1, L2): agencies file performance plans and reports under the GPRA Modernization Act of 2010, but these are not pass/fail tests, and a missed goal triggers nothing.",
+        "No citizen trigger (Rules L4, L5): a taxpayer has no presumed standing (Frothingham v. Mellon, see 00I), and a challenge costs lawyers and filing fees.",
+        "Burden on the citizen (Rule L8): the citizen must prove the government wrong. Under L8 the government proves compliance within 14 days, and silence equals failure."
+      ],
+      "agcl": "WARN",
+      "agcl_why": [
+        "Vote 9, Federal NBBF: every program answers every four months, a regular smoke test (AGCL proposal).",
+        "Point 08, National Jury Reform Amendment and Jury Implementation Act: a citizen jury decides the facts, the elders at the gate (Rule L9) (AGCL proposal).",
+        "Taxpayer Supremacy Lock, Section 9: any taxpayer may sue to enforce it (AGCL proposal; still an open decision: taxpayers and States, or States only).",
+        "Gap: no bill yet makes filing free with no lawyer needed, or puts the 14-day burden on government; team brainstorm needed."
+      ],
+      "sources": [
+        {
+          "cite": "GPRA Modernization Act of 2010, Pub. L. No. 111-352, 124 Stat. 3866 (2011).",
+          "url": "https://www.congress.gov/bill/111th-congress/house-bill/2142"
+        },
+        {
+          "cite": "Frothingham v. Mellon, 262 U.S. 447 (1923).",
+          "url": "https://supreme.justia.com/cases/federal/us/262/447/"
+        }
+      ],
+      "status": "APPROVED BY JAMES 2026-12-24 (draft control; sources UNVERIFIED until a team member checks them)",
+      "checked": "2026-12-24",
+      "draft_control": true,
+      "notes": [
+        "00L is a draft control (version 0.1, not adopted). Grades show as provisional until it is adopted."
+      ]
     },
     {
       "id": "00M",
@@ -696,6 +718,37 @@
       "verified_by": null,
       "verified": null,
       "note": "Approved in content by James 2026-12-24; quote and KJV wording to be checked."
+    },
+    "00L": {
+      "economist": "James M. Buchanan",
+      "economist_why": "AGCL lineage: public choice; officials respond to incentives, so government must be bound by rules with tests and triggers.",
+      "quote": null,
+      "quote_source": "Summary only (copyrighted): James M. Buchanan and Gordon Tullock, The Calculus of Consent (Ann Arbor: University of Michigan Press, 1962). Officials respond to incentives like anyone else, so good government depends on rules that bind them, not on good intentions.",
+      "scripture": [
+        {
+          "text": "Judges and officers shalt thou make thee in all thy gates... and they shall judge the people with just judgment.",
+          "ref": "Deut. 16:18 (KJV)",
+          "class": "Precedent (Rule L9)"
+        },
+        {
+          "text": "Ye shall not afflict any widow, or fatherless child.",
+          "ref": "Exod. 22:22 (KJV)",
+          "class": "Command (Rule L12, the weak heard first)"
+        },
+        {
+          "text": "Avenge me of mine adversary.",
+          "ref": "Luke 18:3 (KJV)",
+          "class": "Precedent: the persistent widow pulls the trigger"
+        },
+        {
+          "text": "Avenge not yourselves.",
+          "ref": "Rom. 12:19 (KJV)",
+          "class": "Counter-text: Rule L13, no self-help, only lawful process"
+        }
+      ],
+      "verified_by": null,
+      "verified": null,
+      "note": "Approved in content by James 2026-12-24; summary and KJV wording to be checked."
     }
   },
   "citation_style": "Chicago Manual of Style (Turabian), notes and bibliography; Scripture as book chapter:verse (KJV)."
