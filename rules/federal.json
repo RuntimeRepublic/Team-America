@@ -436,14 +436,39 @@
       "id": "00M",
       "name": "Lesser Magistrate and Interposition",
       "url": "https://github.com/RuntimeRepublic/AGCL-Control-Documents/blob/main/00M_Lesser_Magistrate_and_Interposition_Control.txt",
-      "principle": null,
-      "today": null,
-      "today_why": [],
-      "agcl": null,
-      "agcl_why": [],
-      "sources": [],
-      "status": "UNVERIFIED",
-      "checked": null
+      "principle": "The law is king, not the king the law. Correction comes by lawful steps, in order, on the public record. Private persons never take the sword.",
+      "today": "WARN",
+      "today_why": [
+        "Lawful steps exist: petition is protected by the First Amendment; states may decline to carry out federal programs under the anti-commandeering rule (Printz v. United States, 521 U.S. 898 (1997); Murphy v. NCAA, 584 U.S. 453 (2018)), which is lawful interposition (Rule M5); and Article V lets the states call a convention.",
+        "No ordered, recorded sequence (Rules M2, M3): grievances are not kept on a public ledger, officials need not answer petitions, and replies are not logged."
+      ],
+      "agcl": "PASS",
+      "agcl_why": [
+        "Teams act at Steps 1-5 only (Rule M11): documented test failures, letters with every reply logged (Team America letter workflow), public appeals and lawful lawsuits (AGCL proposal).",
+        "Confirmed alerts only (Rule M12): a second team reruns a failed test before it travels (AGCL proposal).",
+        "Lawful civil bodies act by recorded vote: the Async Convention, one recorded vote per state (AGCL proposal).",
+        "No force by private persons, ever (Rules M8, M11; 00L Rule L13)."
+      ],
+      "sources": [
+        {
+          "cite": "Printz v. United States, 521 U.S. 898 (1997).",
+          "url": "https://supreme.justia.com/cases/federal/us/521/898/"
+        },
+        {
+          "cite": "Murphy v. National Collegiate Athletic Association, 584 U.S. 453 (2018).",
+          "url": "https://www.supremecourt.gov/opinions/17pdf/16-476_dbfi.pdf"
+        },
+        {
+          "cite": "U.S. Constitution, amend. I; art. V.",
+          "url": "https://constitution.congress.gov/constitution/"
+        }
+      ],
+      "status": "APPROVED BY JAMES 2026-12-24 (draft control; sources UNVERIFIED until a team member checks them)",
+      "checked": "2026-12-24",
+      "draft_control": true,
+      "notes": [
+        "00M is a draft control (version 0.1, not adopted). Grades show as provisional until it is adopted."
+      ]
     }
   ],
   "fixed_quotes": {
@@ -749,6 +774,32 @@
       "verified_by": null,
       "verified": null,
       "note": "Approved in content by James 2026-12-24; summary and KJV wording to be checked."
+    },
+    "00M": {
+      "economist": "John Locke",
+      "economist_why": "AGCL lineage: the long train of abuses; correction by the people through lawful bodies, the source of Rule M1 and the Declaration.",
+      "quote": "a long train of abuses, prevarications, and artifices, all tending the same way",
+      "quote_source": "John Locke, Second Treatise of Government (1689), sec. 225. Public domain. UNVERIFIED: confirm section number against a printed edition.",
+      "scripture": [
+        {
+          "text": "We ought to obey God rather than men.",
+          "ref": "Acts 5:29 (KJV)",
+          "class": "Principle"
+        },
+        {
+          "text": "So the people rescued Jonathan, that he died not.",
+          "ref": "1 Sam. 14:45 (KJV)",
+          "class": "Precedent: the people stopped an unjust royal oath without violence"
+        },
+        {
+          "text": "All they that take the sword shall perish with the sword.",
+          "ref": "Matt. 26:52 (KJV)",
+          "class": "Counter-text: Rules M8, M11, private persons never take the sword"
+        }
+      ],
+      "verified_by": null,
+      "verified": null,
+      "note": "Approved in content by James 2026-12-24; Locke section and KJV wording to be checked."
     }
   },
   "citation_style": "Chicago Manual of Style (Turabian), notes and bibliography; Scripture as book chapter:verse (KJV)."
