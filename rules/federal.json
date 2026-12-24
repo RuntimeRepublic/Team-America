@@ -395,7 +395,9 @@
       "status": "APPROVED BY JAMES 2026-12-24 (draft control; sources UNVERIFIED until a team member checks them)",
       "checked": "2026-12-24",
       "draft_control": true,
-      "notes": "00K is a draft control (version 0.1, not adopted). Grades show as provisional until it is adopted."
+      "notes": [
+        "00K is a draft control (version 0.1, not adopted). Grades show as provisional until it is adopted."
+      ]
     },
     {
       "id": "00L",
