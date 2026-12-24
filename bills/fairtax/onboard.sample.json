@@ -18,5 +18,17 @@
   },
   "on_board": [],
   "recorded_opposition": [],
-  "claimed_not_in_record": []
+  "claimed_not_in_record": [
+    {
+      "official": "SAMPLE Rep. F",
+      "office": "house",
+      "district": "XX-6",
+      "action": "floor-motion",
+      "action_text": "made a motion that brings the bill to a floor vote",
+      "date": "2026-12-23",
+      "until": "2026-12-30",
+      "link": "https://www.house.gov/representatives",
+      "card": 40
+    }
+  ]
 }
