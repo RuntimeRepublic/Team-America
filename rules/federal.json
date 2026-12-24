@@ -79,14 +79,30 @@
       "id": "00B",
       "name": "Signal and Non-Interference",
       "url": "https://github.com/RuntimeRepublic/AGCL-Control-Documents/blob/main/00B_Signal_and_Non-Interference_Control.txt",
-      "principle": null,
-      "today": null,
-      "today_why": [],
-      "agcl": null,
-      "agcl_why": [],
-      "sources": [],
-      "status": "UNVERIFIED",
-      "checked": null
+      "principle": "Authority must adapt to reality. Reality must never be adapted to authority.",
+      "today": "FAIL",
+      "today_why": [
+        "The tax signal is filtered before the payer sees it (Rule B1): withholding takes the tax before pay arrives, the employer half of payroll tax never shows on the pay stub, and federal tax inside prices never shows on a receipt.",
+        "Silence is interference (Rule B2): during the 2025 lapse in appropriations the Bureau of Labor Statistics did not collect October 2025 price data, so it cannot publish the 12-month change for October 2026."
+      ],
+      "agcl": "PASS",
+      "agcl_why": [
+        "Vote 1, FairTax: the tax is printed on every receipt, a direct signal to the payer at each purchase (current law if passed).",
+        "Vote 9, Federal NBBF: every program publishes what it spent and what it achieved on a fixed four-month schedule (AGCL proposal).",
+        "Vote 10, public ledger: raw spending data published without filtering (AGCL proposal)."
+      ],
+      "sources": [
+        {
+          "cite": "U.S. Bureau of Labor Statistics, \"Consumer Price Index – November 2026,\" news release USDL-26-1764, December 10, 2026.",
+          "url": "https://www.bls.gov/news.release/archives/cpi_12102026.htm"
+        },
+        {
+          "cite": "Smart Fair Tax Act, H.R. 25, 119th Cong. (2025).",
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr25ih/xhtml/BILLS-119hr25ih.html"
+        }
+      ],
+      "status": "APPROVED BY JAMES 2026-12-24 (sources UNVERIFIED until a team member checks them)",
+      "checked": "2026-12-24"
     },
     {
       "id": "00C",
@@ -311,6 +327,27 @@
           "text": "And ye shall hallow the fiftieth year, and proclaim liberty throughout all the land unto all the inhabitants thereof: it shall be a jubile unto you.",
           "ref": "Lev. 25:10 (KJV)",
           "class": "Analogy (000, RP5)"
+        }
+      ],
+      "verified_by": null,
+      "verified": null,
+      "note": "Approved in content by James 2026-12-24; wording to be checked against a printed KJV."
+    },
+    "00B": {
+      "economist": "Friedrich Hayek",
+      "economist_why": "AGCL lineage: dispersed knowledge cannot be centralized without distortion; planners cannot know what citizens know locally.",
+      "quote": null,
+      "quote_source": "Summary from AGCL_Doctrinal_Foundations_and_Economic_Lineage.txt; no quote until checked against Hayek's text (under copyright).",
+      "scripture": [
+        {
+          "text": "For every one that doeth evil hateth the light, neither cometh to the light, lest his deeds should be reproved.",
+          "ref": "John 3:20 (KJV)",
+          "class": "Principle"
+        },
+        {
+          "text": "He that is first in his own cause seemeth just; but his neighbour cometh and searcheth him.",
+          "ref": "Prov. 18:17 (KJV)",
+          "class": "Principle, applied by Analogy: an official's own report is not the signal until others can check it"
         }
       ],
       "verified_by": null,
