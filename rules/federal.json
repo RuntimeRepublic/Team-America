@@ -9,14 +9,41 @@
       "id": "000",
       "name": "Scripture Chief",
       "url": "https://github.com/RuntimeRepublic/AGCL-Control-Documents/blob/main/000_Scripture_Chief_Control.txt",
-      "principle": null,
-      "today": null,
-      "today_why": [],
-      "agcl": null,
-      "agcl_why": [],
-      "sources": [],
-      "status": "UNVERIFIED",
-      "checked": null
+      "principle": "Every authority traces to God, and every rule is tested against His Word read whole.",
+      "today": "FAIL",
+      "today_why": [
+        "Federal income and payroll taxes take about 20% of the sample household's pay ($16,158 of $80,780), double the \"tenth\" that 1 Samuel 8 records as a warning.",
+        "Credits and brackets treat households differently; the Regulative Principles of Liberty require a rule that blesses all alike (RP4).",
+        "Property is not protected: the IRS can levy pay and bank accounts without going to court first (26 U.S.C. 6331) (RP5).",
+        "Government innovates beyond the written standard at every level; silence restricts and never grants (RP2, RP3)."
+      ],
+      "agcl": "WARN",
+      "agcl_why": [
+        "The FairTax nets about 6.4% of pay after the prebate ($5,162), and the prebate is equal for every household (RP4). H.R. 25 is current law if passed.",
+        "A narrower seizure power remains for unpaid sales tax (H.R. 25, sec. 602).",
+        "The tithing question in this control is PENDING a Ruling under Rule S3."
+      ],
+      "sources": [
+        {
+          "cite": "26 U.S.C. § 6331 (levy and distraint).",
+          "url": "https://www.law.cornell.edu/uscode/text/26/6331"
+        },
+        {
+          "cite": "U.S. Const. amend. X.",
+          "url": "https://constitution.congress.gov/constitution/amendment-10/"
+        },
+        {
+          "cite": "Smart Fair Tax Act, H.R. 25, 119th Cong. (2025), sec. 602.",
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr25ih/xhtml/BILLS-119hr25ih.html"
+        }
+      ],
+      "status": "APPROVED BY JAMES 2026-12-24 (sources UNVERIFIED until a team member checks them)",
+      "checked": "2026-12-24",
+      "notes": [
+        "Tribute follows protection: Caesar's dues follow Caesar's duties, and controlling the border is one of them. No border control, no government (00K, Rule K8).",
+        "The Regulative Principles of Liberty are the Regulative Principle of Worship applied to civil government: what is not authorized is forbidden. Government may not innovate at any level (founder's statement, 2026-12-24).",
+        "A document-controlled constitutional republic must work at every level of government, or the Tenth Amendment is only a suggestion (founder's statement, 2026-12-24)."
+      ]
     },
     {
       "id": "00A",
@@ -114,11 +141,11 @@
       ],
       "sources": [
         {
-          "label": "USASpending.gov",
+          "cite": "USAspending.gov, U.S. Department of the Treasury, accessed December 24, 2026.",
           "url": "https://www.usaspending.gov/"
         },
         {
-          "label": "H.R. 25 (119th Congress)",
+          "cite": "Smart Fair Tax Act, H.R. 25, 119th Cong. (2025).",
           "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr25ih/xhtml/BILLS-119hr25ih.html"
         }
       ],
@@ -209,22 +236,49 @@
       "economist": "Adam Smith",
       "economist_why": "AGCL lineage: visible taxation and voluntary exchange; coercion destroys the signal.",
       "quote": "The tax which each individual is bound to pay ought to be certain, and not arbitrary.",
-      "quote_source": "The Wealth of Nations (1776), Book V, Chapter 2, second maxim. Public domain.",
+      "quote_source": "Adam Smith, An Inquiry into the Nature and Causes of the Wealth of Nations (London: W. Strahan and T. Cadell, 1776), bk. 5, chap. 2. Public domain.",
       "scripture": [
         {
           "text": "A false balance is abomination to the LORD: but a just weight is his delight.",
-          "ref": "Proverbs 11:1",
+          "ref": "Prov. 11:1 (KJV)",
           "class": "Command (000, A4)"
         },
         {
           "text": "Ye shall do no unrighteousness in judgment, in meteyard, in weight, or in measure.",
-          "ref": "Leviticus 19:35",
+          "ref": "Lev. 19:35 (KJV)",
           "class": "Command (000, A4)"
         }
       ],
       "verified_by": null,
       "verified": null,
       "note": "Drafted by Claude 2026-12-24 from the public-domain texts; a person must check each quote against the book before setting verified_by."
+    },
+    "000": {
+      "economist": "Samuel Rutherford",
+      "economist_why": "AGCL lineage: no authority stands above the law that grants it. The title Lex, Rex means \"the law is king.\"",
+      "quote": null,
+      "quote_source": "Samuel Rutherford, Lex, Rex: or, The Law and the Prince (London: John Field, 1644). Title only; no sentence quoted until checked against the book.",
+      "scripture": [
+        {
+          "text": "Render therefore unto Caesar the things which are Caesar's; and unto God the things that are God's.",
+          "ref": "Matt. 22:21 (KJV)",
+          "class": "Command (000, A9)"
+        },
+        {
+          "text": "And he will take the tenth of your seed, and of your vineyards, and give to his officers, and to his servants.",
+          "ref": "1 Sam. 8:15 (KJV)",
+          "class": "Precedent, warning (000, A9)"
+        },
+        {
+          "text": "Render therefore to all their dues: tribute to whom tribute is due; custom to whom custom; fear to whom fear; honour to whom honour.",
+          "ref": "Rom. 13:7 (KJV)",
+          "class": "Counter-text (000, A9): tribute is owed for the function actually performed"
+        }
+      ],
+      "verified_by": null,
+      "verified": null,
+      "note": "Drafted by Claude 2026-12-24 from the KJV; approved in content by James 2026-12-24; a person checks the wording against a printed KJV before setting verified_by."
     }
-  }
+  },
+  "citation_style": "Chicago Manual of Style (Turabian), notes and bibliography; Scripture as book chapter:verse (KJV)."
 }
