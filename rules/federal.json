@@ -201,14 +201,32 @@
       "id": "00F",
       "name": "Uncertainty and Black-Swan Stress",
       "url": "https://github.com/RuntimeRepublic/AGCL-Control-Documents/blob/main/00F_Uncertainty_and_Black-Swan_Stress_Control.txt",
-      "principle": null,
-      "today": null,
-      "today_why": [],
-      "agcl": null,
-      "agcl_why": [],
-      "sources": [],
-      "status": "UNVERIFIED",
-      "checked": null
+      "principle": "Risk can be measured. Uncertainty cannot.",
+      "today": "FAIL",
+      "today_why": [
+        "Cliff edges (Rule F6): when Congress misses a funding deadline the government partly shuts down at once; in the 2025 funding lapse the Bureau of Labor Statistics could not collect a month of price data.",
+        "Cliff edges (Rule F6): the Social Security Trustees report that when the trust funds run out, benefits drop to what incoming taxes can cover: a sudden cut, not a staged one.",
+        "No stress testing (Rules F3, F4): federal programs are not required to declare how they fail or to test against shocks on a fixed cycle."
+      ],
+      "agcl": "WARN",
+      "agcl_why": [
+        "Vote 6, R72 Sinking Liberty Fund: a set response when Congress fails to pass a budget, instead of a shutdown cliff (AGCL proposal).",
+        "Vote 9, Federal NBBF: programs are kept, warned or ended every four months: staged downgrade, not collapse (AGCL proposal).",
+        "Vote 4, Constitutional Money Act: no bailouts, matching Rule F8 (AGCL proposal).",
+        "Gap: no AGCL bill yet requires each program to declare and test stress scenarios (Rules F3, F4); team brainstorm needed."
+      ],
+      "sources": [
+        {
+          "cite": "U.S. Bureau of Labor Statistics, \"Consumer Price Index - November 2026,\" news release USDL-26-1764, December 10, 2026.",
+          "url": "https://www.bls.gov/news.release/archives/cpi_12102026.htm"
+        },
+        {
+          "cite": "Social Security Administration, Board of Trustees, Annual Report of the OASDI Trust Funds, latest report.",
+          "url": "https://www.ssa.gov/oact/tr/"
+        }
+      ],
+      "status": "APPROVED BY JAMES 2026-12-24 (sources UNVERIFIED until a team member checks them)",
+      "checked": "2026-12-24"
     },
     {
       "id": "00G",
@@ -475,6 +493,27 @@
       "verified_by": null,
       "verified": null,
       "note": "Approved in content by James 2026-12-24; Hamilton source and KJV wording to be checked."
+    },
+    "00F": {
+      "economist": "Frank Knight",
+      "economist_why": "AGCL lineage: true uncertainty cannot be modeled away; 00F requires declared failure modes and automatic downgrade rules.",
+      "quote": "...a measurable uncertainty, or 'risk' proper... is so far different from an unmeasurable one that it is not in effect an uncertainty at all.",
+      "quote_source": "Frank H. Knight, Risk, Uncertainty and Profit (Boston: Houghton Mifflin, 1921). UNVERIFIED: confirm chapter and page (Online Library of Liberty or Project Gutenberg). Public domain.",
+      "scripture": [
+        {
+          "text": "And that food shall be for store to the land against the seven years of famine, which shall be in the land of Egypt; that the land perish not through the famine.",
+          "ref": "Gen. 41:36 (KJV)",
+          "class": "Precedent: Joseph prepared for what Pharaoh could not predict"
+        },
+        {
+          "text": "Provideth her meat in the summer, and gathereth her food in the harvest.",
+          "ref": "Prov. 6:8 (KJV)",
+          "class": "Principle (000, A5)"
+        }
+      ],
+      "verified_by": null,
+      "verified": null,
+      "note": "Approved in content by James 2026-12-24; Knight page and KJV wording to be checked."
     }
   },
   "citation_style": "Chicago Manual of Style (Turabian), notes and bibliography; Scripture as book chapter:verse (KJV)."
