@@ -25,6 +25,8 @@ Exception — public officials: the names, offices, districts, votes and other o
 | `letters/log.csv`, `letters/offices/` | Letter log and office pages, rebuilt automatically | The letters-log Action |
 | `bills/fairtax/<congress>/<bill>/official/` | Official bill text from GovInfo, unchanged (public record) | The FairTax bill text Action |
 | `bills/fairtax/drafts/` | The team's working draft of the bill | Members, by pull request |
+| Action card issues (`action-card` label) | One action by one official, with the official-record link | Any member; a different member verifies with `/verify` |
+| `bills/fairtax/onboard.json`, `onboard.sample.json` | On board list for the website, rebuilt automatically | The action-cards Action |
 
 ## data/group-counts.csv columns
 
