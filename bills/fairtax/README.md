@@ -11,7 +11,7 @@ Team goal: pass the FairTax on or before April 15, 2028. See [news/goals.md](../
 | `119/hr25/official/source.md` | Where and when the official text was downloaded | The FairTax bill text Action |
 | `drafts/FairTax-Act-draft.md` | The team's working draft, started from the official text | Members, by pull request |
 | `WEEKLY-RECORD-CHECK.md` | The weekly check that scores members of Congress On board or In the way (TA-CWC-008) | A team admin, by pull request |
-| `amendments/` | Proposed amendments to the draft, one file each (AMD-001: Senior Liberty rebate for people 65 and older) | Members, by pull request |
+| `amendments/` | Proposed amendments to the draft, one file each (AMD-001: Senior Liberty rebate, withdrawn by the author on December 25, 2026) | Members, by pull request |
 
 ## Official text vs. draft
 
