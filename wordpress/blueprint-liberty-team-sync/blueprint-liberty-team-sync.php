@@ -2,7 +2,7 @@
 /**
  * Plugin Name: Blueprint Liberty Team Sync
  * Description: Each night, copies team membership from the public Team-America GitHub repo (members/ folder) into the private BuddyPress "Team America" group. GitHub is the source of truth. Counts only in logs; no names leave the site.
- * Version: 0.1.0
+ * Version: 0.1.1
  * Author: Lean Office Pro LLC for Runtime Republic
  * Requires Plugins: buddypress
  * License: GPL-2.0-or-later
@@ -152,3 +152,33 @@ function blts_admin_page() {
 	wp_nonce_field( 'blts_run' );
 	echo '<button class="button button-primary" name="blts_run" value="1">Run now</button></form></div>';
 }
+
+/*
+ * Pre-fill the personal message on Profile > Invitations > Send Invites (0.1.1).
+ * Only fills an empty box; the sender can still edit or clear it.
+ */
+function blts_default_invite_message() {
+	$msg = "Here's your invitation to BlueprintLiberty.com, the home of our Runtime Republic teams.\n\n"
+		. "When you sign up:\n"
+		. "1. Use your call sign as your username. It shows on team lists instead of your real name, and it can't be changed later.\n"
+		. "2. After you sign in, open Profile > Edit > My Districts and put your GitHub username in the \"GitHub username\" box. That's how the site adds you to your team's private group each night.\n"
+		. "3. While you're there, add your district numbers from your state's voter lookup (in Kansas: myvoteinfo.voteks.org/VoterView, then Districts). Only you can see them.\n\n"
+		. "Questions? Reply to the person who invited you.";
+	return apply_filters( 'blts_default_invite_message', $msg );
+}
+
+add_action( 'wp_footer', function () {
+	if ( ! function_exists( 'bp_is_user' ) || ! bp_is_user() || ! bp_is_current_action( 'send-invites' ) ) {
+		return;
+	}
+	$sender = wp_get_current_user();
+	$msg    = blts_default_invite_message() . "\n\n" . ( $sender && $sender->exists() ? $sender->display_name : '' );
+	?>
+	<script>
+	(function () {
+		var t = document.querySelector('#buddypress textarea[name="content"]');
+		if (t && !t.value.trim()) { t.value = <?php echo wp_json_encode( $msg ); ?>; }
+	})();
+	</script>
+	<?php
+} );

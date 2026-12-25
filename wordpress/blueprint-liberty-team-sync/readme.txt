@@ -10,3 +10,5 @@ Copies the Team-America GitHub roster (members/ folder) into the private BuddyPr
 * Logs keep counts only, under Tools > Team Sync, with a Run now button.
 
 Install: Plugins > Add New > Upload Plugin > choose blueprint-liberty-team-sync.zip > Install > Activate.
+
+0.1.1: Pre-fills the personal message on Profile > Invitations > Send Invites (only when the box is empty; editable).
