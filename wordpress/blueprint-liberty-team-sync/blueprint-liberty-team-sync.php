@@ -2,7 +2,7 @@
 /**
  * Plugin Name: Blueprint Liberty Team Sync
  * Description: National team registry. Each night, reads approved team files from GitHub (teams/ folder), creates each team's private BuddyPress group, and copies its members from GitHub. Shows onboarding, a GitHub work log and a county map by call sign to signed-in members; the public sees counts only. The site is read-only: the work happens in GitHub and AI.
- * Version: 0.2.0
+ * Version: 0.2.1
  * Author: Lean Office Pro LLC for Runtime Republic
  * Requires Plugins: buddypress
  * License: GPL-2.0-or-later
@@ -230,6 +230,66 @@ function blts_refresh_activity() {
 	}
 }
 
+/** Refresh one team's activity straight from the GitHub API (fresh, not the cached raw file). */
+function blts_refresh_one( $team ) {
+	$gid = (int) groups_get_id( $team['slug'] );
+	if ( ! $gid ) {
+		return false;
+	}
+	$res = wp_remote_get( 'https://api.github.com/repos/' . $team['repo'] . '/contents/' . $team['activity_path'] . '?ref=main', array(
+		'timeout' => 20,
+		'headers' => array( 'Accept' => 'application/vnd.github.raw+json', 'User-Agent' => 'BlueprintLiberty-TeamSync' ),
+	) );
+	if ( is_wp_error( $res ) || 200 !== (int) wp_remote_retrieve_response_code( $res ) ) {
+		return false;
+	}
+	$a = json_decode( wp_remote_retrieve_body( $res ), true );
+	if ( ! is_array( $a ) || 'activity/1' !== ( $a['format'] ?? '' ) ) {
+		return false;
+	}
+	groups_update_groupmeta( $gid, 'blts_activity', wp_json_encode( $a ) );
+	return true;
+}
+
+/*
+ * "Refresh from GitHub" button: any signed-in member, once a minute per team.
+ * It only re-reads public GitHub data; it can't post or change anything.
+ */
+add_action( 'template_redirect', function () {
+	if ( empty( $_POST['blts_refresh'] ) || ! is_user_logged_in() ) {
+		return;
+	}
+	$slug  = sanitize_key( wp_unslash( $_POST['blts_refresh'] ) );
+	$back  = wp_get_referer() ? wp_get_referer() : home_url( '/' );
+	if ( ! wp_verify_nonce( sanitize_text_field( wp_unslash( $_POST['_blts'] ?? '' ) ), 'blts_refresh' ) ) {
+		wp_safe_redirect( $back );
+		exit;
+	}
+	$teams = blts_teams();
+	$done  = 'wait';
+	if ( isset( $teams[ $slug ] ) && ! get_transient( 'blts_refresh_' . $slug ) ) {
+		set_transient( 'blts_refresh_' . $slug, 1, MINUTE_IN_SECONDS );
+		$done = blts_refresh_one( $teams[ $slug ] ) ? 'ok' : 'fail';
+	}
+	if ( function_exists( 'sg_cachepress_purge_cache' ) ) {
+		sg_cachepress_purge_cache( $back );
+	}
+	wp_safe_redirect( add_query_arg( 'blts_refreshed', $done, remove_query_arg( 'blts_refreshed', $back ) ) );
+	exit;
+} );
+
+function blts_refresh_button( $slug ) {
+	$msg = '';
+	if ( isset( $_GET['blts_refreshed'] ) ) {
+		$r   = sanitize_key( wp_unslash( $_GET['blts_refreshed'] ) );
+		$msg = 'ok' === $r ? 'Updated from GitHub just now.' : ( 'wait' === $r ? 'Updated less than a minute ago; try again in a minute.' : 'GitHub could not be reached; try again later.' );
+	}
+	return '<form method="post" style="margin:8px 0"><input type="hidden" name="blts_refresh" value="' . esc_attr( $slug ) . '">'
+		. '<input type="hidden" name="_blts" value="' . esc_attr( wp_create_nonce( 'blts_refresh' ) ) . '">'
+		. '<button type="submit" style="background:#D4A017;color:#0f1a30;border:0;border-radius:8px;padding:6px 12px;font-weight:bold;cursor:pointer">Refresh from GitHub</button>'
+		. ( $msg ? ' <span class="muted">' . esc_html( $msg ) . '</span>' : '' ) . '</form>';
+}
+
 /** Run one full sync. Returns the log entry. */
 function blts_run_sync() {
 	$log = array( 'time' => current_time( 'mysql' ), 'ok' => false );
@@ -346,6 +406,9 @@ function blts_who( $login ) {
 	if ( ! $login ) {
 		return 'Team';
 	}
+	if ( '[bot]' === substr( (string) $login, -5 ) ) {
+		return 'Team bot';
+	}
 	$map = blts_callsigns();
 	return $map[ strtolower( $login ) ] ?? 'Not on the site yet';
 }
@@ -447,6 +510,7 @@ function blts_team_html( $team, $full, $events_limit = 10 ) {
 	$h .= '<h4>Onboarding</h4>' . blts_onboarding_html( (array) ( $a['onboarding'] ?? array() ) );
 	$h .= '<h4>Activity</h4>' . blts_events_html( $a['events'] ?? array(), $events_limit );
 	$h .= '<p class="muted">Updated ' . esc_html( (string) ( $a['updated'] ?? '' ) ) . ' from <a href="' . esc_url( 'https://github.com/' . $team['repo'] ) . '" target="_blank" rel="noopener">GitHub</a>. Work happens there; this page is read-only.</p>';
+	$h .= blts_refresh_button( $team['slug'] );
 	return $h . '</div>';
 }
 

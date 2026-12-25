@@ -1,5 +1,5 @@
 === Blueprint Liberty Team Sync ===
-Version: 0.2.0
+Version: 0.2.1
 
 Copies the Team-America GitHub roster (members/ folder) into the private BuddyPress "Team America" group each night (3:17 AM site time).
 
@@ -21,3 +21,5 @@ Install: Plugins > Add New > Upload Plugin > choose blueprint-liberty-team-sync.
 * Read-only: only site admins can invite to groups or see join buttons; membership comes from GitHub. Tools > Team Sync warns if Activity or Messages is turned on.
 * Activity refreshes hourly from each team's data/activity.json (built by the team-card bot). GitHub usernames become call signs only on the site, only for signed-in members.
 * Map shapes: us-atlas 3 (U.S. Census cartographic boundaries), bundled; no outside map service is called.
+
+0.2.1: "Refresh from GitHub" button under each team's activity (signed-in members; once a minute per team). Reads the activity file fresh from the GitHub API, then clears that page's SiteGround cache. GitHub's automatic bot now shows as "Team bot."
