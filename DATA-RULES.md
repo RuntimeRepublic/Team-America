@@ -17,6 +17,7 @@ Exception — public officials: the names, offices, districts, votes and other o
 | `packets/<YYYY>-W<ww>/<CallSign>.csv` | One member's weekly packet: call sign, flags, CE levels and impact ratings, governments counted, budget order | The member, by pull request |
 | `data/group-counts.csv` | One row per week: team totals and averages only | A team admin, after the week's packets are merged |
 | `data/study/` | Study files each member reviewed and pushed by hand | The member |
+| `data/team.json` | Team card for the website: seat counts, roles counted, open cards and vote issue; counts only, never usernames or call signs | The team-card bot (TA-CWC-011); never by hand |
 | `MEMBERS.md` | Members who said yes to being listed, and the team's admins | A team admin |
 | `news/goals.md` | Team goals and deadlines | A team admin |
 | Team news issues (`news` label) | Wins, findings and issues, by GitHub username | Any member, with the Team news form |
