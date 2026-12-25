@@ -18,6 +18,8 @@ Exception — public officials: the names, offices, districts, votes and other o
 | `data/group-counts.csv` | One row per week: team totals and averages only | A team admin, after the week's packets are merged |
 | `data/study/` | Study files each member reviewed and pushed by hand | The member |
 | `data/team.json` | Team card for the website: seat counts, roles counted, open cards and vote issue; counts only, never usernames or call signs | The team-card bot (TA-CWC-011); never by hand |
+| `data/activity.json` | Registry feed for the website: each member's onboarding steps done (by GitHub username) and the last 90 days of team issues (type, date, title, link); never call signs or personal data | The team-card bot (TA-CWC-012); never by hand |
+| `teams/<slug>.json` | One approved team: name, level, place, topic tags, goal, repo and folders; no personal data | James or a co-lead, by pull request (merging is the approval) |
 | `MEMBERS.md` | Members who said yes to being listed, and the team's admins | A team admin |
 | `news/goals.md` | Team goals and deadlines | A team admin |
 | Team news issues (`news` label) | Wins, findings and issues, by GitHub username | Any member, with the Team news form |

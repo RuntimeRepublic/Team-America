@@ -57,4 +57,119 @@ if ( ! defined( 'BLTS_LOGIC' ) ) {
 			'unmatched' => count( $unmatched ),
 		);
 	}
+
+	/** Check a team file from GitHub. Returns a clean array, or null if anything is off. */
+	function blts_valid_team( $t ) {
+		if ( ! is_array( $t ) ) {
+			return null;
+		}
+		$slug = strtolower( (string) ( $t['slug'] ?? '' ) );
+		$name = trim( (string) ( $t['name'] ?? '' ) );
+		$repo = (string) ( $t['repo'] ?? '' );
+		$level = strtolower( (string) ( $t['level'] ?? '' ) );
+		$path_ok = function ( $p ) {
+			return is_string( $p ) && preg_match( '#^[A-Za-z0-9._/-]{1,120}$#', $p ) && false === strpos( $p, '..' ) && '/' !== substr( $p, 0, 1 );
+		};
+		if ( ! preg_match( '/^[a-z0-9](?:[a-z0-9-]{0,48}[a-z0-9])?$/', $slug ) || '' === $name || strlen( $name ) > 80 ) {
+			return null;
+		}
+		if ( ! preg_match( '#^[A-Za-z0-9-]{1,39}/[A-Za-z0-9._-]{1,100}$#', $repo ) || ! in_array( $level, array( 'federal', 'state', 'county', 'city', 'school' ), true ) ) {
+			return null;
+		}
+		$members = $t['members_path'] ?? 'members';
+		$activity = $t['activity_path'] ?? 'data/activity.json';
+		if ( ! $path_ok( $members ) || ! $path_ok( $activity ) ) {
+			return null;
+		}
+		$topics = array();
+		foreach ( (array) ( $t['topics'] ?? array() ) as $tp ) {
+			$tp = strtolower( (string) $tp );
+			if ( preg_match( '/^[a-z0-9-]{1,40}$/', $tp ) ) {
+				$topics[] = $tp;
+			}
+		}
+		return array(
+			'slug'          => $slug,
+			'name'          => $name,
+			'level'         => $level,
+			'place'         => substr( trim( (string) ( $t['place'] ?? '' ) ), 0, 80 ),
+			'topics'        => array_slice( array_values( array_unique( $topics ) ), 0, 8 ),
+			'goal'          => substr( trim( (string) ( $t['goal'] ?? '' ) ), 0, 300 ),
+			'repo'          => $repo,
+			'members_path'  => trim( $members, '/' ),
+			'activity_path' => $activity,
+		);
+	}
+
+	/** Slugs of teams similar to $team: a shared topic tag, or the same level and place. */
+	function blts_similar_slugs( $team, $all ) {
+		$out = array();
+		foreach ( $all as $o ) {
+			if ( $o['slug'] === $team['slug'] ) {
+				continue;
+			}
+			$shared = array_intersect( $team['topics'], $o['topics'] );
+			$same   = $o['level'] === $team['level'] && '' !== $team['place'] && strtolower( $o['place'] ) === strtolower( $team['place'] );
+			if ( $shared || $same ) {
+				$out[] = $o['slug'];
+			}
+		}
+		sort( $out );
+		return $out;
+	}
+
+	/** "Sedgwick County, KS" or "Sedgwick, Kansas" => "KS|sedgwick". Null if it can't be read. */
+	function blts_county_key( $text ) {
+		static $states = array( 'alabama' => 'AL', 'alaska' => 'AK', 'arizona' => 'AZ', 'arkansas' => 'AR', 'california' => 'CA', 'colorado' => 'CO', 'connecticut' => 'CT', 'delaware' => 'DE', 'district of columbia' => 'DC', 'florida' => 'FL', 'georgia' => 'GA', 'hawaii' => 'HI', 'idaho' => 'ID', 'illinois' => 'IL', 'indiana' => 'IN', 'iowa' => 'IA', 'kansas' => 'KS', 'kentucky' => 'KY', 'louisiana' => 'LA', 'maine' => 'ME', 'maryland' => 'MD', 'massachusetts' => 'MA', 'michigan' => 'MI', 'minnesota' => 'MN', 'mississippi' => 'MS', 'missouri' => 'MO', 'montana' => 'MT', 'nebraska' => 'NE', 'nevada' => 'NV', 'new hampshire' => 'NH', 'new jersey' => 'NJ', 'new mexico' => 'NM', 'new york' => 'NY', 'north carolina' => 'NC', 'north dakota' => 'ND', 'ohio' => 'OH', 'oklahoma' => 'OK', 'oregon' => 'OR', 'pennsylvania' => 'PA', 'rhode island' => 'RI', 'south carolina' => 'SC', 'south dakota' => 'SD', 'tennessee' => 'TN', 'texas' => 'TX', 'utah' => 'UT', 'vermont' => 'VT', 'virginia' => 'VA', 'washington' => 'WA', 'west virginia' => 'WV', 'wisconsin' => 'WI', 'wyoming' => 'WY', 'puerto rico' => 'PR' );
+		$text = strtolower( trim( wp_strip_all_tags_safe( (string) $text ) ) );
+		if ( ! preg_match( '/^(.+?)\s*,\s*([a-z .]+)$/', $text, $m ) ) {
+			return null;
+		}
+		$st = trim( str_replace( '.', '', $m[2] ) );
+		if ( 2 === strlen( $st ) && in_array( strtoupper( $st ), $states, true ) ) {
+			$st = strtoupper( $st );
+		} elseif ( isset( $states[ $st ] ) ) {
+			$st = $states[ $st ];
+		} else {
+			return null;
+		}
+		$county = preg_replace( '/\s+(county|parish|borough|census area|city and borough|municipality)$/', '', trim( $m[1] ) );
+		$county = preg_replace( '/^st\.?\s+/', 'st. ', $county );
+		return '' === $county ? null : $st . '|' . $county;
+	}
+
+	/** Plain-text strip that works without WordPress (for tests). */
+	function wp_strip_all_tags_safe( $s ) {
+		return trim( preg_replace( '/<[^>]*>/', '', $s ) );
+	}
+
+	/**
+	 * Group people by county for the map. $people: list of array( call sign, county key ).
+	 * $points: map county key => array( x, y ). Unknown counties are counted, not pinned.
+	 */
+	function blts_pins( $people, $points ) {
+		$pins = array();
+		$unplaced = 0;
+		foreach ( $people as $p ) {
+			list( $name, $key ) = $p;
+			if ( ! $key || ! isset( $points[ $key ] ) ) {
+				$unplaced++;
+				continue;
+			}
+			if ( ! isset( $pins[ $key ] ) ) {
+				$pins[ $key ] = array( 'key' => $key, 'x' => $points[ $key ][0], 'y' => $points[ $key ][1], 'names' => array() );
+			}
+			$pins[ $key ]['names'][] = $name;
+		}
+		ksort( $pins );
+		foreach ( $pins as &$pin ) {
+			sort( $pin['names'] );
+		}
+		return array( 'pins' => array_values( $pins ), 'unplaced' => $unplaced );
+	}
+
+	/** Only keep https://github.com/ links from the activity file. */
+	function blts_safe_link( $url ) {
+		return ( is_string( $url ) && preg_match( '~^https://github\.com/[A-Za-z0-9._/#?=&-]+$~', $url ) ) ? $url : '';
+	}
 }
