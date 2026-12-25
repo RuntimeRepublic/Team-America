@@ -22,8 +22,8 @@
   ],
   "counts": {
     "action-vote": 1,
+    "other": 5,
     "action-card": 2,
-    "other": 4,
     "news": 2,
     "joined": 2
   },
@@ -35,6 +35,14 @@
       "text": "Weekly vote opened",
       "title": "VOTE: This week's actions (closes Fri 2026-12-25, 6 PM Central)",
       "url": "https://github.com/RuntimeRepublic/Team-America/issues/42"
+    },
+    {
+      "date": "2026-12-25",
+      "login": null,
+      "type": "other",
+      "text": "Team issue closed",
+      "title": "AMD-001 review: Jubilee (senior) rebate for people 65 and older",
+      "url": "https://github.com/RuntimeRepublic/Team-America/issues/17"
     },
     {
       "date": "2026-12-24",
@@ -117,6 +125,6 @@
       "url": null
     }
   ],
-  "updated": "2026-12-24",
+  "updated": "2026-12-25",
   "rule": "GitHub usernames and public issue links only; no call signs, names or personal data. Built automatically; do not edit by hand."
 }
