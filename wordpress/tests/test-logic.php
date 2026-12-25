@@ -27,4 +27,26 @@ for ( $i = 1; $i <= 14; $i++ ) { $roster[] = 'm' . $i; $linked[ $i ] = 'm' . $i;
 $big = blts_plan( $roster, $linked, array(), array() );
 check( 'plan: flags over the 13-seat cap', $big['over_cap'] === true );
 
+// 0.2: team files, similar teams, county keys, map pins, safe links.
+$ta = blts_valid_team( json_decode( file_get_contents( __DIR__ . '/../../teams/team-america.json' ), true ) );
+check( 'team: Team America file is valid', $ta && $ta['slug'] === 'team-america' && $ta['members_path'] === 'members' );
+check( 'team: bad slug rejected', blts_valid_team( array( 'slug' => 'Bad Slug', 'name' => 'x', 'repo' => 'a/b', 'level' => 'state' ) ) === null );
+check( 'team: path escape rejected', blts_valid_team( array( 'slug' => 'ok', 'name' => 'x', 'repo' => 'a/b', 'level' => 'state', 'members_path' => '../secrets' ) ) === null );
+check( 'team: unknown level rejected', blts_valid_team( array( 'slug' => 'ok', 'name' => 'x', 'repo' => 'a/b', 'level' => 'galaxy' ) ) === null );
+$ks  = blts_valid_team( array( 'slug' => 'kansas-property-tax', 'name' => 'KS', 'repo' => 'a/b', 'level' => 'state', 'place' => 'Kansas', 'topics' => array( 'property-tax' ) ) );
+$ks2 = blts_valid_team( array( 'slug' => 'kansas-schools', 'name' => 'KS2', 'repo' => 'a/c', 'level' => 'state', 'place' => 'kansas', 'topics' => array( 'schools' ) ) );
+$ft  = blts_valid_team( array( 'slug' => 'fairtax-texas', 'name' => 'TX', 'repo' => 'a/d', 'level' => 'state', 'place' => 'Texas', 'topics' => array( 'FairTax' ) ) );
+check( 'similar: shared topic', blts_similar_slugs( $ta, array( $ta, $ks, $ks2, $ft ) ) === array( 'fairtax-texas' ) );
+check( 'similar: same level and place', blts_similar_slugs( $ks, array( $ta, $ks, $ks2, $ft ) ) === array( 'kansas-schools' ) );
+check( 'county: "Sedgwick County, KS"', blts_county_key( 'Sedgwick County, KS' ) === 'KS|sedgwick' );
+check( 'county: "Honolulu, Hawaii"', blts_county_key( 'Honolulu, Hawaii' ) === 'HI|honolulu' );
+check( 'county: "St Louis County, mo"', blts_county_key( 'St Louis County, mo' ) === 'MO|st. louis' );
+check( 'county: no state gives null', blts_county_key( 'Sedgwick' ) === null );
+$map = json_decode( file_get_contents( __DIR__ . '/../blueprint-liberty-team-sync/assets/us-map.json' ), true );
+check( 'map: Sedgwick, Honolulu and St. Louis are on the map', isset( $map['counties']['KS|sedgwick'], $map['counties']['HI|honolulu'], $map['counties']['MO|st. louis'] ) );
+$pins = blts_pins( array( array( 'Eagle', 'KS|sedgwick' ), array( 'Alpha', 'KS|sedgwick' ), array( 'Surf', 'HI|honolulu' ), array( 'Lost', null ) ), $map['counties'] );
+check( 'pins: grouped by county, names sorted, unplaced counted', count( $pins['pins'] ) === 2 && $pins['pins'][1]['names'] === array( 'Alpha', 'Eagle' ) && $pins['unplaced'] === 1 );
+check( 'link: GitHub kept', blts_safe_link( 'https://github.com/RuntimeRepublic/Team-America/issues/42' ) !== '' );
+check( 'link: other sites dropped', blts_safe_link( 'javascript:alert(1)' ) === '' && blts_safe_link( 'https://evil.example/x' ) === '' );
+
 exit( $fail ? 1 : 0 );
