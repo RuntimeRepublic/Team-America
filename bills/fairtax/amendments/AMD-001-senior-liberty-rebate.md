@@ -1,6 +1,6 @@
 # AMD-001: Senior Liberty Rebate for People 65 and Older
 
-**Status:** Draft v0.6 for team review, December 9, 2026 (earlier versions: December 8–9, 2026)
+**Status:** Withdrawn by the author, December 25, 2026. Reason: the idea will move to a separate bill or become a state-level bill. AMD-001 stays retired; the next amendment is AMD-002. (Last draft: v0.6, December 9, 2026; review issue [#17](https://github.com/RuntimeRepublic/Team-America/issues/17), closed as not planned.)
 **Amends:** the team draft in [`../drafts/FairTax-Act-draft.md`](../drafts/FairTax-Act-draft.md), based on H.R. 25 (119th Congress)
 **Depends on:** the tax ledger in the Every-Tax-Dollar bill (RuntimeRepublic/Every-Tax-Dollar)
 **Work card:** TA-CWC-007
