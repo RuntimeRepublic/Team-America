@@ -33,12 +33,12 @@
           "url": "https://constitution.congress.gov/constitution/amendment-10/"
         },
         {
-          "cite": "Smart Fair Tax Act, H.R. 25, 119th Cong. (2025), sec. 602.",
+          "cite": "FairTax Act of 2025, H.R. 25, 119th Cong. (2025), sec. 602.",
           "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr25ih/xhtml/BILLS-119hr25ih.html"
         }
       ],
       "status": "APPROVED BY JAMES 2026-12-24 (sources UNVERIFIED until a team member checks them)",
-      "checked": "2026-12-24",
+      "checked": "2026-12-25",
       "notes": [
         "Tribute follows protection: Caesar's dues follow Caesar's duties, and controlling the border is one of them. No border control, no government (00K, Rule K8).",
         "The Regulative Principles of Liberty are the Regulative Principle of Worship applied to civil government: what is not authorized is forbidden. Government may not innovate at any level (founder's statement, 2026-12-24).",
@@ -64,7 +64,7 @@
       ],
       "sources": [
         {
-          "cite": "Smart Fair Tax Act, H.R. 25, 119th Cong. (2025), tit. IV, sec. 401.",
+          "cite": "FairTax Act of 2025, H.R. 25, 119th Cong. (2025), tit. IV, sec. 401.",
           "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr25ih/xhtml/BILLS-119hr25ih.html"
         },
         {
@@ -73,7 +73,7 @@
         }
       ],
       "status": "APPROVED BY JAMES 2026-12-24 (sources UNVERIFIED until a team member checks them)",
-      "checked": "2026-12-24"
+      "checked": "2026-12-25"
     },
     {
       "id": "00B",
@@ -97,12 +97,12 @@
           "url": "https://www.bls.gov/news.release/archives/cpi_12102026.htm"
         },
         {
-          "cite": "Smart Fair Tax Act, H.R. 25, 119th Cong. (2025).",
+          "cite": "FairTax Act of 2025, H.R. 25, 119th Cong. (2025).",
           "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr25ih/xhtml/BILLS-119hr25ih.html"
         }
       ],
       "status": "APPROVED BY JAMES 2026-12-24 (sources UNVERIFIED until a team member checks them)",
-      "checked": "2026-12-24"
+      "checked": "2026-12-25"
     },
     {
       "id": "00C",
@@ -126,12 +126,12 @@
           "url": "https://supreme.justia.com/cases/federal/us/363/603/"
         },
         {
-          "cite": "Smart Fair Tax Act, H.R. 25, 119th Cong. (2025).",
+          "cite": "FairTax Act of 2025, H.R. 25, 119th Cong. (2025).",
           "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr25ih/xhtml/BILLS-119hr25ih.html"
         }
       ],
       "status": "APPROVED BY JAMES 2026-12-24 (sources UNVERIFIED until a team member checks them)",
-      "checked": "2026-12-24"
+      "checked": "2026-12-25"
     },
     {
       "id": "00D",
@@ -161,12 +161,12 @@
           "url": "https://www.law.cornell.edu/uscode/text/26/877A"
         },
         {
-          "cite": "Smart Fair Tax Act, H.R. 25, 119th Cong. (2025).",
+          "cite": "FairTax Act of 2025, H.R. 25, 119th Cong. (2025).",
           "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr25ih/xhtml/BILLS-119hr25ih.html"
         }
       ],
       "status": "APPROVED BY JAMES 2026-12-24 (sources UNVERIFIED until a team member checks them)",
-      "checked": "2026-12-24"
+      "checked": "2026-12-25"
     },
     {
       "id": "00E",
@@ -195,7 +195,7 @@
         }
       ],
       "status": "APPROVED BY JAMES 2026-12-24 (sources UNVERIFIED until a team member checks them)",
-      "checked": "2026-12-24"
+      "checked": "2026-12-25"
     },
     {
       "id": "00F",
@@ -226,7 +226,7 @@
         }
       ],
       "status": "APPROVED BY JAMES 2026-12-24 (sources UNVERIFIED until a team member checks them)",
-      "checked": "2026-12-24"
+      "checked": "2026-12-25"
     },
     {
       "id": "00G",
@@ -250,18 +250,18 @@
           "url": "https://www.usaspending.gov/"
         },
         {
-          "cite": "Smart Fair Tax Act, H.R. 25, 119th Cong. (2025).",
+          "cite": "FairTax Act of 2025, H.R. 25, 119th Cong. (2025).",
           "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr25ih/xhtml/BILLS-119hr25ih.html"
         }
       ],
       "status": "UNVERIFIED",
-      "checked": "2026-12-24"
+      "checked": "2026-12-25"
     },
     {
       "id": "00H",
       "name": "Constitutional Compatibility",
       "url": "https://github.com/RuntimeRepublic/AGCL-Control-Documents/blob/main/00H_Constitutional_Compatibility_Control.txt",
-      "principle": "Structure precedes intent. If authority cannot be traced to the Constitution, it does not exist.",
+      "principle": "Structure precedes intent. Good outcomes do not legalize bad authority. Emergencies do not create powers. Silence does not imply permission.",
       "today": "FAIL",
       "today_why": [
         "Implied powers (Rules H2, H8): federal spending rests on a broad reading of \"general welfare,\" adopted in United States v. Butler, 297 U.S. 1 (1936), and used in Helvering v. Davis, 301 U.S. 619 (1937), to uphold Social Security.",
@@ -288,14 +288,14 @@
           "url": "https://www.supremecourt.gov/opinions/23pdf/22-451_7m58.pdf"
         }
       ],
-      "status": "APPROVED BY JAMES 2026-12-24 (sources UNVERIFIED until a team member checks them)",
-      "checked": "2026-12-24"
+      "status": "UNVERIFIED",
+      "checked": "2026-12-25"
     },
     {
       "id": "00I",
       "name": "Enforcement and Remedy",
       "url": "https://github.com/RuntimeRepublic/AGCL-Control-Documents/blob/main/00I_Enforcement_and_Remedy_Control.txt",
-      "principle": "Law without consequence is suggestion. Remedy must follow violation automatically.",
+      "principle": "Law without consequence is suggestion. Authority that cannot be invalidated will expand. Power that cannot be penalized will repeat abuse. Remedy must follow violation automatically.",
       "today": "FAIL",
       "today_why": [
         "Taxpayers cannot sue (Rules I1, I6): under Frothingham v. Mellon, 262 U.S. 447 (1923), a taxpayer generally has no standing to challenge federal spending, so invalid spending is never voided by the people who paid for it.",
@@ -323,14 +323,14 @@
           "url": "https://www.gao.gov/improper-payments"
         }
       ],
-      "status": "APPROVED BY JAMES 2026-12-24 (two facts and sources UNVERIFIED until a team member checks them)",
-      "checked": "2026-12-24"
+      "status": "UNVERIFIED",
+      "checked": "2026-12-25"
     },
     {
       "id": "00J",
       "name": "System Amendment and Version",
       "url": "https://github.com/RuntimeRepublic/AGCL-Control-Documents/blob/main/00J_System_Amendment_and_Version_Control.txt",
-      "principle": "Governance without version control becomes arbitrary. What changes without record ceases to be law.",
+      "principle": "Governance without version control becomes arbitrary. What cannot be versioned cannot be trusted. What cannot be audited cannot be consented to. What changes without record ceases to be law.",
       "today": "FAIL",
       "today_why": [
         "No tax form lock (Rule J12): the income tax form lives in statute (26 U.S.C.) and can be rewritten by an ordinary bill, even a budget reconciliation bill such as the One Big Beautiful Bill Act of 2025. A tax whose form is set only by statute fails.",
@@ -354,14 +354,14 @@
           "url": "https://www.congress.gov/bill/119th-congress/house-bill/1"
         }
       ],
-      "status": "APPROVED BY JAMES 2026-12-24 (sources UNVERIFIED until a team member checks them)",
-      "checked": "2026-12-24"
+      "status": "UNVERIFIED",
+      "checked": "2026-12-25"
     },
     {
       "id": "00K",
       "name": "Citizen Supremacy and Border Integrity",
       "url": "https://github.com/RuntimeRepublic/AGCL-Control-Documents/blob/main/00K_Citizen_Supremacy_and_Border_Integrity_Control.txt",
-      "principle": "A government exists to protect. Protection comes before tribute. A border that is not controlled is not defended.",
+      "principle": "Citizens come first in the labor market of their own nation. Every nation may defend that supremacy. Every government is tested on the border powers it actually holds.",
       "today": "FAIL",
       "today_why": [
         "Border (Rule K6), improving: CBP preliminary fiscal 2026 data shows 379,243 nationwide encounters, the lowest in agency history. But this rests on executive policy, not law, and the next administration could reverse it (see 00J).",
@@ -392,8 +392,8 @@
           "url": "https://www.khaleejtimes.com/world/americas/us-proposal-h-1b-visa-fee-increase"
         }
       ],
-      "status": "APPROVED BY JAMES 2026-12-24 (draft control; sources UNVERIFIED until a team member checks them)",
-      "checked": "2026-12-24",
+      "status": "UNVERIFIED",
+      "checked": "2026-12-25",
       "draft_control": true,
       "notes": "00K is a draft control (version 0.1, not adopted). Grades show as provisional until it is adopted."
     },
@@ -401,7 +401,7 @@
       "id": "00L",
       "name": "Smoke Test and Citizen Trigger",
       "url": "https://github.com/RuntimeRepublic/AGCL-Control-Documents/blob/main/00L_Smoke_Test_and_Citizen_Trigger_Control.txt",
-      "principle": "A standard without a test is a suggestion. A test without a citizen trigger is a report no one must read.",
+      "principle": "Every power is tested. Every citizen can pull the trigger. Every remedy is lawful. Correction comes by due process and consensus, never by violence.",
       "today": "FAIL",
       "today_why": [
         "No test cards (Rules L1, L2): agencies file performance plans and reports under the GPRA Modernization Act of 2010, but these are not pass/fail tests, and a missed goal triggers nothing.",
@@ -425,8 +425,8 @@
           "url": "https://supreme.justia.com/cases/federal/us/262/447/"
         }
       ],
-      "status": "APPROVED BY JAMES 2026-12-24 (draft control; sources UNVERIFIED until a team member checks them)",
-      "checked": "2026-12-24",
+      "status": "UNVERIFIED",
+      "checked": "2026-12-25",
       "draft_control": true,
       "notes": [
         "00L is a draft control (version 0.1, not adopted). Grades show as provisional until it is adopted."
@@ -436,7 +436,7 @@
       "id": "00M",
       "name": "Lesser Magistrate and Interposition",
       "url": "https://github.com/RuntimeRepublic/AGCL-Control-Documents/blob/main/00M_Lesser_Magistrate_and_Interposition_Control.txt",
-      "principle": "The law is king, not the king the law. Correction comes by lawful steps, in order, on the public record. Private persons never take the sword.",
+      "principle": "Follow the founders' sequence: a long train of documented abuse, facts submitted to a candid world, repeated petition, warning, peaceful pressure, and only then action by a lawful civil body.",
       "today": "WARN",
       "today_why": [
         "Lawful steps exist: petition is protected by the First Amendment; states may decline to carry out federal programs under the anti-commandeering rule (Printz v. United States, 521 U.S. 898 (1997); Murphy v. NCAA, 584 U.S. 453 (2018)), which is lawful interposition (Rule M5); and Article V lets the states call a convention.",
@@ -463,8 +463,8 @@
           "url": "https://constitution.congress.gov/constitution/"
         }
       ],
-      "status": "APPROVED BY JAMES 2026-12-24 (draft control; sources UNVERIFIED until a team member checks them)",
-      "checked": "2026-12-24",
+      "status": "UNVERIFIED",
+      "checked": "2026-12-25",
       "draft_control": true,
       "notes": [
         "00M is a draft control (version 0.1, not adopted). Grades show as provisional until it is adopted."
