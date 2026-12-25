@@ -10,7 +10,8 @@ Team goal: pass the FairTax on or before April 15, 2028. See [news/goals.md](../
 | `119/hr25/official/BILLS-119hr25ih.txt` | Official text of H.R. 25 as introduced (119th Congress), unchanged | The FairTax bill text Action |
 | `119/hr25/official/source.md` | Where and when the official text was downloaded | The FairTax bill text Action |
 | `drafts/FairTax-Act-draft.md` | A working copy of the official text, for reading and study. Not for changing the bill (see the scripture rule) | Created once by the Action |
-| `amendments/` | Ideas for **companion bills**, one file each (AMD-001: Senior Liberty rebate for people 65 and older) | Members, by pull request |
+| `WEEKLY-RECORD-CHECK.md` | The weekly check that scores members of Congress On board or In the way (TA-CWC-008) | A team admin, by pull request |
+| `amendments/` | Ideas for **companion bills**, one file each (AMD-001: Senior Liberty rebate, withdrawn by the author on December 25, 2026, to become a separate or state bill) | Members, by pull request |
 | `videos/` | Video scripts about the FairTax, for team review | Members, by pull request |
 
 ## The scripture rule
@@ -18,7 +19,7 @@ Team goal: pass the FairTax on or before April 15, 2028. See [news/goals.md](../
 The team treats H.R. 25 like scripture: **not one jot or tittle of the bill is changed.** We ask Congress for a vote on the bill as filed.
 
 - Other people only need to agree on the FairTax. They don't have to agree with anything else we believe.
-- Every improvement we want goes in its own **companion bill**, with its own vote, after the FairTax. Examples: the Senior Liberty rebate (AMD-001), and a quarterly rate step-down (0.025 percentage points every 3 months, for example 30% → 29.975%).
+- Every improvement we want goes in its own **companion bill**, with its own vote, after the FairTax. Examples: the Senior Liberty rebate (AMD-001, now withdrawn to become a separate or state bill), and a quarterly rate step-down (0.025 percentage points every 3 months, for example 30% → 29.975%).
 - When the FairTax is refiled in a new Congress, the rule applies to the bill as filed.
 
 ## Official text vs. working copy

@@ -1,0 +1,113 @@
+{
+  "packet_version": "v1-draft",
+  "status": "REAL - late packet, drafted 2026-12-24 from the closed week",
+  "member": {
+    "call_sign": "Longbow",
+    "flags": [
+      "KS",
+      "ICT"
+    ],
+    "member_tier": "paid",
+    "closed_week": true,
+    "ce": {
+      "CE1": {
+        "status": "W",
+        "impact": null
+      },
+      "CE2": {
+        "status": "W",
+        "impact": null
+      },
+      "CE3": {
+        "status": "W",
+        "impact": null
+      },
+      "CE4": {
+        "status": "N",
+        "impact": null
+      },
+      "CE5": {
+        "status": "N",
+        "impact": null
+      },
+      "reviewed_by": null
+    },
+    "governments_counted": 4,
+    "budget_order": [
+      "Federal",
+      "State",
+      "Local",
+      "Family"
+    ]
+  },
+  "week": {
+    "iso_week": "2026-W50",
+    "close_week": {
+      "start": "2026-12-06",
+      "end": "2026-12-12",
+      "timezone": "America/Chicago"
+    },
+    "spending_share_by_group": {
+      "_label": "[C] share of closed spending, LLC costs paid personally included; property tax not included",
+      "Housing": 30.0,
+      "Food": 26.5,
+      "Utilities": 18.6,
+      "Family & Personal": 9.1,
+      "LLC paid personally": 8.3,
+      "Subscriptions & Fun": 4.3,
+      "Lottery (voluntary tax)": 3.2
+    },
+    "tax_per_100": {
+      "payroll_basis": {
+        "_label": "No paycheck this week",
+        "federal_total": null,
+        "state_income": null
+      },
+      "purchase_basis": {
+        "_label": "per $100 before tax, on the 2 receipts that show tax",
+        "sales_tax_unsplit": 2.07,
+        "_notes": "Sales tax split by level UNVERIFIED. Most payments have no receipt showing tax: unknown, not zero."
+      }
+    },
+    "trail_depth": {
+      "county_property_tax": "T3 (pro-rata)",
+      "sales_tax": "T1",
+      "voluntary_tax_lottery": "T0 (tickets bought; game and draw not recorded)"
+    },
+    "smoke_tests": {
+      "posted_totals_tie_to_bank": "PASS - checking ties to the bank's running balance",
+      "no_double_counts": "PASS - transfers, card payments and a wallet load excluded; two duplicates fixed",
+      "pending_held_out": "PASS",
+      "net_pay_ties_to_deposits": "NOT RUN - no paycheck this week"
+    },
+    "late_items_count": 0,
+    "pending_count": 2,
+    "letters_planned": 0
+  },
+  "quality": {
+    "data_as_of": "2026-12-13 (Plaid pull and bank printout); one category corrected 2026-12-24",
+    "telemetry_gaps": [
+      "Closed after the Sunday deadline; packet posted late",
+      "Plaid missed transfers and card payments; bank printout used",
+      "One store card, HSA, a payment wallet and pocket cash not pulled"
+    ],
+    "open_questions_count": 12,
+    "bbt_idea": "Pull bank data Saturday morning, before the close",
+    "ai_used": {
+      "_label": "[S] AIs that helped with this close",
+      "tools": [
+        {
+          "service": "Claude",
+          "model": "Opus 5.5 (close), Opus 5.6 (packet)",
+          "role": "close-out, ledger, packet"
+        },
+        {
+          "service": "ChatGPT",
+          "model": "not recorded",
+          "role": "pulled Plaid transactions to CSV"
+        }
+      ]
+    }
+  },
+  "notice": "© Lean Office Pro LLC — format is LLC intellectual property until the license plan is settled."
+}

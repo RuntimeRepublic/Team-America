@@ -1,0 +1,806 @@
+{
+  "format": "rules/1",
+  "level": "federal",
+  "government": "United States",
+  "updated": "2026-12-24",
+  "grades": "PASS, WARN, FAIL, or null for not graded yet",
+  "controls": [
+    {
+      "id": "000",
+      "name": "Scripture Chief",
+      "url": "https://github.com/RuntimeRepublic/AGCL-Control-Documents/blob/main/000_Scripture_Chief_Control.txt",
+      "principle": "Every authority traces to God, and every rule is tested against His Word read whole.",
+      "today": "FAIL",
+      "today_why": [
+        "Federal income and payroll taxes take about 20% of the sample household's pay ($16,158 of $80,780), double the \"tenth\" that 1 Samuel 8 records as a warning.",
+        "Credits and brackets treat households differently; the Regulative Principles of Liberty require a rule that blesses all alike (RP4).",
+        "Property is not protected: the IRS can levy pay and bank accounts without going to court first (26 U.S.C. 6331) (RP5).",
+        "Government innovates beyond the written standard at every level; silence restricts and never grants (RP2, RP3)."
+      ],
+      "agcl": "WARN",
+      "agcl_why": [
+        "The FairTax nets about 6.4% of pay after the prebate ($5,162), and the prebate is equal for every household (RP4). H.R. 25 is current law if passed.",
+        "A narrower seizure power remains for unpaid sales tax (H.R. 25, sec. 602).",
+        "The tithing question in this control is PENDING a Ruling under Rule S3."
+      ],
+      "sources": [
+        {
+          "cite": "26 U.S.C. § 6331 (levy and distraint).",
+          "url": "https://www.law.cornell.edu/uscode/text/26/6331"
+        },
+        {
+          "cite": "U.S. Const. amend. X.",
+          "url": "https://constitution.congress.gov/constitution/amendment-10/"
+        },
+        {
+          "cite": "Smart Fair Tax Act, H.R. 25, 119th Cong. (2025), sec. 602.",
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr25ih/xhtml/BILLS-119hr25ih.html"
+        }
+      ],
+      "status": "APPROVED BY JAMES 2026-12-24 (sources UNVERIFIED until a team member checks them)",
+      "checked": "2026-12-24",
+      "notes": [
+        "Tribute follows protection: Caesar's dues follow Caesar's duties, and controlling the border is one of them. No border control, no government (00K, Rule K8).",
+        "The Regulative Principles of Liberty are the Regulative Principle of Worship applied to civil government: what is not authorized is forbidden. Government may not innovate at any level (founder's statement, 2026-12-24).",
+        "A document-controlled constitutional republic must work at every level of government, or the Tenth Amendment is only a suggestion (founder's statement, 2026-12-24)."
+      ]
+    },
+    {
+      "id": "00A",
+      "name": "Authority and Expiration",
+      "url": "https://github.com/RuntimeRepublic/AGCL-Control-Documents/blob/main/00A_Authority_and_Expiration_Control.txt",
+      "principle": "All authority is conditional, temporary, and revocable by structure.",
+      "today": "FAIL",
+      "today_why": [
+        "The income tax and payroll taxes have no expiration date; they run until Congress repeals them (Rule A1).",
+        "The 2025 One Big Beautiful Bill Act made the tax brackets permanent instead of giving them an expiration date.",
+        "The Internal Revenue Code makes none of the six declarations 00A requires at creation (purpose, scope, duration, performance metrics, exit condition, constitutional basis)."
+      ],
+      "agcl": "WARN",
+      "agcl_why": [
+        "Vote 9 (Federal NBBF) gives every program a review date, metrics and an exit every four months; the Enumerated Credit Act ends continuing resolutions (AGCL proposals).",
+        "H.R. 25, Title IV ends the sales tax if the Sixteenth Amendment is not repealed within 7 years (current law if passed).",
+        "After that, the FairTax rate itself has no regular authorization window; a companion bill would be needed, not a change to H.R. 25."
+      ],
+      "sources": [
+        {
+          "cite": "Smart Fair Tax Act, H.R. 25, 119th Cong. (2025), tit. IV, sec. 401.",
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr25ih/xhtml/BILLS-119hr25ih.html"
+        },
+        {
+          "cite": "Internal Revenue Service, \"IRS Releases Tax Inflation Adjustments for Tax Year 2026, Including Amendments from the One, Big, Beautiful Bill,\" accessed December 24, 2026.",
+          "url": "https://www.irs.gov/newsroom/irs-releases-tax-inflation-adjustments-for-tax-year-2026-including-amendments-from-the-one-big-beautiful-bill"
+        }
+      ],
+      "status": "APPROVED BY JAMES 2026-12-24 (sources UNVERIFIED until a team member checks them)",
+      "checked": "2026-12-24"
+    },
+    {
+      "id": "00B",
+      "name": "Signal and Non-Interference",
+      "url": "https://github.com/RuntimeRepublic/AGCL-Control-Documents/blob/main/00B_Signal_and_Non-Interference_Control.txt",
+      "principle": "Authority must adapt to reality. Reality must never be adapted to authority.",
+      "today": "FAIL",
+      "today_why": [
+        "The tax signal is filtered before the payer sees it (Rule B1): withholding takes the tax before pay arrives, the employer half of payroll tax never shows on the pay stub, and federal tax inside prices never shows on a receipt.",
+        "Silence is interference (Rule B2): during the 2025 lapse in appropriations the Bureau of Labor Statistics did not collect October 2025 price data, so it cannot publish the 12-month change for October 2026."
+      ],
+      "agcl": "PASS",
+      "agcl_why": [
+        "Vote 1, FairTax: the tax is printed on every receipt, a direct signal to the payer at each purchase (current law if passed).",
+        "Vote 9, Federal NBBF: every program publishes what it spent and what it achieved on a fixed four-month schedule (AGCL proposal).",
+        "Vote 10, public ledger: raw spending data published without filtering (AGCL proposal)."
+      ],
+      "sources": [
+        {
+          "cite": "U.S. Bureau of Labor Statistics, \"Consumer Price Index – November 2026,\" news release USDL-26-1764, December 10, 2026.",
+          "url": "https://www.bls.gov/news.release/archives/cpi_12102026.htm"
+        },
+        {
+          "cite": "Smart Fair Tax Act, H.R. 25, 119th Cong. (2025).",
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr25ih/xhtml/BILLS-119hr25ih.html"
+        }
+      ],
+      "status": "APPROVED BY JAMES 2026-12-24 (sources UNVERIFIED until a team member checks them)",
+      "checked": "2026-12-24"
+    },
+    {
+      "id": "00C",
+      "name": "Property Rights and Pooling",
+      "url": "https://github.com/RuntimeRepublic/AGCL-Control-Documents/blob/main/00C_Property_Rights_and_Pooling_Control.txt",
+      "principle": "Ownership precedes authority.",
+      "today": "FAIL",
+      "today_why": [
+        "One Tax, One Bite (Rule C14): no tax may fall on income or on savings already taxed. The federal system taxes income, and it taxes interest on savings bought with already-taxed pay.",
+        "A pool with no title (Rules C2, C4): in Flemming v. Nestor (1960) the Supreme Court held that workers have no accrued property right in Social Security benefits. It is a permanent pool you cannot leave and do not own."
+      ],
+      "agcl": "PASS",
+      "agcl_why": [
+        "Vote 1, FairTax: the federal share becomes one sales tax, with no tax on income or savings (current law if passed).",
+        "Vote 5, Social Security Gold Lockbox: benefits cannot be borrowed from (AGCL proposal).",
+        "Vote 6, R72 accounts: individual title, held in your name (AGCL proposal)."
+      ],
+      "sources": [
+        {
+          "cite": "Flemming v. Nestor, 363 U.S. 603 (1960).",
+          "url": "https://supreme.justia.com/cases/federal/us/363/603/"
+        },
+        {
+          "cite": "Smart Fair Tax Act, H.R. 25, 119th Cong. (2025).",
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr25ih/xhtml/BILLS-119hr25ih.html"
+        }
+      ],
+      "status": "APPROVED BY JAMES 2026-12-24 (sources UNVERIFIED until a team member checks them)",
+      "checked": "2026-12-24"
+    },
+    {
+      "id": "00D",
+      "name": "Exit and Disengagement",
+      "url": "https://github.com/RuntimeRepublic/AGCL-Control-Documents/blob/main/00D_Exit_and_Disengagement_Control.txt",
+      "principle": "Consent without exit is coercion.",
+      "today": "FAIL",
+      "today_why": [
+        "No exit by non-participation (Rule D7): the income and payroll taxes come out of pay whether or not a person wants the services.",
+        "No exit from retirement systems (Rule D8): Social Security allows only a narrow exemption for members of certain religious groups (26 U.S.C. § 1402(g)).",
+        "An exit penalty (Rule D3): a citizen who renounces citizenship can owe an expatriation tax on assets as if they were sold that day (26 U.S.C. § 877A)."
+      ],
+      "agcl": "WARN",
+      "agcl_why": [
+        "Exit by non-participation: under the FairTax you pay only when you buy something new; used goods and savings are not taxed (current law if passed).",
+        "H.R. 25 repeals the income tax, and with it the expatriation tax.",
+        "Vote 10 lets taxpayers opt out of funding spending the Constitution never authorized (AGCL proposal).",
+        "Gap: nothing in the plan yet lets a citizen leave Social Security itself; this needs a companion bill or a team brainstorm."
+      ],
+      "sources": [
+        {
+          "cite": "26 U.S.C. § 1402(g).",
+          "url": "https://www.law.cornell.edu/uscode/text/26/1402"
+        },
+        {
+          "cite": "26 U.S.C. § 877A.",
+          "url": "https://www.law.cornell.edu/uscode/text/26/877A"
+        },
+        {
+          "cite": "Smart Fair Tax Act, H.R. 25, 119th Cong. (2025).",
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr25ih/xhtml/BILLS-119hr25ih.html"
+        }
+      ],
+      "status": "APPROVED BY JAMES 2026-12-24 (sources UNVERIFIED until a team member checks them)",
+      "checked": "2026-12-24"
+    },
+    {
+      "id": "00E",
+      "name": "Debt and Intergenerational Liability",
+      "url": "https://github.com/RuntimeRepublic/AGCL-Control-Documents/blob/main/00E_Debt_and_Intergenerational_Liability_Control.txt",
+      "principle": "Debt is deferred authority. If authority must expire, so must debt.",
+      "today": "FAIL",
+      "today_why": [
+        "No end date (Rules E2, E7): the national debt was $40,866,811,799,353 on December 21, 2026, and still growing. Treasury pays interest and rolls maturing debt into new debt instead of paying it down.",
+        "Promises without assets (Rules E4, E13, E14): the Social Security Trustees report the program cannot pay full scheduled benefits once its trust funds run out. A promise is a debt, and this one is left to the next generation."
+      ],
+      "agcl": "PASS",
+      "agcl_why": [
+        "Vote 14, National Debt Elimination Act: caps borrowing, requires yearly reduction, and pays the debt to zero by July 4, 2076 (AGCL proposal).",
+        "Taxpayer Supremacy Lock, Sections 1-2: no new debt, and a promise is a debt counted at full value (AGCL proposal).",
+        "Vote 6, R72 accounts: Treasury borrows first from citizens, so government becomes the borrower and citizens the lenders (AGCL proposal)."
+      ],
+      "sources": [
+        {
+          "cite": "U.S. Department of the Treasury, Bureau of the Fiscal Service, \"Debt to the Penny,\" accessed December 21, 2026.",
+          "url": "https://fiscaldata.treasury.gov/datasets/debt-to-the-penny/"
+        },
+        {
+          "cite": "Social Security Administration, Board of Trustees, \"Annual Report of the Board of Trustees of the Federal Old-Age and Survivors Insurance and Federal Disability Insurance Trust Funds,\" latest report.",
+          "url": "https://www.ssa.gov/oact/tr/"
+        }
+      ],
+      "status": "APPROVED BY JAMES 2026-12-24 (sources UNVERIFIED until a team member checks them)",
+      "checked": "2026-12-24"
+    },
+    {
+      "id": "00F",
+      "name": "Uncertainty and Black-Swan Stress",
+      "url": "https://github.com/RuntimeRepublic/AGCL-Control-Documents/blob/main/00F_Uncertainty_and_Black-Swan_Stress_Control.txt",
+      "principle": "Risk can be measured. Uncertainty cannot.",
+      "today": "FAIL",
+      "today_why": [
+        "Cliff edges (Rule F6): when Congress misses a funding deadline the government partly shuts down at once; in the 2025 funding lapse the Bureau of Labor Statistics could not collect a month of price data.",
+        "Cliff edges (Rule F6): the Social Security Trustees report that when the trust funds run out, benefits drop to what incoming taxes can cover: a sudden cut, not a staged one.",
+        "No stress testing (Rules F3, F4): federal programs are not required to declare how they fail or to test against shocks on a fixed cycle."
+      ],
+      "agcl": "WARN",
+      "agcl_why": [
+        "Vote 6, R72 Sinking Liberty Fund: a set response when Congress fails to pass a budget, instead of a shutdown cliff (AGCL proposal).",
+        "Vote 9, Federal NBBF: programs are kept, warned or ended every four months: staged downgrade, not collapse (AGCL proposal).",
+        "Vote 4, Constitutional Money Act: no bailouts, matching Rule F8 (AGCL proposal).",
+        "Gap: no AGCL bill yet requires each program to declare and test stress scenarios (Rules F3, F4); team brainstorm needed."
+      ],
+      "sources": [
+        {
+          "cite": "U.S. Bureau of Labor Statistics, \"Consumer Price Index - November 2026,\" news release USDL-26-1764, December 10, 2026.",
+          "url": "https://www.bls.gov/news.release/archives/cpi_12102026.htm"
+        },
+        {
+          "cite": "Social Security Administration, Board of Trustees, Annual Report of the OASDI Trust Funds, latest report.",
+          "url": "https://www.ssa.gov/oact/tr/"
+        }
+      ],
+      "status": "APPROVED BY JAMES 2026-12-24 (sources UNVERIFIED until a team member checks them)",
+      "checked": "2026-12-24"
+    },
+    {
+      "id": "00G",
+      "name": "Transparency and Public Ledger",
+      "url": "https://github.com/RuntimeRepublic/AGCL-Control-Documents/blob/main/00G_Transparency_and_Public_Ledger_Control.txt",
+      "principle": "Citizens may be governed only by what they can see.",
+      "today": "FAIL",
+      "today_why": [
+        "The employer half of payroll tax never appears on the pay stub.",
+        "Federal taxes inside prices never appear on a receipt.",
+        "Your own tax dollars cannot be traced to programs: Telemetry level 3 of 5 (USASpending.gov)."
+      ],
+      "agcl": "PASS",
+      "agcl_why": [
+        "Vote 1, FairTax H.R. 25: one tax, printed on every receipt (current law if passed).",
+        "Vote 10, public ledger: every tax dollar traced to the program that spent it (AGCL proposal)."
+      ],
+      "sources": [
+        {
+          "cite": "USAspending.gov, U.S. Department of the Treasury, accessed December 24, 2026.",
+          "url": "https://www.usaspending.gov/"
+        },
+        {
+          "cite": "Smart Fair Tax Act, H.R. 25, 119th Cong. (2025).",
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr25ih/xhtml/BILLS-119hr25ih.html"
+        }
+      ],
+      "status": "UNVERIFIED",
+      "checked": "2026-12-24"
+    },
+    {
+      "id": "00H",
+      "name": "Constitutional Compatibility",
+      "url": "https://github.com/RuntimeRepublic/AGCL-Control-Documents/blob/main/00H_Constitutional_Compatibility_Control.txt",
+      "principle": "Structure precedes intent. If authority cannot be traced to the Constitution, it does not exist.",
+      "today": "FAIL",
+      "today_why": [
+        "Implied powers (Rules H2, H8): federal spending rests on a broad reading of \"general welfare,\" adopted in United States v. Butler, 297 U.S. 1 (1936), and used in Helvering v. Davis, 301 U.S. 619 (1937), to uphold Social Security.",
+        "Delegation (Rules H3, H4): agencies write rules with the force of law. Loper Bright Enterprises v. Raimondo, 603 U.S. 369 (2024), ended Chevron deference but did not stop Congress from delegating its power.",
+        "No personal liability (Rule H12): qualified immunity still shields officials who act outside their bounds."
+      ],
+      "agcl": "WARN",
+      "agcl_why": [
+        "Vote 9, Federal NBBF, and the Enumerated Credit Act: every program must cite its enumerated power or end (AGCL proposal).",
+        "Tenth Amendment at every level (Rules H14, H15, H18): the Regulative Principles of Liberty from 000; government may not innovate at any level (AGCL proposal).",
+        "Gap: no AGCL bill yet ends qualified immunity (Rule H12) or requires every rule to cite its clause (Rule H1); team brainstorm needed."
+      ],
+      "sources": [
+        {
+          "cite": "United States v. Butler, 297 U.S. 1 (1936).",
+          "url": "https://supreme.justia.com/cases/federal/us/297/1/"
+        },
+        {
+          "cite": "Helvering v. Davis, 301 U.S. 619 (1937).",
+          "url": "https://supreme.justia.com/cases/federal/us/301/619/"
+        },
+        {
+          "cite": "Loper Bright Enterprises v. Raimondo, 603 U.S. 369 (2024).",
+          "url": "https://www.supremecourt.gov/opinions/23pdf/22-451_7m58.pdf"
+        }
+      ],
+      "status": "APPROVED BY JAMES 2026-12-24 (sources UNVERIFIED until a team member checks them)",
+      "checked": "2026-12-24"
+    },
+    {
+      "id": "00I",
+      "name": "Enforcement and Remedy",
+      "url": "https://github.com/RuntimeRepublic/AGCL-Control-Documents/blob/main/00I_Enforcement_and_Remedy_Control.txt",
+      "principle": "Law without consequence is suggestion. Remedy must follow violation automatically.",
+      "today": "FAIL",
+      "today_why": [
+        "Taxpayers cannot sue (Rules I1, I6): under Frothingham v. Mellon, 262 U.S. 447 (1923), a taxpayer generally has no standing to challenge federal spending, so invalid spending is never voided by the people who paid for it.",
+        "Penalties on paper only (Rules I3, I8): the Antideficiency Act (31 U.S.C. 1341, 1350) makes spending without an appropriation a crime, but agencies only report violations. UNVERIFIED: no one is believed to have ever been prosecuted under it.",
+        "Little money comes back (Rules I6, I11): GAO estimates federal improper payments at about $162 billion for fiscal year 2024 (UNVERIFIED), and no fund repays taxpayers.",
+        "Immunity (Rule I5): qualified immunity remains in place (see 00H)."
+      ],
+      "agcl": "WARN",
+      "agcl_why": [
+        "Control India (AMD-009, effective December 26, 2026): automatic voidance, suspension, and restitution before punishment (AGCL proposal).",
+        "Rule I11 with Point 05.1: one clawback from a Taxpayer Repayment Sinking Fund; taxpayers repaid in full, with interest, within 90 days into their Sinking Liberty Fund accounts (AGCL proposal).",
+        "Gap: no bill yet gives taxpayers standing to sue or ends qualified immunity; team brainstorm needed (shared with 00H)."
+      ],
+      "sources": [
+        {
+          "cite": "Frothingham v. Mellon, 262 U.S. 447 (1923).",
+          "url": "https://supreme.justia.com/cases/federal/us/262/447/"
+        },
+        {
+          "cite": "Antideficiency Act, 31 U.S.C. sections 1341 and 1350.",
+          "url": "https://www.law.cornell.edu/uscode/text/31/1350"
+        },
+        {
+          "cite": "U.S. Government Accountability Office, \"Improper Payments\" (fiscal year 2024 estimate). UNVERIFIED: confirm report number and figure.",
+          "url": "https://www.gao.gov/improper-payments"
+        }
+      ],
+      "status": "APPROVED BY JAMES 2026-12-24 (two facts and sources UNVERIFIED until a team member checks them)",
+      "checked": "2026-12-24"
+    },
+    {
+      "id": "00J",
+      "name": "System Amendment and Version",
+      "url": "https://github.com/RuntimeRepublic/AGCL-Control-Documents/blob/main/00J_System_Amendment_and_Version_Control.txt",
+      "principle": "Governance without version control becomes arbitrary. What changes without record ceases to be law.",
+      "today": "FAIL",
+      "today_why": [
+        "No tax form lock (Rule J12): the income tax form lives in statute (26 U.S.C.) and can be rewritten by an ordinary bill, even a budget reconciliation bill such as the One Big Beautiful Bill Act of 2025. A tax whose form is set only by statute fails.",
+        "Not an open process (Rule J13): major text is negotiated behind closed doors, voice votes record no names, and bills often get little public reading time before the vote.",
+        "Silent change (Rules J2, J3): Treasury regulations and IRS guidance change how the tax law applies without a vote."
+      ],
+      "agcl": "WARN",
+      "agcl_why": [
+        "Vote 16, Taxpayer Supremacy Lock: no new income tax, the lockbox and no new debt go into the Constitution, beyond the next Congress (AGCL proposal).",
+        "Async Convention: one recorded vote per state, online and in the open (AGCL proposal).",
+        "The AGCL itself is versioned on GitHub with a 7-day notice interval (Rule J6), modeling this control.",
+        "Gap: the Lock does not yet write the full FairTax form (base, collection, receipt display) into the Constitution, and no federal bill requires named votes and published text at every step; team brainstorm needed."
+      ],
+      "sources": [
+        {
+          "cite": "Internal Revenue Code, Title 26, U.S. Code.",
+          "url": "https://www.law.cornell.edu/uscode/text/26"
+        },
+        {
+          "cite": "An Act to provide for reconciliation pursuant to title II of H. Con. Res. 14 (One Big Beautiful Bill Act), Pub. L. No. 119-21 (2025).",
+          "url": "https://www.congress.gov/bill/119th-congress/house-bill/1"
+        }
+      ],
+      "status": "APPROVED BY JAMES 2026-12-24 (sources UNVERIFIED until a team member checks them)",
+      "checked": "2026-12-24"
+    },
+    {
+      "id": "00K",
+      "name": "Citizen Supremacy and Border Integrity",
+      "url": "https://github.com/RuntimeRepublic/AGCL-Control-Documents/blob/main/00K_Citizen_Supremacy_and_Border_Integrity_Control.txt",
+      "principle": "A government exists to protect. Protection comes before tribute. A border that is not controlled is not defended.",
+      "today": "FAIL",
+      "today_why": [
+        "Border (Rule K6), improving: CBP preliminary fiscal 2026 data shows 379,243 nationwide encounters, the lowest in agency history. But this rests on executive policy, not law, and the next administration could reverse it (see 00J).",
+        "Foreign work programs (Rules K2-K5): the H-1B program offers 65,000 visas a year plus 20,000 for advanced degrees, approved for three to six years: no 4-month window, weekly smoke test or public ledger.",
+        "Rule by proclamation: a federal court ruled the $100,000 H-1B fee unlawful on June 8, 2026, and after the First Circuit reinstated that ruling on July 24, 2026, the fee is not currently required. A labor rule set by proclamation, not Congress, also fails 00H."
+      ],
+      "agcl": "WARN",
+      "agcl_why": [
+        "Point 06, Labor Sovereignty: ends federal work-visa programs, meeting Rules K1 and K2 (AGCL proposal).",
+        "Rule K7: each level is tested on its own powers; Kansas: Kansas Constitution Article 8, Section 4; K.S.A. 48-203; K.S.A. 48-238 (AGCL proposal).",
+        "Gap: no AGCL bill yet writes border control into law so it does not depend on who is President; team brainstorm needed."
+      ],
+      "sources": [
+        {
+          "cite": "U.S. Customs and Border Protection, preliminary fiscal year 2026 data, as reported in \"Southwest illegal border crossings reach lowest level for one year in U.S. history,\" The Center Square, October 18, 2026.",
+          "url": "https://justthenews.com/index%2ephp/nation/states/center-square/southwest-illegal-border-crossing-reach-lowest-level-one-year-us"
+        },
+        {
+          "cite": "CBP, \"Southwest Land Border Encounters.\"",
+          "url": "https://www.cbp.gov/newsroom/stats/southwest-land-border-encounters"
+        },
+        {
+          "cite": "University of Colorado Boulder ISSS, \"$100,000 H-1B fee - Current status,\" October 7, 2026.",
+          "url": "https://www.colorado.edu/isss/2026/10/07/100000-h-1b-fee-current-status"
+        },
+        {
+          "cite": "\"US proposes hiking H-1B visa fee to over $100,000 for highly skilled foreign workers,\" Khaleej Times, August 24, 2026.",
+          "url": "https://www.khaleejtimes.com/world/americas/us-proposal-h-1b-visa-fee-increase"
+        }
+      ],
+      "status": "APPROVED BY JAMES 2026-12-24 (draft control; sources UNVERIFIED until a team member checks them)",
+      "checked": "2026-12-24",
+      "draft_control": true,
+      "notes": "00K is a draft control (version 0.1, not adopted). Grades show as provisional until it is adopted."
+    },
+    {
+      "id": "00L",
+      "name": "Smoke Test and Citizen Trigger",
+      "url": "https://github.com/RuntimeRepublic/AGCL-Control-Documents/blob/main/00L_Smoke_Test_and_Citizen_Trigger_Control.txt",
+      "principle": "A standard without a test is a suggestion. A test without a citizen trigger is a report no one must read.",
+      "today": "FAIL",
+      "today_why": [
+        "No test cards (Rules L1, L2): agencies file performance plans and reports under the GPRA Modernization Act of 2010, but these are not pass/fail tests, and a missed goal triggers nothing.",
+        "No citizen trigger (Rules L4, L5): a taxpayer has no presumed standing (Frothingham v. Mellon, see 00I), and a challenge costs lawyers and filing fees.",
+        "Burden on the citizen (Rule L8): the citizen must prove the government wrong. Under L8 the government proves compliance within 14 days, and silence equals failure."
+      ],
+      "agcl": "WARN",
+      "agcl_why": [
+        "Vote 9, Federal NBBF: every program answers every four months, a regular smoke test (AGCL proposal).",
+        "Point 08, National Jury Reform Amendment and Jury Implementation Act: a citizen jury decides the facts, the elders at the gate (Rule L9) (AGCL proposal).",
+        "Taxpayer Supremacy Lock, Section 9: any taxpayer may sue to enforce it (AGCL proposal; still an open decision: taxpayers and States, or States only).",
+        "Gap: no bill yet makes filing free with no lawyer needed, or puts the 14-day burden on government; team brainstorm needed."
+      ],
+      "sources": [
+        {
+          "cite": "GPRA Modernization Act of 2010, Pub. L. No. 111-352, 124 Stat. 3866 (2011).",
+          "url": "https://www.congress.gov/bill/111th-congress/house-bill/2142"
+        },
+        {
+          "cite": "Frothingham v. Mellon, 262 U.S. 447 (1923).",
+          "url": "https://supreme.justia.com/cases/federal/us/262/447/"
+        }
+      ],
+      "status": "APPROVED BY JAMES 2026-12-24 (draft control; sources UNVERIFIED until a team member checks them)",
+      "checked": "2026-12-24",
+      "draft_control": true,
+      "notes": [
+        "00L is a draft control (version 0.1, not adopted). Grades show as provisional until it is adopted."
+      ]
+    },
+    {
+      "id": "00M",
+      "name": "Lesser Magistrate and Interposition",
+      "url": "https://github.com/RuntimeRepublic/AGCL-Control-Documents/blob/main/00M_Lesser_Magistrate_and_Interposition_Control.txt",
+      "principle": "The law is king, not the king the law. Correction comes by lawful steps, in order, on the public record. Private persons never take the sword.",
+      "today": "WARN",
+      "today_why": [
+        "Lawful steps exist: petition is protected by the First Amendment; states may decline to carry out federal programs under the anti-commandeering rule (Printz v. United States, 521 U.S. 898 (1997); Murphy v. NCAA, 584 U.S. 453 (2018)), which is lawful interposition (Rule M5); and Article V lets the states call a convention.",
+        "No ordered, recorded sequence (Rules M2, M3): grievances are not kept on a public ledger, officials need not answer petitions, and replies are not logged."
+      ],
+      "agcl": "PASS",
+      "agcl_why": [
+        "Teams act at Steps 1-5 only (Rule M11): documented test failures, letters with every reply logged (Team America letter workflow), public appeals and lawful lawsuits (AGCL proposal).",
+        "Confirmed alerts only (Rule M12): a second team reruns a failed test before it travels (AGCL proposal).",
+        "Lawful civil bodies act by recorded vote: the Async Convention, one recorded vote per state (AGCL proposal).",
+        "No force by private persons, ever (Rules M8, M11; 00L Rule L13)."
+      ],
+      "sources": [
+        {
+          "cite": "Printz v. United States, 521 U.S. 898 (1997).",
+          "url": "https://supreme.justia.com/cases/federal/us/521/898/"
+        },
+        {
+          "cite": "Murphy v. National Collegiate Athletic Association, 584 U.S. 453 (2018).",
+          "url": "https://www.supremecourt.gov/opinions/17pdf/16-476_dbfi.pdf"
+        },
+        {
+          "cite": "U.S. Constitution, amend. I; art. V.",
+          "url": "https://constitution.congress.gov/constitution/"
+        }
+      ],
+      "status": "APPROVED BY JAMES 2026-12-24 (draft control; sources UNVERIFIED until a team member checks them)",
+      "checked": "2026-12-24",
+      "draft_control": true,
+      "notes": [
+        "00M is a draft control (version 0.1, not adopted). Grades show as provisional until it is adopted."
+      ]
+    }
+  ],
+  "fixed_quotes": {
+    "00G": {
+      "economist": "Adam Smith",
+      "economist_why": "AGCL lineage: visible taxation and voluntary exchange; coercion destroys the signal.",
+      "quote": "The tax which each individual is bound to pay ought to be certain, and not arbitrary.",
+      "quote_source": "Adam Smith, An Inquiry into the Nature and Causes of the Wealth of Nations (London: W. Strahan and T. Cadell, 1776), bk. 5, chap. 2. Public domain.",
+      "scripture": [
+        {
+          "text": "A false balance is abomination to the LORD: but a just weight is his delight.",
+          "ref": "Prov. 11:1 (KJV)",
+          "class": "Command (000, A4)"
+        },
+        {
+          "text": "Ye shall do no unrighteousness in judgment, in meteyard, in weight, or in measure.",
+          "ref": "Lev. 19:35 (KJV)",
+          "class": "Command (000, A4)"
+        }
+      ],
+      "verified_by": null,
+      "verified": null,
+      "note": "Drafted by Claude 2026-12-24 from the public-domain texts; a person must check each quote against the book before setting verified_by."
+    },
+    "000": {
+      "economist": "Samuel Rutherford",
+      "economist_why": "AGCL lineage: no authority stands above the law that grants it. The title Lex, Rex means \"the law is king.\"",
+      "quote": null,
+      "quote_source": "Samuel Rutherford, Lex, Rex: or, The Law and the Prince (London: John Field, 1644). Title only; no sentence quoted until checked against the book.",
+      "scripture": [
+        {
+          "text": "Render therefore unto Caesar the things which are Caesar's; and unto God the things that are God's.",
+          "ref": "Matt. 22:21 (KJV)",
+          "class": "Command (000, A9)"
+        },
+        {
+          "text": "And he will take the tenth of your seed, and of your vineyards, and give to his officers, and to his servants.",
+          "ref": "1 Sam. 8:15 (KJV)",
+          "class": "Precedent, warning (000, A9)"
+        },
+        {
+          "text": "Render therefore to all their dues: tribute to whom tribute is due; custom to whom custom; fear to whom fear; honour to whom honour.",
+          "ref": "Rom. 13:7 (KJV)",
+          "class": "Counter-text (000, A9): tribute is owed for the function actually performed"
+        }
+      ],
+      "verified_by": null,
+      "verified": null,
+      "note": "Drafted by Claude 2026-12-24 from the KJV; approved in content by James 2026-12-24; a person checks the wording against a printed KJV before setting verified_by."
+    },
+    "00A": {
+      "economist": "Milton Friedman",
+      "economist_why": "AGCL lineage: rules outperform discretion over time; automatic expiration removes discretion.",
+      "quote": null,
+      "quote_source": "Summary from AGCL_Doctrinal_Foundations_and_Economic_Lineage.txt; no quote until checked against a Friedman book (under copyright).",
+      "scripture": [
+        {
+          "text": "At the end of every seven years thou shalt make a release.",
+          "ref": "Deut. 15:1 (KJV)",
+          "class": "Command to Israel; applied by Analogy (000, A10)"
+        },
+        {
+          "text": "And ye shall hallow the fiftieth year, and proclaim liberty throughout all the land unto all the inhabitants thereof: it shall be a jubile unto you.",
+          "ref": "Lev. 25:10 (KJV)",
+          "class": "Analogy (000, RP5)"
+        }
+      ],
+      "verified_by": null,
+      "verified": null,
+      "note": "Approved in content by James 2026-12-24; wording to be checked against a printed KJV."
+    },
+    "00B": {
+      "economist": "Friedrich Hayek",
+      "economist_why": "AGCL lineage: dispersed knowledge cannot be centralized without distortion; planners cannot know what citizens know locally.",
+      "quote": null,
+      "quote_source": "Summary from AGCL_Doctrinal_Foundations_and_Economic_Lineage.txt; no quote until checked against Hayek's text (under copyright).",
+      "scripture": [
+        {
+          "text": "For every one that doeth evil hateth the light, neither cometh to the light, lest his deeds should be reproved.",
+          "ref": "John 3:20 (KJV)",
+          "class": "Principle"
+        },
+        {
+          "text": "He that is first in his own cause seemeth just; but his neighbour cometh and searcheth him.",
+          "ref": "Prov. 18:17 (KJV)",
+          "class": "Principle, applied by Analogy: an official's own report is not the signal until others can check it"
+        }
+      ],
+      "verified_by": null,
+      "verified": null,
+      "note": "Approved in content by James 2026-12-24; wording to be checked against a printed KJV."
+    },
+    "00C": {
+      "economist": "Ludwig von Mises",
+      "economist_why": "AGCL lineage: systems without real prices and ownership cannot allocate resources rationally.",
+      "quote": null,
+      "quote_source": "Summary from AGCL_Doctrinal_Foundations_and_Economic_Lineage.txt; no quote until checked against a Mises work.",
+      "scripture": [
+        {
+          "text": "Thou shalt not steal.",
+          "ref": "Exod. 20:15 (KJV)",
+          "class": "Command (000, RP5)"
+        },
+        {
+          "text": "And Naboth said to Ahab, The LORD forbid it me, that I should give the inheritance of my fathers unto thee.",
+          "ref": "1 Kings 21:3 (KJV)",
+          "class": "Precedent: even a king cannot take a family's land"
+        }
+      ],
+      "verified_by": null,
+      "verified": null,
+      "note": "Approved in content by James 2026-12-24; wording to be checked against a printed KJV."
+    },
+    "00D": {
+      "economist": "Friedrich Hayek",
+      "economist_why": "AGCL lineage: planners cannot know what citizens know locally, so exit mechanics must let citizens walk away.",
+      "quote": null,
+      "quote_source": "Summary from AGCL_Doctrinal_Foundations_and_Economic_Lineage.txt; no quote until checked against a Hayek work.",
+      "scripture": [
+        {
+          "text": "Thus saith the LORD God of Israel, Let my people go.",
+          "ref": "Exod. 5:1 (KJV)",
+          "class": "Precedent: exit from bondage"
+        },
+        {
+          "text": "Thou shalt not deliver unto his master the servant which is escaped from his master unto thee.",
+          "ref": "Deut. 23:15 (KJV)",
+          "class": "Principle, applied by Analogy: the law protects the one who leaves"
+        }
+      ],
+      "verified_by": null,
+      "verified": null,
+      "note": "Approved in content by James 2026-12-24; wording to be checked against a printed KJV."
+    },
+    "00E": {
+      "economist": "Alexander Hamilton",
+      "economist_why": "AGCL lineage: public credit must be bounded by discipline, time and ownership.",
+      "quote": "...the creation of debt should always be accompanied with the means of extinguishment.",
+      "quote_source": "Alexander Hamilton, report on public credit to the House of Representatives. UNVERIFIED: confirm whether the 1790 Report on Public Credit or the 1795 Report on a Plan for the Further Support of Public Credit, with page (Founders Online, founders.archives.gov). Public domain.",
+      "scripture": [
+        {
+          "text": "Owe no man any thing, but to love one another.",
+          "ref": "Rom. 13:8 (KJV)",
+          "class": "Command (000, A4)"
+        },
+        {
+          "text": "The rich ruleth over the poor, and the borrower is servant to the lender.",
+          "ref": "Prov. 22:7 (KJV)",
+          "class": "Principle; applied to government by Analogy (000, A11)"
+        },
+        {
+          "text": "The wicked borroweth, and payeth not again.",
+          "ref": "Ps. 37:21 (KJV)",
+          "class": "Counter-text (000, A10): debts are paid; release is a set term agreed in advance, never repudiation"
+        }
+      ],
+      "verified_by": null,
+      "verified": null,
+      "note": "Approved in content by James 2026-12-24; Hamilton source and KJV wording to be checked."
+    },
+    "00F": {
+      "economist": "Frank Knight",
+      "economist_why": "AGCL lineage: true uncertainty cannot be modeled away; 00F requires declared failure modes and automatic downgrade rules.",
+      "quote": "...a measurable uncertainty, or 'risk' proper... is so far different from an unmeasurable one that it is not in effect an uncertainty at all.",
+      "quote_source": "Frank H. Knight, Risk, Uncertainty and Profit (Boston: Houghton Mifflin, 1921). UNVERIFIED: confirm chapter and page (Online Library of Liberty or Project Gutenberg). Public domain.",
+      "scripture": [
+        {
+          "text": "And that food shall be for store to the land against the seven years of famine, which shall be in the land of Egypt; that the land perish not through the famine.",
+          "ref": "Gen. 41:36 (KJV)",
+          "class": "Precedent: Joseph prepared for what Pharaoh could not predict"
+        },
+        {
+          "text": "Provideth her meat in the summer, and gathereth her food in the harvest.",
+          "ref": "Prov. 6:8 (KJV)",
+          "class": "Principle (000, A5)"
+        }
+      ],
+      "verified_by": null,
+      "verified": null,
+      "note": "Approved in content by James 2026-12-24; Knight page and KJV wording to be checked."
+    },
+    "00H": {
+      "economist": "James Madison",
+      "economist_why": "AGCL lineage: enumerated, limited powers; the Tenth Amendment as a binding rule, not a suggestion.",
+      "quote": "The powers delegated by the proposed Constitution to the federal government are few and defined.",
+      "quote_source": "James Madison, The Federalist No. 45 (1788). Public domain. Check against a printed edition or Founders Online.",
+      "scripture": [
+        {
+          "text": "Ye shall not add unto the word which I command you, neither shall ye diminish ought from it.",
+          "ref": "Deut. 4:2 (KJV)",
+          "class": "Regulative Principle, applied to civil government by Analogy (000, A11)"
+        },
+        {
+          "text": "He shall write him a copy of this law in a book... that his heart be not lifted up above his brethren.",
+          "ref": "Deut. 17:18-20 (KJV)",
+          "class": "Precedent: the king is bound by a written law"
+        }
+      ],
+      "verified_by": null,
+      "verified": null,
+      "note": "Approved in content by James 2026-12-24; quote and KJV wording to be checked."
+    },
+    "00I": {
+      "economist": "Frederic Bastiat",
+      "economist_why": "AGCL lineage: legal plunder; law that protects violation instead of remedying it.",
+      "quote": "When plunder becomes a way of life for a group of men in a society, over the course of time they create for themselves a legal system that authorizes it and a moral code that glorifies it.",
+      "quote_source": "Frederic Bastiat, The Law (1850). Public domain. UNVERIFIED: wording varies by English translation; name the edition and page (Online Library of Liberty or FEE).",
+      "scripture": [
+        {
+          "text": "Because sentence against an evil work is not executed speedily, therefore the heart of the sons of men is fully set in them to do evil.",
+          "ref": "Eccl. 8:11 (KJV)",
+          "class": "Principle"
+        },
+        {
+          "text": "He shall restore five oxen for an ox, and four sheep for a sheep.",
+          "ref": "Exod. 22:1 (KJV)",
+          "class": "Command: restitution comes first"
+        },
+        {
+          "text": "If I have taken any thing from any man by false accusation, I restore him fourfold.",
+          "ref": "Luke 19:8 (KJV)",
+          "class": "Precedent: Zacchaeus"
+        }
+      ],
+      "verified_by": null,
+      "verified": null,
+      "note": "Approved in content by James 2026-12-24; Bastiat edition and KJV wording to be checked."
+    },
+    "00J": {
+      "economist": "James Madison",
+      "economist_why": "AGCL lineage: law that changes without notice cannot be known, so it cannot be consented to.",
+      "quote": "...undergo such incessant changes that no man, who knows what the law is to-day, can guess what it will be to-morrow.",
+      "quote_source": "James Madison, The Federalist No. 62 (1788). Public domain. Check against a printed edition or Founders Online.",
+      "scripture": [
+        {
+          "text": "Remove not the ancient landmark, which thy fathers have set.",
+          "ref": "Prov. 22:28 (KJV)",
+          "class": "Principle"
+        },
+        {
+          "text": "Establish the decree, and sign the writing, that it be not changed, according to the law of the Medes and Persians, which altereth not.",
+          "ref": "Dan. 6:8 (KJV)",
+          "class": "Counter-text: a locked decree trapped Daniel; Rule J12 locks only limits on government, never grants of power"
+        }
+      ],
+      "verified_by": null,
+      "verified": null,
+      "note": "Approved in content by James 2026-12-24; quote and KJV wording to be checked."
+    },
+    "00K": {
+      "economist": "John Jay",
+      "economist_why": "AGCL lineage: protection is the first duty of government, the condition on which tribute is owed (Rule K8).",
+      "quote": "Among the many objects to which a wise and free people find it necessary to direct their attention, that of providing for their safety seems to be the first.",
+      "quote_source": "John Jay, The Federalist No. 3 (1787). Public domain. Check against a printed edition or Founders Online.",
+      "scripture": [
+        {
+          "text": "Come, and let us build up the wall of Jerusalem, that we be no more a reproach.",
+          "ref": "Neh. 2:17 (KJV)",
+          "class": "Precedent"
+        },
+        {
+          "text": "The wages of him that is hired shall not abide with thee all night until the morning.",
+          "ref": "Lev. 19:13 (KJV)",
+          "class": "Command: the worker is paid fairly"
+        },
+        {
+          "text": "But the stranger that dwelleth with you shall be unto you as one born among you, and thou shalt love him as thyself.",
+          "ref": "Lev. 19:34 (KJV)",
+          "class": "Counter-text: a lawful sojourner is treated justly; Rule K4, no one is trapped"
+        }
+      ],
+      "verified_by": null,
+      "verified": null,
+      "note": "Approved in content by James 2026-12-24; quote and KJV wording to be checked."
+    },
+    "00L": {
+      "economist": "James M. Buchanan",
+      "economist_why": "AGCL lineage: public choice; officials respond to incentives, so government must be bound by rules with tests and triggers.",
+      "quote": null,
+      "quote_source": "Summary only (copyrighted): James M. Buchanan and Gordon Tullock, The Calculus of Consent (Ann Arbor: University of Michigan Press, 1962). Officials respond to incentives like anyone else, so good government depends on rules that bind them, not on good intentions.",
+      "scripture": [
+        {
+          "text": "Judges and officers shalt thou make thee in all thy gates... and they shall judge the people with just judgment.",
+          "ref": "Deut. 16:18 (KJV)",
+          "class": "Precedent (Rule L9)"
+        },
+        {
+          "text": "Ye shall not afflict any widow, or fatherless child.",
+          "ref": "Exod. 22:22 (KJV)",
+          "class": "Command (Rule L12, the weak heard first)"
+        },
+        {
+          "text": "Avenge me of mine adversary.",
+          "ref": "Luke 18:3 (KJV)",
+          "class": "Precedent: the persistent widow pulls the trigger"
+        },
+        {
+          "text": "Avenge not yourselves.",
+          "ref": "Rom. 12:19 (KJV)",
+          "class": "Counter-text: Rule L13, no self-help, only lawful process"
+        }
+      ],
+      "verified_by": null,
+      "verified": null,
+      "note": "Approved in content by James 2026-12-24; summary and KJV wording to be checked."
+    },
+    "00M": {
+      "economist": "John Locke",
+      "economist_why": "AGCL lineage: the long train of abuses; correction by the people through lawful bodies, the source of Rule M1 and the Declaration.",
+      "quote": "a long train of abuses, prevarications, and artifices, all tending the same way",
+      "quote_source": "John Locke, Second Treatise of Government (1689), sec. 225. Public domain. UNVERIFIED: confirm section number against a printed edition.",
+      "scripture": [
+        {
+          "text": "We ought to obey God rather than men.",
+          "ref": "Acts 5:29 (KJV)",
+          "class": "Principle"
+        },
+        {
+          "text": "So the people rescued Jonathan, that he died not.",
+          "ref": "1 Sam. 14:45 (KJV)",
+          "class": "Precedent: the people stopped an unjust royal oath without violence"
+        },
+        {
+          "text": "All they that take the sword shall perish with the sword.",
+          "ref": "Matt. 26:52 (KJV)",
+          "class": "Counter-text: Rules M8, M11, private persons never take the sword"
+        }
+      ],
+      "verified_by": null,
+      "verified": null,
+      "note": "Approved in content by James 2026-12-24; Locke section and KJV wording to be checked."
+    }
+  },
+  "citation_style": "Chicago Manual of Style (Turabian), notes and bibliography; Scripture as book chapter:verse (KJV)."
+}

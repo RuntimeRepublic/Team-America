@@ -1,7 +1,7 @@
-# DRAFT: FairTax Act of 2025 (from H.R. 25, 119th Congress)
+# WORKING COPY: FairTax Act of 2025 (from H.R. 25, 119th Congress)
 
-> Working draft for Team America. Started from the official text of H.R. 25 (119th Congress, version `ih`) on 2026-12-08.
-> Propose changes by pull request, one change per pull request, and say why.
+> Working copy for Team America, for reading and study. Started from the official text of H.R. 25 (119th Congress, version `ih`) on 2026-12-08.
+> Scripture rule: the team does not change the bill. Ideas for improvements go in `bills/fairtax/amendments/` as companion bills. See `bills/fairtax/README.md`.
 > The untouched official text is in `bills/fairtax/119/hr25/official/`.
 
 [Congressional Bills 119th Congress] [From the U.S. Government Publishing Office] [H.R. 25 Introduced in House (IH)]

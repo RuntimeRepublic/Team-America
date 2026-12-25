@@ -1,0 +1,130 @@
+{
+  "format": "activity/1",
+  "team": "team-america",
+  "days": 90,
+  "onboarding": [
+    {
+      "login": "FAIRTaxFrank",
+      "role": "member",
+      "joined": "2026-11-20",
+      "done": 7,
+      "total": 8,
+      "next": "Master plan started"
+    },
+    {
+      "login": "jhodges07",
+      "role": "admin",
+      "joined": "2026-11-15",
+      "done": 0,
+      "total": 0,
+      "next": null
+    }
+  ],
+  "counts": {
+    "action-vote": 1,
+    "other": 5,
+    "action-card": 2,
+    "news": 2,
+    "joined": 2
+  },
+  "events": [
+    {
+      "date": "2026-12-25",
+      "login": "github-actions[bot]",
+      "type": "action-vote",
+      "text": "Weekly vote opened",
+      "title": "VOTE: This week's actions (closes Fri 2026-12-25, 6 PM Central)",
+      "url": "https://github.com/RuntimeRepublic/Team-America/issues/42"
+    },
+    {
+      "date": "2026-12-25",
+      "login": null,
+      "type": "other",
+      "text": "Team issue closed",
+      "title": "AMD-001 review: Jubilee (senior) rebate for people 65 and older",
+      "url": "https://github.com/RuntimeRepublic/Team-America/issues/17"
+    },
+    {
+      "date": "2026-12-24",
+      "login": "jhodges07",
+      "type": "action-card",
+      "text": "Action card opened",
+      "title": "ACTION: SAMPLE Rep. F claims a floor-vote motion (practice lead)",
+      "url": "https://github.com/RuntimeRepublic/Team-America/issues/40"
+    },
+    {
+      "date": "2026-12-24",
+      "login": "jhodges07",
+      "type": "action-card",
+      "text": "Action card opened",
+      "title": "ACTION: SAMPLE Rep. A signed a discharge petition (practice card)",
+      "url": "https://github.com/RuntimeRepublic/Team-America/issues/39"
+    },
+    {
+      "date": "2026-12-08",
+      "login": "jhodges07",
+      "type": "other",
+      "text": "Team issue opened",
+      "title": "AMD-001 review: Jubilee (senior) rebate for people 65 and older",
+      "url": "https://github.com/RuntimeRepublic/Team-America/issues/17"
+    },
+    {
+      "date": "2026-11-28",
+      "login": "jhodges07",
+      "type": "other",
+      "text": "Team issue opened",
+      "title": "LTR: LTR-START Write your members of Congress",
+      "url": "https://github.com/RuntimeRepublic/Team-America/issues/8"
+    },
+    {
+      "date": "2026-11-25",
+      "login": "jhodges07",
+      "type": "news",
+      "text": "Team news opened",
+      "title": "NEWS: I recived a response from the state about taxes.",
+      "url": "https://github.com/RuntimeRepublic/Team-America/issues/6"
+    },
+    {
+      "date": "2026-11-25",
+      "login": null,
+      "type": "news",
+      "text": "Team news closed",
+      "title": "NEWS: I recived a response from the state about taxes.",
+      "url": "https://github.com/RuntimeRepublic/Team-America/issues/6"
+    },
+    {
+      "date": "2026-11-21",
+      "login": "jhodges07",
+      "type": "other",
+      "text": "Team issue opened",
+      "title": "ONBOARD: FAIRTaxFrank",
+      "url": "https://github.com/RuntimeRepublic/Team-America/issues/2"
+    },
+    {
+      "date": "2026-11-21",
+      "login": null,
+      "type": "other",
+      "text": "Team issue closed",
+      "title": "ONBOARD: FAIRTaxFrank",
+      "url": "https://github.com/RuntimeRepublic/Team-America/issues/2"
+    },
+    {
+      "date": "2026-11-20",
+      "login": "FAIRTaxFrank",
+      "type": "joined",
+      "text": "Joined the team",
+      "title": "",
+      "url": null
+    },
+    {
+      "date": "2026-11-15",
+      "login": "jhodges07",
+      "type": "joined",
+      "text": "Joined the team",
+      "title": "",
+      "url": null
+    }
+  ],
+  "updated": "2026-12-25",
+  "rule": "GitHub usernames and public issue links only; no call signs, names or personal data. Built automatically; do not edit by hand."
+}

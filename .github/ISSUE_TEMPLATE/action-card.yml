@@ -1,0 +1,107 @@
+name: Action card
+description: Record one action by one official that moves the FairTax toward a recorded vote.
+title: "ACTION: "
+labels: [action-card, unverified]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        One card = one action by one official. On board needs the **official record**
+        (House Clerk, senate.gov, Congress.gov, the Congressional Record or GovInfo).
+        A newsletter or press release is only a lead: pick "Lead only" below and the card
+        shows as "claimed, not in the record yet."
+        Officials only. Never a team member's personal data (see DATA-RULES.md).
+        A **different** team member checks the link and comments `/verify`.
+  - type: input
+    id: official
+    attributes:
+      label: Official
+      description: Name as it appears on the official record. Start with SAMPLE for a practice card.
+      placeholder: Rep. Jane Doe
+    validations:
+      required: true
+  - type: dropdown
+    id: office
+    attributes:
+      label: Office
+      options:
+        - U.S. House
+        - U.S. Senate
+    validations:
+      required: true
+  - type: input
+    id: district
+    attributes:
+      label: District or state
+      placeholder: KS-4 (House) or KS (Senate)
+    validations:
+      required: true
+  - type: dropdown
+    id: action
+    attributes:
+      label: Action
+      options:
+        - House - filed a discharge petition
+        - House - signed a discharge petition
+        - House - removed name from a discharge petition
+        - House - demanded the yeas and nays
+        - House - stood to support a yeas and nays demand
+        - House - demanded a recorded vote
+        - House - stood to support a recorded vote demand
+        - House - made a motion that brings the bill to a floor vote
+        - Senate - signed a cloture motion
+        - Senate - asked for or seconded the yeas and nays
+        - Senate - moved to proceed to the bill
+        - Senate - used Rule XIV to place the bill on the calendar
+        - Senate - asked unanimous consent for a vote
+        - Senate - objected to a unanimous consent request for a vote
+    validations:
+      required: true
+  - type: input
+    id: bill
+    attributes:
+      label: Bill
+      description: The FairTax bill number this Congress (see bills/fairtax/lineage.yml).
+      value: H.R. 25
+    validations:
+      required: true
+  - type: input
+    id: date
+    attributes:
+      label: Date of action
+      placeholder: YYYY-MM-DD
+    validations:
+      required: true
+  - type: input
+    id: link
+    attributes:
+      label: Link
+      description: The official record. For a lead, the press release or newsletter on the official's .gov site.
+    validations:
+      required: true
+  - type: dropdown
+    id: found
+    attributes:
+      label: Where found
+      options:
+        - Official record (Clerk, senate.gov, Congress.gov, Congressional Record, GovInfo)
+        - Lead only (newsletter or press release on the official's site)
+    validations:
+      required: true
+  - type: dropdown
+    id: opened_by
+    attributes:
+      label: Opened by
+      options:
+        - Team member
+        - AI review (drafted)
+        - The official's office
+    validations:
+      required: true
+  - type: checkboxes
+    id: data_rules
+    attributes:
+      label: Data rules
+      options:
+        - label: This card is about an official's public action only. No team member's personal data.
+          required: true
