@@ -1,0 +1,31 @@
+{
+  "format": "team/1",
+  "team": "Team America",
+  "level": "federal",
+  "goal": "Pass the FairTax (H.R. 25, and its new number in the 120th Congress) by April 15, 2028.",
+  "deadline": "2028-04-15",
+  "join": "By invitation from an active team member.",
+  "seats": {
+    "filled": 2,
+    "cap": 13,
+    "open": 11,
+    "roles": {
+      "admin": 1,
+      "co_lead": 0,
+      "member": 1
+    }
+  },
+  "this_week": {
+    "cards_waiting_second_check": 2,
+    "letter_cards_open": 0,
+    "vote": {
+      "issue": 42,
+      "title": "VOTE: This week's actions (closes Fri 2026-12-25, 6 PM Central)",
+      "url": "https://github.com/RuntimeRepublic/Team-America/issues/42"
+    }
+  },
+  "last_news": "2026-11-25",
+  "repo": "https://github.com/RuntimeRepublic/Team-America",
+  "updated": "2026-12-24",
+  "rule": "Counts only: no usernames, call signs or personal data. Built automatically; do not edit by hand."
+}
