@@ -21,6 +21,7 @@
     }
   ],
   "counts": {
+    "letter-card": 1,
     "action-vote": 3,
     "other": 6,
     "action-card": 2,
@@ -28,6 +29,14 @@
     "joined": 2
   },
   "events": [
+    {
+      "date": "2026-12-27",
+      "login": "jhodges07",
+      "type": "letter-card",
+      "text": "Letter card opened",
+      "title": "LTR: LTR-0006 Enforce the NBBF by the end of January: the Secretary of War first, then all four branches present their NBBF",
+      "url": "https://github.com/RuntimeRepublic/Team-America/issues/52"
+    },
     {
       "date": "2026-12-26",
       "login": "github-actions[bot]",
@@ -149,6 +158,6 @@
       "url": null
     }
   ],
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "rule": "GitHub usernames and public issue links only; no call signs, names or personal data. Built automatically; do not edit by hand."
 }
