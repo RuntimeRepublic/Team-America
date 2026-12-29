@@ -78,10 +78,10 @@ Defense reports by logical size nodes by the end of May; nodes flagged May 1 nee
 
 ## LTR-0006
 
-Title: `LTR: LTR-0006 Enforce the NBBF by the end of January: the Secretary of War first, then all four branches present their NBBF`
+Title: `LTR: LTR-0006 Enforce the NBBF by the end of January: the Secretary of War first, then every executive department and agency presents its NBBF`
 
 Labels: `letter-card`, `focus: department-of-war`
 
 Wording:
 
-Enforce the NBBF by the end of January: the Secretary of War first, then all four branches present their NBBF.
+Enforce the NBBF by the end of January: the Secretary of War first, then every executive department and agency presents its NBBF.
