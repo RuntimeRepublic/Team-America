@@ -1,0 +1,30 @@
+{
+  "format": "watch-duty/1",
+  "id": "team-america-senate-finance",
+  "team": "team-america",
+  "goal": "H.R. 25 (FairTax) passed by 2028-04-15",
+  "scope": "committee",
+  "target": {
+    "chamber": "senate",
+    "committee": "Finance",
+    "subcommittees": [
+      "Taxation and IRS Oversight"
+    ],
+    "companion": "none yet"
+  },
+  "watches": "US-senate",
+  "status": "open",
+  "human": null,
+  "backup": null,
+  "ai": {
+    "type": null,
+    "mode": null
+  },
+  "cadence": "weekly",
+  "sources": [
+    "https://www.finance.senate.gov/"
+  ],
+  "report_to": "watch/reports/",
+  "newsletter": "committee",
+  "voted": null
+}
