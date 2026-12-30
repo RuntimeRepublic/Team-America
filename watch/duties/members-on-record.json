@@ -1,0 +1,28 @@
+{
+  "format": "watch-duty/1",
+  "id": "team-america-members-on-record",
+  "team": "team-america",
+  "goal": "H.R. 25 (FairTax) passed by 2028-04-15",
+  "scope": "member",
+  "target": {
+    "chamber": "both",
+    "members": "all"
+  },
+  "watches": "US-congress",
+  "status": "open",
+  "human": null,
+  "backup": null,
+  "ai": {
+    "type": null,
+    "mode": null
+  },
+  "cadence": "weekly",
+  "sources": [
+    "https://clerk.house.gov/Votes",
+    "https://www.senate.gov/legislative/votes_new.htm",
+    "https://www.congress.gov/bill/119th-congress/house-bill/25/all-info"
+  ],
+  "report_to": "watch/reports/",
+  "newsletter": "on-board",
+  "voted": null
+}

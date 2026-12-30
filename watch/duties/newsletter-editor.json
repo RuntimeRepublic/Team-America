@@ -1,0 +1,26 @@
+{
+  "format": "watch-duty/1",
+  "id": "team-america-newsletter-editor",
+  "team": "team-america",
+  "goal": "H.R. 25 (FairTax) passed by 2028-04-15",
+  "scope": "team",
+  "target": {
+    "team": "team-america",
+    "job": "The Watch newsletter section"
+  },
+  "watches": null,
+  "status": "open",
+  "human": null,
+  "backup": null,
+  "ai": {
+    "type": null,
+    "mode": null
+  },
+  "cadence": "weekly",
+  "sources": [
+    "https://github.com/RuntimeRepublic/Team-America/tree/main/watch/reports"
+  ],
+  "report_to": "watch/reports/",
+  "newsletter": "none",
+  "voted": null
+}
