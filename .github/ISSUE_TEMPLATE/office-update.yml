@@ -1,0 +1,59 @@
+name: Office update
+description: Add or fix one thing on an Office Holder page (portrait, website, press page, phone, committees, candidate, event).
+title: "OFFICE: "
+labels: [office-update, unverified]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        One update = one field for one seat. Use **official sources** (house.gov, senate.gov, congress.gov, bioguide.congress.gov, fec.gov).
+        Candidates are the one exception: only people who have **publicly said** they are running or exploring, with a dated link
+        (FEC filing, their own statement, or a news report quoting them). Every party is treated the same. No rumors.
+        A **different** team member checks the link and comments `/verify`. The bot then opens a pull request, and the Human Engineer merges it.
+        Portrait: open the member on bioguide.congress.gov, right-click the photo, choose "Copy image address", and paste it below.
+  - type: input
+    id: seat
+    attributes:
+      label: Seat ID
+      description: From the page address, e.g. blueprintliberty.com/office/ks-04/ → ks-04. Senate seats look like ks-sen-c2.
+      placeholder: ks-04
+    validations:
+      required: true
+  - type: dropdown
+    id: what
+    attributes:
+      label: What to update
+      options:
+        - Official portrait
+        - Official website
+        - Press release page
+        - Office phone
+        - Committees (one per line, replaces the list)
+        - Bioguide ID
+        - Candidate for this seat
+        - Watch log event
+        - FEC page
+    validations:
+      required: true
+  - type: textarea
+    id: value
+    attributes:
+      label: New value
+      description: |
+        Portrait, website, press page, FEC: the link. Phone: "Wichita: (316) 262-8992". Committees: one per line.
+        Candidate: "Name | Party | Status" (Status: Filed, Exploring or Announced). Event: what and where, e.g. "Town hall, Wichita public library".
+    validations:
+      required: true
+  - type: input
+    id: date
+    attributes:
+      label: Date (candidates and events)
+      description: YYYY-MM-DD. For a candidate, the date they said it. For an event, the event date.
+  - type: input
+    id: source
+    attributes:
+      label: Official source link
+      description: Where a checker can see it. For a portrait, the member's bioguide page.
+      placeholder: https://bioguide.congress.gov/search/bio/...
+    validations:
+      required: true

@@ -1,0 +1,92 @@
+name: Office updates
+
+on:
+  issues:
+    types: [opened, edited, reopened]
+  issue_comment:
+    types: [created]
+
+permissions:
+  contents: write
+  issues: write
+  pull-requests: write
+
+concurrency: office-updates
+
+jobs:
+  update:
+    if: contains(github.event.issue.labels.*.name, 'office-update') && !github.event.issue.pull_request
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Check, verify, open PR
+        uses: actions/github-script@v7
+        with:
+          script: |
+            const fs = require('fs');
+            const onboarding = require(`${process.env.GITHUB_WORKSPACE}/.github/onboarding/logic.js`);
+            const L = require(`${process.env.GITHUB_WORKSPACE}/.github/office-updates/logic.js`);
+            const owner = context.repo.owner, repo = context.repo.repo;
+            const issue = context.payload.issue, n = issue.number;
+            const today = onboarding.chicagoDate();
+            const has = (name) => issue.labels.some((l) => (l.name || l) === name);
+            async function ensureLabel(name, color) {
+              try { await github.rest.issues.createLabel({ owner, repo, name, color }); }
+              catch (e) { if (onboarding.httpStatus(e) !== 422) throw e; }
+            }
+            async function add(name) { await github.rest.issues.addLabels({ owner, repo, issue_number: n, labels: [name] }); }
+            async function drop(name) { try { await github.rest.issues.removeLabel({ owner, repo, issue_number: n, name }); } catch (e) { if (onboarding.httpStatus(e) !== 404) throw e; } }
+            async function say(body) { await github.rest.issues.createComment({ owner, repo, issue_number: n, body }); }
+            for (const [name, c] of [['office-update', '5319e7'], ['unverified', 'fbca04'], ['verified', '0e8a16'], ['needs-fix', 'b60205']]) await ensureLabel(name, c);
+
+            const data = JSON.parse(fs.readFileSync(L.OFFICIALS_PATH, 'utf8'));
+            const u = L.parseUpdate(issue.body || '');
+            const p = L.problems(u, data.officials);
+
+            if (context.eventName === 'issues') {
+              if (p.length) {
+                if (!has('needs-fix')) await add('needs-fix');
+                await say('This update needs a fix before it can be verified:\n\n' + p.map((x) => '- ' + x).join('\n') + '\n\nEdit the issue and it will be checked again.');
+              } else {
+                if (has('needs-fix')) await drop('needs-fix');
+                if (context.payload.action === 'edited' && has('verified')) { await drop('verified'); await add('unverified'); }
+                await say('Looks complete. A **different** team member: open the source link, check it matches, then comment `/verify`.');
+              }
+              return;
+            }
+
+            const text = (context.payload.comment.body || '').trim();
+            if (!/^\/verify\b/i.test(text) || has('verified')) return;
+            const commenter = context.payload.comment.user.login;
+            let isMember = false;
+            if (!onboarding.isBot(context.payload.comment.user)) {
+              try { await github.rest.repos.getContent({ owner, repo, path: onboarding.memberPathFor(commenter), ref: 'main' }); isMember = true; }
+              catch (e) { if (onboarding.httpStatus(e) !== 404) throw e; }
+            }
+            const ok = L.canVerify({ commenter, author: issue.user.login, isMember });
+            if (!ok.ok) { await say(ok.why); return; }
+            if (p.length) { await say('Not verified yet. Fix these first:\n\n' + p.map((x) => '- ' + x).join('\n')); return; }
+
+            const next = L.apply(data, u, today);
+            const branch = `office-update-${n}`;
+            const main = await github.rest.git.getRef({ owner, repo, ref: 'heads/main' });
+            try { await github.rest.git.createRef({ owner, repo, ref: `refs/heads/${branch}`, sha: main.data.object.sha }); }
+            catch (e) { if (onboarding.httpStatus(e) !== 422) throw e; }
+            const cur = await github.rest.repos.getContent({ owner, repo, path: L.OFFICIALS_PATH, ref: branch });
+            await github.rest.repos.createOrUpdateFileContents({
+              owner, repo, path: L.OFFICIALS_PATH, branch, sha: cur.data.sha,
+              message: `[Team-America] - Changed - ${u.seat} ${u.label} (office update #${n})`,
+              content: Buffer.from(JSON.stringify(next, null, 2) + '\n').toString('base64')
+            });
+            let pr = null;
+            try {
+              pr = (await github.rest.pulls.create({ owner, repo, head: branch, base: 'main',
+                title: `Office update: ${u.seat} ${u.label} (#${n})`,
+                body: `From office update #${n}, opened by @${issue.user.login}, verified by @${commenter} on ${today}.\n\n- Seat: ${u.seat}\n- Field: ${u.label}\n- New value: ${u.value}${u.date ? `\n- Date: ${u.date}` : ''}\n- Source: ${u.source}\n\nThe Office Holder page updates after merge and Run now.\n\nCloses #${n}` })).data;
+            } catch (e) {
+              await say(`Verified by ${commenter}, and the change is on branch \`${branch}\`, but the bot couldn't open the pull request (${e.message}). The Human Engineer can open it from that branch.`);
+            }
+            await drop('unverified'); await add('verified');
+            if (pr) await say(`Verified by ${commenter} on ${today}. Pull request: ${pr.html_url}. It goes live after the Human Engineer merges it.`);
