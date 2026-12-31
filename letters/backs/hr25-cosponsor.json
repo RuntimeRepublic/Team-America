@@ -1,0 +1,35 @@
+{
+  "format": "letter-back/1",
+  "id": "hr25-cosponsor",
+  "title": "Cosponsor the FairTax",
+  "bill": "H.R. 25 (the FairTax Act), or its new number in the 120th Congress",
+  "bill_link": "https://www.congress.gov/search?q=%7B%22search%22%3A%22H.R.+25+FairTax%22%7D",
+  "data_as_of": "2026-12-25",
+  "recheck_note": "Bar numbers come from the federal government card on BlueprintLiberty.com (scored Dec 25, 2026). Recheck them and the bill number after the 120th Congress starts on Jan 3, 2027.",
+  "ask": "Please cosponsor H.R. 25, the FairTax Act (or its new number in the 120th Congress), and tell me where you stand.",
+  "quotes": [
+    { "text": "Waste, fraud and abuse of taxpayer money is not an enumerated power.", "by": "Team America favorite line" }
+  ],
+  "bars": [
+    { "key": "property",   "label": "Property Security",   "scale": "0-1",   "now": 0.83, "if": 1.00 },
+    { "key": "spending",   "label": "Spending Power",      "scale": "pct",   "now": 79,   "if": 93.2 },
+    { "key": "safety",     "label": "Safety",              "scale": "0-1",   "now": 0.00, "if": 0.75 },
+    { "key": "simplicity", "label": "Simplicity",          "scale": "0-1",   "now": 0.00, "if": 0.83 },
+    { "key": "supremacy",  "label": "Taxpayer Supremacy",  "scale": "0-1",   "now": 0.00, "if": 0.00 },
+    { "key": "telemetry",  "label": "Taxpayer Telemetry",  "scale": "level", "now": 3,    "if": 3 }
+  ],
+  "life_better": [
+    "You keep your whole paycheck: the FairTax replaces the federal income and payroll taxes.",
+    "One tax, paid when you buy new goods and services, instead of a federal tax return.",
+    "A monthly prebate covers the tax on spending up to the poverty level, so families aren't taxed on necessities."
+  ],
+  "life_better_source": "Summary of the bill's design; check against the bill text on congress.gov.",
+  "where_it_stands": "Introduced in the 119th Congress as H.R. 25. Bills start over in each new Congress; watch for its new number after Jan 3, 2027.",
+  "rules": "AGCL Point 1 (FairTax). One issue per letter, sent by an individual, written with their own AI.",
+  "sources": [
+    "Bill: congress.gov, H.R. 25 (119th Congress)",
+    "Bars: BlueprintLiberty.com federal government card, Dec 25, 2026",
+    "AGCL: github.com/RuntimeRepublic/AGCL-Control-Documents"
+  ],
+  "push_back": "Offices are always welcome to push back on any number here. Reply to the sender, or see github.com/RuntimeRepublic/Team-America."
+}

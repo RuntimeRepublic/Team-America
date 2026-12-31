@@ -1,0 +1,15 @@
+# Letter backs
+
+Each file here is the **back page** ("At a glance", for the office's staff) of one kind of letter. The listener letter maker on BlueprintLiberty.com reads these files; nobody edits them on the website. Change a back with a pull request.
+
+## Sections
+- **ask** — the one request, in one or two sentences.
+- **quotes** — short lines a member can put in the quote box. Short and attributed; no song lyrics or long passages.
+- **bars** — the six government score bars, `now` and `if` the bill passes. Scales: `0-1` (0.00 to 1.00), `pct` (0 to 100), `level` (0 to 5). Higher is better. Members may change the numbers on their own letter; the printed back labels changed bars "Sender's score" and shows the team's number beside it.
+- **life_better** — suggested lines on how life will be better. Members keep them or write their own. Any number needs a source.
+- **where_it_stands**, **rules**, **sources**, **data_as_of**, **push_back**.
+
+The website builds the PDF in the member's browser. The letter text, name and address never reach the website or GitHub.
+
+## Files
+- `hr25-cosponsor.json` — ask your member of Congress to cosponsor the FairTax (Exit Point Listeners).
