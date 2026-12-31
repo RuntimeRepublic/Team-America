@@ -21,7 +21,7 @@ answers.json (everything comes from the interview; nothing here is sent anywhere
   "name": "...", "address": "line 1\nline 2",
   "to": "The Honorable ...", "to_address": "line 1\nline 2",
   "city": "Wichita, KS",              optional; for the back's "of CITY"
-  "video": 0                          optional; index into the back file's videos, or null for none
+  "video": 0                          optional; index into the back file's videos (the member's second video), or null for none
 }
 
 --back can be a file path or a URL (raw.githubusercontent.com). The layout here is the standard;
@@ -235,16 +235,18 @@ def back_page(c, a, back, today):
     y = para(c, "WHAT THE RULES SAY", x, y, w, h2) - 1
     rules = back.get("rules_lines") or [back.get("rules", "")]
     y = para(c, "<br/>".join(esc(r) for r in rules) + " " + esc(back.get("push_back", "")), x, y, w, sans) - 12
+    # QR codes: campaign video, the member's chosen video (one QR each, YouTube; Rumble printed as text), then reply and join.
     links = []
-    vi = a.get("video", 0)
+    cv = back.get("campaign_video") or {}
+    if cv.get("youtube") or cv.get("rumble"):
+        links.append(("Campaign video", cv.get("youtube") or cv.get("rumble"), cv.get("rumble") if cv.get("youtube") else ""))
+    vi = a.get("video")
     vids = back.get("videos") or []
-    if vi is not None and isinstance(vi, int) and 0 <= vi < len(vids):
-        if vids[vi].get("youtube"):
-            links.append(("Watch on YouTube", vids[vi]["youtube"]))
-        if vids[vi].get("rumble"):
-            links.append(("Watch on Rumble", vids[vi]["rumble"]))
-    links += [(l["label"], l["url"]) for l in back.get("links", []) if l.get("url")]
-    for i, (label, url) in enumerate(links[:4]):
+    if isinstance(vi, int) and 0 <= vi < len(vids) and (vids[vi].get("youtube") or vids[vi].get("rumble")):
+        v = vids[vi]
+        links.append((v.get("title") or "Watch next", v.get("youtube") or v.get("rumble"), v.get("rumble") if v.get("youtube") else ""))
+    links += [(l["label"], l["url"], "") for l in back.get("links", []) if l.get("url")]
+    for i, (label, url, extra) in enumerate(links[:4]):
         cx = x + (i % 2) * (w / 2)
         cy = y - (i // 2) * 0.95 * inch
         code = qr.QrCodeWidget(url)
@@ -253,8 +255,11 @@ def back_page(c, a, back, today):
         d = Drawing(size, size, transform=[size / (b2 - b0), 0, 0, size / (b3 - b1), 0, 0])
         d.add(code)
         renderPDF.draw(d, c, cx, cy - size)
-        c.setFillColor(HexColor("#111111")); c.setFont("Helvetica-Bold", 8.5); c.drawString(cx + size + 8, cy - 10, label)
-        para(c, esc(url.replace("https://", "").replace("http://", "")), cx + size + 8, cy - 14, w / 2 - size - 16, small)
+        c.setFillColor(HexColor("#111111")); c.setFont("Helvetica-Bold", 8.5); c.drawString(cx + size + 8, cy - 10, label[:40])
+        txt = esc(url.replace("https://", "").replace("http://", ""))
+        if extra:
+            txt += "<br/>Rumble: " + esc(extra.replace("https://", "").replace("http://", ""))
+        para(c, txt, cx + size + 8, cy - 14, w / 2 - size - 16, small)
     src = "Sources: " + "; ".join(back.get("sources", [])) + ". Data as of " + back.get("data_as_of", "") + ". BlueprintLiberty.com \u00b7 RuntimeRepublic.com"
     para(c, esc(src), x, 0.6 * inch, w, ParagraphStyle("src", fontName="Helvetica", fontSize=7.5, leading=9, textColor=GRAY))
 
