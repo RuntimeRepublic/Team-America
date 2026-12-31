@@ -1,0 +1,26 @@
+{
+  "format": "bill-ratings/1",
+  "note": "Bills the team rates. ratings: the six AGCL bars, 0 to 10, higher is better for the taxpayer, from a review card against the AGCL Control Documents (leave null until reviewed). step: 0 Introduced, 1 In committee, 2 Reported, 3 Passed House, 4 Senate committee, 5 Passed Senate, 6 To President, 7 Law. votes: office id -> yea, nay, nv, present, sponsor, cosponsor or not-co, each from the official record (congress.gov, clerk.house.gov, senate.gov).",
+  "bills": [
+    {
+      "id": "hr25",
+      "num": "H.R. 25",
+      "congress": 119,
+      "title": "FairTax Act of 2025",
+      "summary": "Repeals federal income, payroll, estate and gift taxes, abolishes the IRS, and enacts a national retail sales tax administered mainly by the states.",
+      "link": "https://www.congress.gov/bill/119th-congress/house-bill/25",
+      "step": 1,
+      "status_note": "Introduced Jan 3, 2025 and referred to the House Committee on Ways and Means. Bills not passed by the end of the 119th Congress (Jan 3, 2027) must be reintroduced.",
+      "committees": [
+        "House Ways and Means"
+      ],
+      "ratings": null,
+      "review": "https://github.com/RuntimeRepublic/Team-America/issues/60",
+      "votes": {},
+      "as_of": "2026-12-31",
+      "sources": [
+        "https://www.govinfo.gov/app/details/BILLS-119hr25ih"
+      ]
+    }
+  ]
+}

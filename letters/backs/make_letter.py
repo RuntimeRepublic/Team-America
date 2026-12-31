@@ -22,6 +22,7 @@ answers.json (everything comes from the interview; nothing here is sent anywhere
   "to": "The Honorable ...", "to_address": "line 1\nline 2",
   "city": "Wichita, KS",              optional; for the back's "of CITY"
   "video": 0                          optional; index into the back file's videos (the member's second video), or null for none
+  "office": "ks-04"                   optional; the office id from letters/officials.json, so the reply QR opens that office's page
 }
 
 --back can be a file path or a URL (raw.githubusercontent.com). The layout here is the standard;
@@ -245,7 +246,13 @@ def back_page(c, a, back, today):
     if isinstance(vi, int) and 0 <= vi < len(vids) and (vids[vi].get("youtube") or vids[vi].get("rumble")):
         v = vids[vi]
         links.append((v.get("title") or "Watch next", v.get("youtube") or v.get("rumble"), v.get("rumble") if v.get("youtube") else ""))
-    links += [(l["label"], l["url"], "") for l in back.get("links", []) if l.get("url")]
+    office = str(a.get("office") or "").lower()
+    import re as _re
+    ok_office = bool(_re.match(r"^[a-z]{2}-(\d{2}|al|sen-c[123])$", office))
+    for l in back.get("links", []):
+        url = l.get("office_url", "").replace("{office}", office) if ok_office and l.get("office_url") else l.get("url")
+        if url:
+            links.append((l["label"], url, ""))
     for i, (label, url, extra) in enumerate(links[:4]):
         cx = x + (i % 2) * (w / 2)
         cy = y - (i // 2) * 0.95 * inch

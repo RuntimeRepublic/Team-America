@@ -94,7 +94,8 @@
   "links": [
     {
       "label": "This issue: reply here",
-      "url": "https://blueprintliberty.com/reply/?ltr=0007"
+      "url": "https://blueprintliberty.com/reply/?ltr=0007",
+      "office_url": "https://blueprintliberty.com/office/{office}/?ltr=0007#reply"
     },
     {
       "label": "Team America: join",
