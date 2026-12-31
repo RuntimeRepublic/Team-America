@@ -106,5 +106,17 @@
     "Offices — how to reply or join: https://github.com/RuntimeRepublic/Team-America#how-to-join-for-elected-office-holders"
   ],
   "life_better_title": "How life will be better",
-  "videos": []
+  "videos": [],
+  "checklist": [
+    "Page 1 is one page: your address, the date, the official's address, your letter, room to sign.",
+    "Page 1 ends with the small footer and \"Over: the request at a glance, for staff.\"",
+    "Page 2 starts with a navy band: \"At a glance: FairTax\" and your name, city and date.",
+    "The ask, and the quote in a gold box.",
+    "Six bars, each with a track, a gold diamond (now), a hollow diamond (if you act) where it changes, a shape icon, and a one-line note.",
+    "A navy banner counting better, indirectly, no change and worse.",
+    "How life will be better, where it stands, and what the rules say.",
+    "The QR codes (reply, join, and your video if you chose one) and the sources line at the bottom."
+  ],
+  "script": "https://raw.githubusercontent.com/RuntimeRepublic/Team-America/main/letters/backs/make_letter.py",
+  "layout": "https://github.com/RuntimeRepublic/Team-America/blob/main/letters/backs/LAYOUT.md"
 }
