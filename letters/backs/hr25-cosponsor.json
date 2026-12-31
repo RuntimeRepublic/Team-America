@@ -1,5 +1,5 @@
 {
-  "format": "letter-back/1",
+  "format": "letter-back/2",
   "id": "hr25-cosponsor",
   "title": "Cosponsor the FairTax",
   "bill": "H.R. 25 (the FairTax Act), or its new number in the 120th Congress",
@@ -8,15 +8,66 @@
   "recheck_note": "Bar numbers come from the federal government card on BlueprintLiberty.com (scored Dec 25, 2026). Recheck them and the bill number after the 120th Congress starts on Jan 3, 2027.",
   "ask": "Please cosponsor H.R. 25, the FairTax Act (or its new number in the 120th Congress), and tell me where you stand.",
   "quotes": [
-    { "text": "Waste, fraud and abuse of taxpayer money is not an enumerated power.", "by": "Team America favorite line" }
+    {
+      "text": "Waste, fraud and abuse of taxpayer money is not an enumerated power.",
+      "by": "Team America favorite line"
+    }
   ],
   "bars": [
-    { "key": "property",   "label": "Property Security",   "scale": "0-1",   "now": 0.83, "if": 1.00 },
-    { "key": "spending",   "label": "Spending Power",      "scale": "pct",   "now": 79,   "if": 93.2 },
-    { "key": "safety",     "label": "Safety",              "scale": "0-1",   "now": 0.00, "if": 0.75 },
-    { "key": "simplicity", "label": "Simplicity",          "scale": "0-1",   "now": 0.00, "if": 0.83 },
-    { "key": "supremacy",  "label": "Taxpayer Supremacy",  "scale": "0-1",   "now": 0.00, "if": 0.00 },
-    { "key": "telemetry",  "label": "Taxpayer Telemetry",  "scale": "level", "now": 3,    "if": 3 }
+    {
+      "key": "property",
+      "label": "Property Security",
+      "scale": "0-1",
+      "now": 0.83,
+      "if": 1.0,
+      "effect": "scored",
+      "note": "Repeals the federal income, estate and gift taxes on what you earn and own."
+    },
+    {
+      "key": "spending",
+      "label": "Spending Power",
+      "scale": "pct",
+      "now": 79,
+      "if": 93.2,
+      "effect": "scored",
+      "note": "You keep your whole paycheck; tax is paid when you buy new goods and services."
+    },
+    {
+      "key": "safety",
+      "label": "Safety",
+      "scale": "0-1",
+      "now": 0.0,
+      "if": 0.75,
+      "effect": "scored",
+      "note": "Repeals the income tax and abolishes the IRS, ending income-tax wage levies on individuals."
+    },
+    {
+      "key": "simplicity",
+      "label": "Simplicity",
+      "scale": "0-1",
+      "now": 0.0,
+      "if": 0.83,
+      "effect": "scored",
+      "note": "No federal income tax return for households."
+    },
+    {
+      "key": "supremacy",
+      "label": "Taxpayer Supremacy",
+      "scale": "0-1",
+      "now": 0.0,
+      "if": 0.0,
+      "effect": "none",
+      "note": "Doesn't change who program owners answer to."
+    },
+    {
+      "key": "telemetry",
+      "label": "Taxpayer Telemetry",
+      "scale": "level",
+      "now": 3,
+      "if": 3,
+      "effect": "none",
+      "note": "Doesn't add public budget reporting."
+    }
   ],
   "life_better": [
     "You keep your whole paycheck: the FairTax replaces the federal income and payroll taxes.",
@@ -31,5 +82,29 @@
     "Bars: BlueprintLiberty.com federal government card, Dec 25, 2026",
     "AGCL: github.com/RuntimeRepublic/AGCL-Control-Documents"
   ],
-  "push_back": "Offices are always welcome to push back on any number here. Reply to the sender, or see github.com/RuntimeRepublic/Team-America."
+  "push_back": "Offices are always welcome to push back on any number here. Reply to the sender, or see github.com/RuntimeRepublic/Team-America.",
+  "header": "At a glance: FairTax",
+  "bars_title": "Six citizen taxpayer safety bars: federal government now, and if you act",
+  "examples_title": "",
+  "examples": [],
+  "rules_lines": [
+    "AGCL Point 1 (FairTax): replace the federal income and payroll taxes with one tax on new goods and services.",
+    "One issue per letter, sent by an individual, written with their own Artificial Intelligence. Push back is welcome: corrections are published with the letter."
+  ],
+  "links": [
+    {
+      "label": "This issue: reply here",
+      "url": "https://blueprintliberty.com/groups/exit-point-listeners/"
+    },
+    {
+      "label": "Team America: reply or join",
+      "url": "https://github.com/RuntimeRepublic/Team-America"
+    }
+  ],
+  "front_footer": [
+    "This letter is part of Exit Point Listeners: individuals working toward 100 FairTax letters to Congress by April 15, 2027.",
+    "Offices — how to reply or join: https://github.com/RuntimeRepublic/Team-America#how-to-join-for-elected-office-holders"
+  ],
+  "life_better_title": "How life will be better",
+  "videos": []
 }
