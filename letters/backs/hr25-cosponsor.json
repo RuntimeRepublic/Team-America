@@ -82,8 +82,8 @@
     "Bars: BlueprintLiberty.com federal government card, Dec 25, 2026",
     "AGCL: github.com/RuntimeRepublic/AGCL-Control-Documents"
   ],
-  "push_back": "Offices are always welcome to push back on any number here. Reply with the QR code (no account needed; replies are confirmed with your office before they're published), or reply to the sender.",
-  "header": "At a glance: LTR-0007",
+  "push_back": "Offices are always welcome to push back on any number here. Reply to the sender, or see github.com/RuntimeRepublic/Team-America.",
+  "header": "At a glance: FairTax",
   "bars_title": "Six citizen taxpayer safety bars: federal government now, and if you act",
   "examples_title": "",
   "examples": [],
@@ -94,37 +94,29 @@
   "links": [
     {
       "label": "This issue: reply here",
-      "url": "https://blueprintliberty.com/reply/?ltr=0007"
+      "url": "https://blueprintliberty.com/groups/exit-point-listeners/"
     },
     {
-      "label": "Team America: join",
-      "url": "https://github.com/RuntimeRepublic/Team-America#how-to-join-for-elected-office-holders"
+      "label": "Team America: reply or join",
+      "url": "https://github.com/RuntimeRepublic/Team-America"
     }
   ],
   "front_footer": [
-    "This letter is part of open issue LTR-0007 from Team America (RuntimeRepublic), with Exit Point Listeners.",
-    "This issue: https://github.com/RuntimeRepublic/Team-America/issues/60",
-    "Offices: reply with no account at https://blueprintliberty.com/reply/?ltr=0007"
+    "This letter is part of Exit Point Listeners: individuals working toward 100 FairTax letters to Congress by April 15, 2027.",
+    "Offices — how to reply or join: https://github.com/RuntimeRepublic/Team-America#how-to-join-for-elected-office-holders"
   ],
   "life_better_title": "How life will be better",
   "videos": [],
   "checklist": [
     "Page 1 is one page: your address, the date, the official's address, your letter, room to sign.",
     "Page 1 ends with the small footer and \"Over: the request at a glance, for staff.\"",
-    "Page 2 starts with a navy band: \"At a glance: LTR-0007\" and your name, city and date.",
+    "Page 2 starts with a navy band: \"At a glance: FairTax\" and your name, city and date.",
     "The ask, and the quote in a gold box.",
     "Six bars, each with a track, a gold diamond (now), a hollow diamond (if you act) where it changes, a shape icon, and a one-line note.",
     "A navy banner counting better, indirectly, no change and worse.",
     "How life will be better, where it stands, and what the rules say.",
-    "The QR codes (campaign video and your chosen video when they exist, office reply, join) and the sources line at the bottom."
+    "The QR codes (reply, join, and your video if you chose one) and the sources line at the bottom."
   ],
   "script": "https://raw.githubusercontent.com/RuntimeRepublic/Team-America/main/letters/backs/make_letter.py",
-  "layout": "https://github.com/RuntimeRepublic/Team-America/blob/main/letters/backs/LAYOUT.md",
-  "ltr": "LTR-0007",
-  "issue": 60,
-  "campaign_video": {
-    "title": "Exit Point Listeners: how to send your FairTax letter",
-    "youtube": "",
-    "rumble": ""
-  }
+  "layout": "https://github.com/RuntimeRepublic/Team-America/blob/main/letters/backs/LAYOUT.md"
 }

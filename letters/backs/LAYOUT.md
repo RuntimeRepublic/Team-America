@@ -21,7 +21,7 @@ US Letter (8.5 × 11 in), portrait, 2 pages. Print double-sided, flip on the lon
 7. **HOW LIFE WILL BE BETTER**: bullet lines.
 8. **Examples** section, only if the back file has examples.
 9. **WHERE IT STANDS**, then **WHAT THE RULES SAY** (rules lines + push back line).
-10. **QR codes**, up to 4 in two columns, each about 0.75 in square with a bold label and the short link: the **campaign video**, the **member's chosen video** (one QR each, opening YouTube; the Rumble link printed as text under it), "This issue: reply here" (the no-account office reply page), "Team America: join".
+10. **QR codes**, up to 4 in two columns, each about 0.75 in square with a bold label and the short link: the chosen video (YouTube, Rumble), "This issue: reply here", "Team America: reply or join".
 11. **Sources line** at the bottom, 7.5 pt gray: sources, "Data as of …", "BlueprintLiberty.com · RuntimeRepublic.com".
 
 Meaning never depends on color alone: every state has a shape and words.
@@ -36,4 +36,4 @@ The same list is in the back file (`checklist`), and the website shows it.
 - [ ] Six bars, each with a track, a gold diamond (now), a hollow diamond (if you act) where it changes, a shape icon, and a one-line note.
 - [ ] A navy banner counting better, indirectly, no change and worse.
 - [ ] How life will be better, where it stands, and what the rules say.
-- [ ] The QR codes (campaign video and your chosen video when they exist, reply, join) and the sources line at the bottom.
+- [ ] The QR codes (reply, join, and your video if you chose one) and the sources line at the bottom.
