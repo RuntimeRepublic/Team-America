@@ -17,7 +17,9 @@ Each file here is the **back page** ("At a glance", for the office's staff) of o
 
 The layout matches LTR-0006 (the Trump letter): navy header, quote box, bar tracks (gold diamond = now, hollow diamond = if you act), count banner, QR codes, sources line.
 
-The website builds the PDF in the member's browser. The letter text, name and address never reach the website or GitHub.
+**Who makes the PDF (James, 2026-12-31):** the member's own AI first. AIs that can run Python use `make_letter.py` (exact layout); others follow `LAYOUT.md`. The member checks the PDF against the `checklist`; if anything is missing, they paste their block into the website, which makes the official letter in their browser. The letter text, name and address never reach the website or GitHub.
 
 ## Files
+- `make_letter.py` — makes the standard two-page PDF from the back file and the interview answers (reportlab).
+- `LAYOUT.md` — the standard layout in words, plus the checklist.
 - `hr25-cosponsor.json` — ask your member of Congress to cosponsor the FairTax (Exit Point Listeners).
