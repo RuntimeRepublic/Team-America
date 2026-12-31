@@ -17,7 +17,7 @@
   },
   "this_week": {
     "cards_waiting_second_check": 2,
-    "letter_cards_open": 1,
+    "letter_cards_open": 2,
     "vote": {
       "issue": 51,
       "title": "VOTE: This week's actions (closes Fri 2027-01-01, 6 PM Central)",
@@ -26,6 +26,6 @@
   },
   "last_news": "2026-11-25",
   "repo": "https://github.com/RuntimeRepublic/Team-America",
-  "updated": "2026-12-27",
+  "updated": "2026-12-31",
   "rule": "Counts only: no usernames, call signs or personal data. Built automatically; do not edit by hand."
 }
