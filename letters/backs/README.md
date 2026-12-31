@@ -10,7 +10,8 @@ Each file here is the **back page** ("At a glance", for the office's staff) of o
 - Each bar also has **effect** (`scored`, `indirect` = better but not scored, `none`) and a one-line **note** printed under it.
 - **examples_title** / **examples** — optional section (like "What a four-month clock would have caught" on LTR-0006). Empty = not printed.
 - **rules_lines** — the "What the rules say" lines.
-- **links** — up to 4 QR codes on the back (label + url). An empty url is skipped. Fill the YouTube and Rumble links when the video is posted.
+- **links** — the reply QR codes on the back (label + url): "This issue: reply here" and "Team America: reply or join". An empty url is skipped.
+- **videos** — videos a member can choose to put on the back as QR codes: `{"title": "...", "youtube": "https://youtu.be/...", "rumble": "https://rumble.com/..."}`. The member picks one, or turns video QR codes off. Empty list = no video choice shown.
 - **front_footer** — small lines at the bottom of the letter's front, above "Over: the request at a glance, for staff."
 - **where_it_stands**, **sources**, **data_as_of**, **push_back**.
 

@@ -93,14 +93,6 @@
   ],
   "links": [
     {
-      "label": "Watch on YouTube",
-      "url": ""
-    },
-    {
-      "label": "Watch on Rumble",
-      "url": ""
-    },
-    {
       "label": "This issue: reply here",
       "url": "https://blueprintliberty.com/groups/exit-point-listeners/"
     },
@@ -113,5 +105,6 @@
     "This letter is part of Exit Point Listeners: individuals working toward 100 FairTax letters to Congress by April 15, 2027.",
     "Offices — how to reply or join: https://github.com/RuntimeRepublic/Team-America#how-to-join-for-elected-office-holders"
   ],
-  "life_better_title": "How life will be better"
+  "life_better_title": "How life will be better",
+  "videos": []
 }
