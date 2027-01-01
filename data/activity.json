@@ -21,7 +21,7 @@
     }
   ],
   "counts": {
-    "other": 7,
+    "other": 8,
     "letter-card": 2,
     "action-vote": 3,
     "action-card": 2,
@@ -34,6 +34,14 @@
       "login": "blueprint-liberty-bot[bot]",
       "type": "other",
       "text": "Team issue opened",
+      "title": "OFFICE: ks-sen-c3 Official portrait",
+      "url": "https://github.com/RuntimeRepublic/Team-America/issues/70"
+    },
+    {
+      "date": "2027-01-01",
+      "login": null,
+      "type": "other",
+      "text": "Team issue closed",
       "title": "OFFICE: ks-sen-c3 Official portrait",
       "url": "https://github.com/RuntimeRepublic/Team-America/issues/70"
     },
