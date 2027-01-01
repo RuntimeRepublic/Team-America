@@ -1,6 +1,6 @@
 {
   "format": "officials/2",
-  "note": "One entry per seat, from official sites only (house.gov, senate.gov, congress.gov), with the date checked. Used by the letter maker and by the Office Holder pages on BlueprintLiberty.com (/office/<id>/). id: state + 2-digit district (ks-04), at-large (wy-al), or Senate seat by class (ks-sen-c2); it stays with the seat after an election. Optional fields: party, since, term_ends, next_election, bioguide, photo (public-domain official portrait link on bioguide.congress.gov, house.gov or senate.gov), website, press, phones [{label, number}], committees, match (words that identify letters to this office), counties, map (image link), candidates [{name, party, status, date YYYY-MM-DD, source https, source_label}] (only people who publicly said they are running or exploring), watch [{date, what, source}] (official sources only), fec (fec.gov link), recheck. See README in bills/ for how changes are made.",
+  "note": "One entry per seat, from official sites only (house.gov, senate.gov, congress.gov), with the date checked. Used by the letter maker and by the Office Holder pages on BlueprintLiberty.com (/office/<id>/). id: state + 2-digit district (ks-04), at-large (wy-al), or Senate seat by class (ks-sen-c2); it stays with the seat after an election. Optional fields: party, since, term_ends, next_election, bioguide, photo (public-domain official portrait link on bioguide.congress.gov, house.gov or senate.gov), website, press, phones [{label, number}], committees, match (words that identify letters to this office), counties, map (image link), candidates [{name, party, status, date YYYY-MM-DD, source https, source_label}] (only people who publicly said they are running or exploring), watch [{date, what, source}] (official sources only), fec (fec.gov link), recheck, researched_by (call sign of the member who researched it to the standard; shown as \"Researched by\" on the page). See README in bills/ for how changes are made.",
   "officials": [
     {
       "id": "ks-04",
@@ -28,7 +28,8 @@
       "counties": [],
       "fec": "",
       "checked": "2026-12-31",
-      "recheck": "The 120th Congress starts Jan 3, 2027: recheck party, committees, term and office address then."
+      "recheck": "The 120th Congress starts Jan 3, 2027: recheck party, committees, term and office address then.",
+      "researched_by": "Longbow"
     }
   ]
 }

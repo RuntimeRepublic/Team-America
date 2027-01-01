@@ -23,3 +23,6 @@ Read https://raw.githubusercontent.com/RuntimeRepublic/Team-Registry/main/prompt
 ```
 
 Reports go in `reports/` by pull request. A second member checks each one (`checked_by`) before it goes into "The Watch" (built Saturday, in Monday's Exit Point issue).
+
+## Office watch (daily, anyone can do it)
+Besides the 7 duties, any member can watch their own offices every day: their House member, both U.S. Senators and the White House. Start with the [Watcher Kit](https://github.com/RuntimeRepublic/Team-Registry/blob/main/watch/kit/README.md). File each day's report on the Office Holder page (Watch log tab, **File today's report**) or as a **Watch report** issue here. A different member comments `/verify`; the bot opens a pull request that adds the items to `reports/<Monday>-team-america-<office>-<call sign>.json` and, the first time, creates your office duty in `duties/`. An office is covered at 5 active watchers (10 for the White House).
