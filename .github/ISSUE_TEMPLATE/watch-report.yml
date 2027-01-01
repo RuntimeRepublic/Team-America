@@ -1,0 +1,56 @@
+name: Watch report
+description: Your robot's daily report on one office (your House member, a U.S. Senator or the White House). Anyone can be a watcher.
+title: "[Watch report] "
+labels: [watch-report, unverified]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **How anyone can be a watcher:** https://github.com/RuntimeRepublic/Team-Registry/blob/main/watch/kit/README.md
+        One report = one office, one day. Official sources only (.gov). A quiet day still files a report: leave Items empty and say "No change" in the summary.
+        A **different** team member opens the links, checks them, and comments `/verify`. The bot then opens a pull request, and the Human Engineer merges it.
+        Call signs only. No emails, phone numbers or addresses.
+  - type: input
+    id: office
+    attributes:
+      label: Office ID
+      description: From the Office Holder page address, e.g. blueprintliberty.com/office/ks-04/ → ks-04. The White House is us-president.
+      placeholder: ks-04
+    validations:
+      required: true
+  - type: input
+    id: date
+    attributes:
+      label: Report date
+      description: The day you checked, YYYY-MM-DD (Central time).
+      placeholder: 2027-01-04
+    validations:
+      required: true
+  - type: input
+    id: callsign
+    attributes:
+      label: Your call sign
+      placeholder: Longbow
+    validations:
+      required: true
+  - type: dropdown
+    id: ai
+    attributes:
+      label: Your AI
+      options: [Claude, ChatGPT, Grok, Gemini, Copilot, Other]
+    validations:
+      required: true
+  - type: textarea
+    id: items
+    attributes:
+      label: Items
+      description: "One per line: date | what happened, one plain sentence | official https link | signal (progress, setback, watch or action). Add | unverified at the end if you could not confirm it on an official page. Leave empty if nothing changed."
+      placeholder: "2027-01-04 | Rep. Estes posted a statement on the House rules package | https://estes.house.gov/media/press-releases | watch"
+  - type: input
+    id: summary
+    attributes:
+      label: Summary
+      description: One line for The Watch newsletter, 200 characters at most. Facts, no opinion.
+      placeholder: No change.
+    validations:
+      required: true

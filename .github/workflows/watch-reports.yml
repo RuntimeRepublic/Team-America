@@ -1,0 +1,104 @@
+name: Watch reports
+
+on:
+  issues:
+    types: [opened, edited, reopened]
+  issue_comment:
+    types: [created]
+
+permissions:
+  contents: write
+  issues: write
+  pull-requests: write
+
+concurrency: watch-reports
+
+jobs:
+  report:
+    if: contains(github.event.issue.labels.*.name, 'watch-report') && !github.event.issue.pull_request
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Check, verify, open PR
+        uses: actions/github-script@v7
+        with:
+          script: |
+            const fs = require('fs');
+            const onboarding = require(`${process.env.GITHUB_WORKSPACE}/.github/onboarding/logic.js`);
+            const L = require(`${process.env.GITHUB_WORKSPACE}/.github/watch-reports/logic.js`);
+            const owner = context.repo.owner, repo = context.repo.repo;
+            const issue = context.payload.issue, n = issue.number;
+            const today = onboarding.chicagoDate();
+            const has = (name) => issue.labels.some((l) => (l.name || l) === name);
+            async function ensureLabel(name, color) {
+              try { await github.rest.issues.createLabel({ owner, repo, name, color }); }
+              catch (e) { if (onboarding.httpStatus(e) !== 422) throw e; }
+            }
+            async function add(name) { await github.rest.issues.addLabels({ owner, repo, issue_number: n, labels: [name] }); }
+            async function drop(name) { try { await github.rest.issues.removeLabel({ owner, repo, issue_number: n, name }); } catch (e) { if (onboarding.httpStatus(e) !== 404) throw e; } }
+            async function say(body) { await github.rest.issues.createComment({ owner, repo, issue_number: n, body }); }
+            async function read(path, ref) {
+              try { const r = await github.rest.repos.getContent({ owner, repo, path, ref }); return { sha: r.data.sha, json: JSON.parse(Buffer.from(r.data.content, 'base64').toString('utf8')) }; }
+              catch (e) { if (onboarding.httpStatus(e) === 404) return null; throw e; }
+            }
+            for (const [name, c] of [['watch-report', '1d76db'], ['unverified', 'fbca04'], ['verified', '0e8a16'], ['needs-fix', 'b60205']]) await ensureLabel(name, c);
+
+            const officials = JSON.parse(fs.readFileSync('letters/officials.json', 'utf8')).officials;
+            const r = L.parseReport(issue.body || '');
+            const p = L.problems(r, officials);
+
+            if (context.eventName === 'issues') {
+              if (p.length) {
+                if (!has('needs-fix')) await add('needs-fix');
+                await say('This report needs a fix before it can be verified:\n\n' + p.map((x) => '- ' + x).join('\n') + '\n\nEdit the issue and it will be checked again.');
+              } else {
+                if (has('needs-fix')) await drop('needs-fix');
+                if (context.payload.action === 'edited' && has('verified')) { await drop('verified'); await add('unverified'); }
+                await say('Looks complete. A **different** team member: open each link, check it says what the item says, then comment `/verify`.');
+              }
+              return;
+            }
+
+            const text = (context.payload.comment.body || '').trim();
+            if (!/^\/verify\b/i.test(text) || has('verified')) return;
+            const commenter = context.payload.comment.user.login;
+            let isMember = false;
+            if (!onboarding.isBot(context.payload.comment.user)) {
+              try { await github.rest.repos.getContent({ owner, repo, path: onboarding.memberPathFor(commenter), ref: 'main' }); isMember = true; }
+              catch (e) { if (onboarding.httpStatus(e) !== 404) throw e; }
+            }
+            const ok = L.canVerify({ commenter, author: issue.user.login, filedFor: r.githubLogin, isMember });
+            if (!ok.ok) { await say(ok.why); return; }
+            if (p.length) { await say('Not verified yet. Fix these first:\n\n' + p.map((x) => '- ' + x).join('\n')); return; }
+
+            const branch = `watch-report-${n}`;
+            const main = await github.rest.git.getRef({ owner, repo, ref: 'heads/main' });
+            try { await github.rest.git.createRef({ owner, repo, ref: `refs/heads/${branch}`, sha: main.data.object.sha }); }
+            catch (e) { if (onboarding.httpStatus(e) !== 422) throw e; }
+            const aiName = { claude: 'Claude', chatgpt: 'ChatGPT', grok: 'Grok', gemini: 'Gemini', copilot: 'Copilot', other: 'Other' }[r.ai];
+            const duty = await read(L.dutyPath(r), branch);
+            if (!duty) {
+              const office = officials.find((o) => (o.id || '').toLowerCase() === r.office) || {};
+              const sources = [office.press, office.website].filter((u) => typeof u === 'string' && u.startsWith('https://'));
+              await github.rest.repos.createOrUpdateFileContents({ owner, repo, path: L.dutyPath(r), branch,
+                message: `[Team-America] - Added - office watch ${L.dutyId(r)} (watch report #${n})`,
+                content: Buffer.from(JSON.stringify(L.newDuty(r, sources), null, 2) + '\n').toString('base64') });
+            }
+            const old = await read(L.reportPath(r), branch);
+            const rep = L.merge(old ? old.json : null, r, aiName);
+            rep.checked_by = /^[A-Za-z0-9]{3,20}$/.test(commenter) ? commenter : null;
+            await github.rest.repos.createOrUpdateFileContents({ owner, repo, path: L.reportPath(r), branch, sha: old ? old.sha : undefined,
+              message: `[Team-America] - Changed - watch report ${r.office} ${r.date} (#${n})`,
+              content: Buffer.from(JSON.stringify(rep, null, 2) + '\n').toString('base64') });
+            let pr = null;
+            try {
+              pr = (await github.rest.pulls.create({ owner, repo, head: branch, base: 'main',
+                title: `Watch report: ${r.office} ${r.date} by ${r.callsign} (#${n})`,
+                body: `From watch report #${n}, verified by @${commenter} on ${today}.\n\n- Office: ${r.office}\n- Date: ${r.date}\n- Items: ${r.items.length}\n- Summary: ${r.summary}\n\nAdds to \`${L.reportPath(r)}\`${duty ? '' : ` and starts the office watch \`${L.dutyPath(r)}\``}. Counts toward coverage on the Office Holder page after merge.\n\nCloses #${n}` })).data;
+            } catch (e) {
+              await say(`Verified by ${commenter}, and the change is on branch \`${branch}\`, but the bot couldn't open the pull request (${e.message}). The Human Engineer can open it from that branch.`);
+            }
+            await drop('unverified'); await add('verified');
+            if (pr) await say(`Verified by ${commenter} on ${today}. Pull request: ${pr.html_url}. It counts after the Human Engineer merges it.`);
