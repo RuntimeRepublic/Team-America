@@ -65,3 +65,10 @@ test('robot cadence: the member picks weekly or daily (weekly when not given)', 
   assert.equal(d.cadence, 'daily');
   assert.equal(L.newDuty(d, []).cadence, 'daily');
 });
+
+test('site-filed report: the footer after --- is not part of the Summary', () => {
+  const b = ['### Office ID', 'ks-sen-c3', '### Report date', '2027-01-01', '### Your call sign', 'Longbow', '### Your AI', 'Claude', '### Items', '_No response_', '### Summary', 'No FairTax change.'].join('\n\n') + '\n\n---\nFiled on BlueprintLiberty.com for Longbow.\nGitHub login: jhodges07\nA **different** team member: open each link, then comment `/verify`.';
+  const r = L.parseReport(b);
+  assert.equal(r.summary, 'No FairTax change.');
+  assert.equal(r.githubLogin, 'jhodges07');
+});
