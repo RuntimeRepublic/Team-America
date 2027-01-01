@@ -101,7 +101,7 @@ function problems(u, officials) {
 }
 
 // The officials file with this update applied (a new object; the input is not changed).
-function apply(data, u, today, verifier) {
+function apply(data, u, today, verifier, checkerCs) {
   const d = JSON.parse(JSON.stringify(data));
   const o = d.officials.find((x) => (x.id || '').toLowerCase() === u.seat);
   const v = u.value.trim();
@@ -125,7 +125,7 @@ function apply(data, u, today, verifier) {
     default:
       o[u.key] = v;
   }
-  if (u.key === 'photo') o.photo_by = { member: u.callsign, team: (u.team || '').trim() || 'Team America', date: today, verified_by: /^[A-Za-z0-9-]{1,39}$/.test(verifier || '') ? verifier : null }; // credit the finder (James, 2027-01-01)
+  if (u.key === 'photo') o.photo_by = { member: u.callsign, team: (u.team || '').trim() || 'Team America', date: today, verified_by: /^[A-Za-z0-9-]{1,39}$/.test(verifier || '') ? verifier : null, checked_by: /^[A-Za-z0-9]{3,20}$/.test(checkerCs || '') ? checkerCs : null }; // credit the finder (James, 2027-01-01)
   o.checked = today;
   return d;
 }
@@ -136,4 +136,14 @@ function canVerify({ commenter, author, filedFor, isMember }) {
   return { ok: true };
 }
 
-module.exports = { FIELDS, OFFICIALS_PATH, apply, canVerify, field, onHost, parseUpdate, problems, validDate };
+// A verification posted by BlueprintLiberty.com's app for a signed-in team member ("Click here to verify").
+const SITE_BOT = 'blueprint-liberty-bot[bot]';
+function siteVerify(login, text) {
+  if ((login || '').toLowerCase() !== SITE_BOT || !/^\/verify\b/i.test(text || '')) return null;
+  const cs = (normalize(text).match(/^Verified on BlueprintLiberty\.com by ([A-Za-z0-9]{3,20})\.$/m) || [])[1];
+  if (!cs) return null;
+  const lg = (normalize(text).match(/^GitHub login: ([A-Za-z0-9-]{1,39})$/m) || [])[1] || '';
+  return { callsign: cs, login: lg === 'none' ? '' : lg };
+}
+
+module.exports = { siteVerify, SITE_BOT, FIELDS, OFFICIALS_PATH, apply, canVerify, field, onHost, parseUpdate, problems, validDate };
