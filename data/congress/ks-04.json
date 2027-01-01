@@ -1,0 +1,41 @@
+{
+  "format": "congress/1",
+  "office": "ks-04",
+  "name": "Rep. Ron Estes",
+  "bioguide": "E000298",
+  "window_from": "2026-12-25",
+  "window_to": "2027-01-01",
+  "sponsored": [],
+  "cosponsored": [
+    {
+      "bill": "H.R. 8163",
+      "title": "Provider Reimbursement Stability Act of 2026",
+      "introduced": "2026-05-19",
+      "latest_action_date": "2026-12-31",
+      "latest_action": "Reported (Amended) by the Committee on Ways and Means. H. Rept. 119-1011, Part I.",
+      "why": "new action",
+      "link": "https://www.congress.gov/bill/119th-congress/house-bill/8163"
+    },
+    {
+      "bill": "H.R. 4669",
+      "title": "FEMA Act of 2025",
+      "introduced": "2026-06-18",
+      "latest_action_date": "2026-12-31",
+      "latest_action": "Placed on the Union Calendar, Calendar No. 863.",
+      "why": "new action",
+      "link": "https://www.congress.gov/bill/119th-congress/house-bill/4669"
+    },
+    {
+      "bill": "H.R. 4382",
+      "title": "America’s Olympic and Paralympic Games Commemorative Coins Act",
+      "introduced": "2026-06-04",
+      "latest_action_date": "2026-12-30",
+      "latest_action": "Signed by President.",
+      "why": "new action",
+      "link": "https://www.congress.gov/bill/119th-congress/house-bill/4382"
+    }
+  ],
+  "source": "https://www.congress.gov/member/E000298",
+  "note": "From the official Congress.gov API (Library of Congress). Open each link before you report it.",
+  "checked": "2027-01-01T23:52:56.092Z"
+}

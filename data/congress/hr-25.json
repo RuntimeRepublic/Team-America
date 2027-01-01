@@ -1,0 +1,27 @@
+{
+  "format": "congress-bill/1",
+  "bill": "H.R. 25",
+  "congress": 119,
+  "title": "FairTax Act of 2025",
+  "introduced": "2025-01-03",
+  "sponsor": "Rep. Carter, Earl L. \"Buddy\" [R-GA-1]",
+  "cosponsors": 14,
+  "latest_action_date": "2025-01-03",
+  "latest_action": "Referred to the House Committee on Ways and Means.",
+  "actions": [
+    {
+      "date": "2025-01-03",
+      "text": "Referred to the House Committee on Ways and Means."
+    },
+    {
+      "date": "2025-01-03",
+      "text": "Introduced in House"
+    },
+    {
+      "date": "2025-01-03",
+      "text": "Introduced in House"
+    }
+  ],
+  "link": "https://www.congress.gov/bill/119th-congress/house-bill/25",
+  "checked": "2027-01-01T23:53:05.744Z"
+}
