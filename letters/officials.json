@@ -64,7 +64,15 @@
       "checked": "2027-01-01",
       "recheck": "Source: senate.gov contact list (Class III, bioguide M000934). Recheck committees after the 120th Congress organizes in January 2027.",
       "researched_by": "Longbow",
-      "bioguide": "M000934"
+      "bioguide": "M000934",
+      "photo": "https://bioguide.congress.gov/photo/b5efc7640cba665500941cd68225a75b.jpg",
+      "photo_by": {
+        "member": "Longbow",
+        "team": "Team America",
+        "date": "2027-01-01",
+        "verified_by": "NewGuy-RR",
+        "checked_by": "NewGuy"
+      }
     }
   ]
 }
