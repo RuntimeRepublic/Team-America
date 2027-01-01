@@ -59,17 +59,21 @@ jobs:
 
             const text = (context.payload.comment.body || '').trim();
             if (!/^\/verify\b/i.test(text) || has('verified')) return;
-            const commenter = context.payload.comment.user.login;
-            let isMember = false;
-            if (!onboarding.isBot(context.payload.comment.user)) {
+            let commenter = context.payload.comment.user.login;
+            let isMember = false, checkerCs = '';
+            const site = L.siteVerify(context.payload.comment.user.login, text); // "Click here to verify" on BlueprintLiberty.com
+            if (site) {
+              if (site.callsign.toLowerCase() === (u.callsign || '').toLowerCase()) { await say('A different member must verify. ' + site.callsign + ' sent this portrait.'); return; }
+              commenter = site.login || ''; checkerCs = site.callsign; isMember = true; // the site checks team membership before it posts
+            } else if (!onboarding.isBot(context.payload.comment.user)) {
               try { await github.rest.repos.getContent({ owner, repo, path: onboarding.memberPathFor(commenter), ref: 'main' }); isMember = true; }
               catch (e) { if (onboarding.httpStatus(e) !== 404) throw e; }
             }
-            const ok = L.canVerify({ commenter, author: issue.user.login, filedFor: u.githubLogin, isMember });
+            const ok = site ? (site.login && u.githubLogin && site.login.toLowerCase() === u.githubLogin.toLowerCase() ? { ok: false, why: 'A different member must verify. This is your update.' } : { ok: true }) : L.canVerify({ commenter, author: issue.user.login, filedFor: u.githubLogin, isMember });
             if (!ok.ok) { await say(ok.why); return; }
             if (p.length) { await say('Not verified yet. Fix these first:\n\n' + p.map((x) => '- ' + x).join('\n')); return; }
 
-            const next = L.apply(data, u, today, commenter);
+            const next = L.apply(data, u, today, commenter, checkerCs);
             const branch = `office-update-${n}`;
             const main = await github.rest.git.getRef({ owner, repo, ref: 'heads/main' });
             try { await github.rest.git.createRef({ owner, repo, ref: `refs/heads/${branch}`, sha: main.data.object.sha }); }
@@ -84,9 +88,9 @@ jobs:
             try {
               pr = (await github.rest.pulls.create({ owner, repo, head: branch, base: 'main',
                 title: `Office update: ${u.seat} ${u.label} (#${n})`,
-                body: `From office update #${n}, opened by @${issue.user.login}, verified by @${commenter} on ${today}.\n\n- Seat: ${u.seat}\n- Field: ${u.label}\n- New value: ${u.value}${u.date ? `\n- Date: ${u.date}` : ''}\n- Source: ${u.source}\n- Found by: ${u.callsign} (${(u.team || '').trim() || 'Team America'})\n- Checked by: @${commenter}\n\nThe Office Holder page updates after merge and Run now.\n\nCloses #${n}` })).data;
+                body: `From office update #${n}, opened by @${issue.user.login}, verified by @${commenter} on ${today}.\n\n- Seat: ${u.seat}\n- Field: ${u.label}\n- New value: ${u.value}${u.date ? `\n- Date: ${u.date}` : ''}\n- Source: ${u.source}\n- Found by: ${u.callsign} (${(u.team || '').trim() || 'Team America'})\n- Checked by: ${checkerCs ? checkerCs + ' (on BlueprintLiberty.com)' : '@' + commenter}\n\nThe Office Holder page updates after merge and Run now.\n\nCloses #${n}` })).data;
             } catch (e) {
               await say(`Verified by ${commenter}, and the change is on branch \`${branch}\`, but the bot couldn't open the pull request (${e.message}). The Human Engineer can open it from that branch.`);
             }
             await drop('unverified'); await add('verified');
-            if (pr) await say(`Verified by ${commenter} on ${today}. Pull request: ${pr.html_url}. It goes live after the Human Engineer merges it.`);
+            if (pr) await say(`Verified by ${checkerCs || commenter} on ${today}. Pull request: ${pr.html_url}. It goes live after the Human Engineer merges it.`);
