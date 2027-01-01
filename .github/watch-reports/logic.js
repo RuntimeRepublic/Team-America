@@ -18,7 +18,7 @@ const PERSONAL = [/[^@\s/]+@[^@\s]+\.[a-z]{2,}/i, /\(?\b\d{3}\)?[-. ]\d{3}[-. ]\
 function normalize(t) { return (t || '').replace(/\r\n/g, '\n'); }
 function field(body, label) {
   const escaped = label.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
-  const m = normalize(body).match(new RegExp(`^### ${escaped}[ \\t]*\\n+([\\s\\S]*?)(?=\\n### |(?![\\s\\S]))`, 'm'));
+  const m = normalize(body).match(new RegExp(`^### ${escaped}[ \\t]*\\n+([\\s\\S]*?)(?=\\n### |\\n---\\n|(?![\\s\\S]))`, 'm'));
   if (!m) return '';
   const v = m[1].trim();
   return v === '_No response_' ? '' : v;
