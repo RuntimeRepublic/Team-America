@@ -47,6 +47,7 @@ function parseReport(body) {
     date: field(body, 'Report date'),
     callsign: field(body, 'Your call sign'),
     ai: AIS[field(body, 'Your AI').toLowerCase()] || 'other',
+    cadence: /^daily$/i.test(field(body, 'How often your robot runs')) ? 'daily' : 'weekly', // the member's choice (James, 2027-01-01)
     items,
     summary: field(body, 'Summary'),
     githubLogin: (normalize(body).match(/^GitHub login: ([A-Za-z0-9-]{1,39})$/m) || [])[1] || ''
@@ -80,7 +81,7 @@ function newDuty(r, sources) {
   return {
     format: 'watch-duty/1', id: dutyId(r), team: TEAM, goal: GOAL, scope: 'office', target: { office: r.office },
     watches: r.office === 'us-president' ? 'US-president' : (/-sen-/.test(r.office) ? 'US-senate' : 'US-house'),
-    status: 'active', human: r.callsign, backup: null, ai: { type: r.ai, mode: 'manual' }, cadence: 'weekly',
+    status: 'active', human: r.callsign, backup: null, ai: { type: r.ai, mode: 'manual' }, cadence: r.cadence || 'weekly',
     sources: sources && sources.length ? sources : ['https://www.congress.gov/'], report_to: 'watch/reports/', newsletter: 'on-board', voted: null
   };
 }

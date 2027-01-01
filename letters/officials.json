@@ -29,7 +29,12 @@
       "fec": "",
       "checked": "2026-12-31",
       "recheck": "The 120th Congress starts Jan 3, 2027: recheck party, committees, term and office address then.",
-      "researched_by": "Longbow"
+      "researched_by": "Longbow",
+      "photo_by": {
+        "member": "Longbow",
+        "team": "Team America",
+        "date": "2027-01-01"
+      }
     },
     {
       "id": "ks-sen-c3",
