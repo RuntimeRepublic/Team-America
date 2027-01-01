@@ -30,6 +30,35 @@
       "checked": "2026-12-31",
       "recheck": "The 120th Congress starts Jan 3, 2027: recheck party, committees, term and office address then.",
       "researched_by": "Longbow"
+    },
+    {
+      "id": "ks-sen-c3",
+      "title": "Sen.",
+      "name": "Jerry Moran",
+      "chamber": "senate",
+      "state": "KS",
+      "district": "",
+      "party": "R",
+      "address": "521 Dirksen Senate Office Building\nWashington, DC 20510",
+      "phones": [
+        {
+          "label": "Washington",
+          "number": "(202) 224-6521"
+        }
+      ],
+      "website": "https://www.moran.senate.gov/",
+      "press": "",
+      "match": [
+        "Moran"
+      ],
+      "committees": [],
+      "candidates": [],
+      "watch": [],
+      "counties": [],
+      "fec": "",
+      "checked": "2027-01-01",
+      "recheck": "Source: senate.gov contact list (Class III, bioguide M000934). Recheck committees after the 120th Congress organizes in January 2027.",
+      "researched_by": "Longbow"
     }
   ]
 }
