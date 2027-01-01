@@ -52,7 +52,8 @@ function parseUpdate(body) {
     date: field(body, 'Date (candidates and events)'),
     source: field(body, 'Official source link'),
     callsign: field(body, 'Your call sign'),
-    team: field(body, 'Your team')
+    team: field(body, 'Your team'),
+    githubLogin: (normalize(body).match(/^GitHub login: ([A-Za-z0-9-]{1,39})$/m) || [])[1] || '' // set when filed from BlueprintLiberty.com
   };
 }
 
@@ -100,7 +101,7 @@ function problems(u, officials) {
 }
 
 // The officials file with this update applied (a new object; the input is not changed).
-function apply(data, u, today) {
+function apply(data, u, today, verifier) {
   const d = JSON.parse(JSON.stringify(data));
   const o = d.officials.find((x) => (x.id || '').toLowerCase() === u.seat);
   const v = u.value.trim();
@@ -124,14 +125,14 @@ function apply(data, u, today) {
     default:
       o[u.key] = v;
   }
-  if (u.key === 'photo') o.photo_by = { member: u.callsign, team: (u.team || '').trim() || 'Team America', date: today }; // credit the finder (James, 2027-01-01)
+  if (u.key === 'photo') o.photo_by = { member: u.callsign, team: (u.team || '').trim() || 'Team America', date: today, verified_by: /^[A-Za-z0-9-]{1,39}$/.test(verifier || '') ? verifier : null }; // credit the finder (James, 2027-01-01)
   o.checked = today;
   return d;
 }
 
-function canVerify({ commenter, author, isMember }) {
+function canVerify({ commenter, author, filedFor, isMember }) {
   if (!commenter || !isMember) return { ok: false, why: 'Only team members can verify an office update.' };
-  if (commenter.toLowerCase() === (author || '').toLowerCase()) return { ok: false, why: 'A different team member must verify. You opened this update.' };
+  if (commenter.toLowerCase() === (author || '').toLowerCase() || (filedFor && commenter.toLowerCase() === filedFor.toLowerCase())) return { ok: false, why: 'A different team member must verify. You opened this update.' };
   return { ok: true };
 }
 

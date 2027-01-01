@@ -60,6 +60,15 @@ test('portrait credit: the finder and team are recorded', () => {
   const body = ['### Seat ID', 'ks-sen-c3', '### What to update', 'Official portrait', '### New value', 'https://bioguide.congress.gov/photo/abc.jpg', '### Official source link', 'https://bioguide.congress.gov/search/bio/M000934', '### Your call sign', 'Longbow', '### Your team', '_No response_'].join('\n\n');
   const u = L.parseUpdate(body);
   assert.deepEqual(L.problems(u, data.officials), []);
-  assert.deepEqual(L.apply(data, u, '2027-01-01').officials[0].photo_by, { member: 'Longbow', team: 'Team America', date: '2027-01-01' });
+  assert.deepEqual(L.apply(data, u, '2027-01-01').officials[0].photo_by, { member: 'Longbow', team: 'Team America', date: '2027-01-01', verified_by: null });
   assert.ok(L.problems(Object.assign({}, u, { callsign: '' }), data.officials).some((x) => /call sign/.test(x)));
+});
+
+test('portrait filed from the site: the filer cannot verify it, and the checker is credited', () => {
+  const b = body({ 'Your team': 'Team America' }) + '\r\n\r\n---\r\nFiled on BlueprintLiberty.com for Longbow.\r\nGitHub login: jhodges07';
+  const uu = L.parseUpdate(b);
+  assert.equal(uu.githubLogin, 'jhodges07');
+  assert.equal(L.canVerify({ commenter: 'jhodges07', author: 'site-bot', filedFor: uu.githubLogin, isMember: true }).ok, false);
+  assert.equal(L.canVerify({ commenter: 'FAIRTaxFrank', author: 'site-bot', filedFor: uu.githubLogin, isMember: true }).ok, true);
+  assert.equal(L.apply(data, uu, '2027-01-02', 'FAIRTaxFrank').officials[0].photo_by.verified_by, 'FAIRTaxFrank');
 });
