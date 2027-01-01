@@ -38,7 +38,7 @@
         }
       ],
       "status": "APPROVED BY JAMES 2026-12-24 (sources UNVERIFIED until a team member checks them)",
-      "checked": "2026-12-25",
+      "checked": "2027-01-01",
       "notes": [
         "Tribute follows protection: Caesar's dues follow Caesar's duties, and controlling the border is one of them. No border control, no government (00K, Rule K8).",
         "The Regulative Principles of Liberty are the Regulative Principle of Worship applied to civil government: what is not authorized is forbidden. Government may not innovate at any level (founder's statement, 2026-12-24).",
@@ -73,7 +73,7 @@
         }
       ],
       "status": "APPROVED BY JAMES 2026-12-24 (sources UNVERIFIED until a team member checks them)",
-      "checked": "2026-12-25"
+      "checked": "2027-01-01"
     },
     {
       "id": "00B",
@@ -102,7 +102,7 @@
         }
       ],
       "status": "APPROVED BY JAMES 2026-12-24 (sources UNVERIFIED until a team member checks them)",
-      "checked": "2026-12-25"
+      "checked": "2027-01-01"
     },
     {
       "id": "00C",
@@ -131,7 +131,7 @@
         }
       ],
       "status": "APPROVED BY JAMES 2026-12-24 (sources UNVERIFIED until a team member checks them)",
-      "checked": "2026-12-25"
+      "checked": "2027-01-01"
     },
     {
       "id": "00D",
@@ -166,7 +166,7 @@
         }
       ],
       "status": "APPROVED BY JAMES 2026-12-24 (sources UNVERIFIED until a team member checks them)",
-      "checked": "2026-12-25"
+      "checked": "2027-01-01"
     },
     {
       "id": "00E",
@@ -175,7 +175,7 @@
       "principle": "Debt is deferred authority. If authority must expire, so must debt.",
       "today": "FAIL",
       "today_why": [
-        "No end date (Rules E2, E7): the national debt was $40,866,811,799,353 on December 21, 2026, and still growing. Treasury pays interest and rolls maturing debt into new debt instead of paying it down.",
+        "No end date (Rules E2, E7): the national debt was $40,913,914,962,919 on December 28, 2026, and still growing. Treasury pays interest and rolls maturing debt into new debt instead of paying it down.",
         "Promises without assets (Rules E4, E13, E14): the Social Security Trustees report the program cannot pay full scheduled benefits once its trust funds run out. A promise is a debt, and this one is left to the next generation."
       ],
       "agcl": "PASS",
@@ -186,7 +186,7 @@
       ],
       "sources": [
         {
-          "cite": "U.S. Department of the Treasury, Bureau of the Fiscal Service, \"Debt to the Penny,\" accessed December 21, 2026.",
+          "cite": "U.S. Department of the Treasury, Bureau of the Fiscal Service, \"Debt to the Penny,\" record date December 28, 2026, accessed January 1, 2027.",
           "url": "https://fiscaldata.treasury.gov/datasets/debt-to-the-penny/"
         },
         {
@@ -195,7 +195,7 @@
         }
       ],
       "status": "APPROVED BY JAMES 2026-12-24 (sources UNVERIFIED until a team member checks them)",
-      "checked": "2026-12-25"
+      "checked": "2027-01-01"
     },
     {
       "id": "00F",
@@ -226,7 +226,7 @@
         }
       ],
       "status": "APPROVED BY JAMES 2026-12-24 (sources UNVERIFIED until a team member checks them)",
-      "checked": "2026-12-25"
+      "checked": "2027-01-01"
     },
     {
       "id": "00G",
@@ -255,7 +255,7 @@
         }
       ],
       "status": "UNVERIFIED",
-      "checked": "2026-12-25"
+      "checked": "2027-01-01"
     },
     {
       "id": "00H",
@@ -289,7 +289,7 @@
         }
       ],
       "status": "UNVERIFIED",
-      "checked": "2026-12-25"
+      "checked": "2027-01-01"
     },
     {
       "id": "00I",
@@ -324,7 +324,7 @@
         }
       ],
       "status": "UNVERIFIED",
-      "checked": "2026-12-25"
+      "checked": "2027-01-01"
     },
     {
       "id": "00J",
@@ -355,7 +355,7 @@
         }
       ],
       "status": "UNVERIFIED",
-      "checked": "2026-12-25"
+      "checked": "2027-01-01"
     },
     {
       "id": "00K",
@@ -393,7 +393,7 @@
         }
       ],
       "status": "UNVERIFIED",
-      "checked": "2026-12-25",
+      "checked": "2027-01-01",
       "draft_control": true,
       "notes": "00K is a draft control (version 0.1, not adopted). Grades show as provisional until it is adopted."
     },
@@ -426,7 +426,7 @@
         }
       ],
       "status": "UNVERIFIED",
-      "checked": "2026-12-25",
+      "checked": "2027-01-01",
       "draft_control": true,
       "notes": [
         "00L is a draft control (version 0.1, not adopted). Grades show as provisional until it is adopted."
@@ -464,7 +464,7 @@
         }
       ],
       "status": "UNVERIFIED",
-      "checked": "2026-12-25",
+      "checked": "2027-01-01",
       "draft_control": true,
       "notes": [
         "00M is a draft control (version 0.1, not adopted). Grades show as provisional until it is adopted."
