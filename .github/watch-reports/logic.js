@@ -80,7 +80,7 @@ function newDuty(r, sources) {
   return {
     format: 'watch-duty/1', id: dutyId(r), team: TEAM, goal: GOAL, scope: 'office', target: { office: r.office },
     watches: r.office === 'us-president' ? 'US-president' : (/-sen-/.test(r.office) ? 'US-senate' : 'US-house'),
-    status: 'active', human: r.callsign, backup: null, ai: { type: r.ai, mode: 'manual' }, cadence: 'daily',
+    status: 'active', human: r.callsign, backup: null, ai: { type: r.ai, mode: 'manual' }, cadence: 'weekly',
     sources: sources && sources.length ? sources : ['https://www.congress.gov/'], report_to: 'watch/reports/', newsletter: 'on-board', voted: null
   };
 }

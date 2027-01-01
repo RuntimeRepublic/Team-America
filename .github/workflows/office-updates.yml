@@ -84,7 +84,7 @@ jobs:
             try {
               pr = (await github.rest.pulls.create({ owner, repo, head: branch, base: 'main',
                 title: `Office update: ${u.seat} ${u.label} (#${n})`,
-                body: `From office update #${n}, opened by @${issue.user.login}, verified by @${commenter} on ${today}.\n\n- Seat: ${u.seat}\n- Field: ${u.label}\n- New value: ${u.value}${u.date ? `\n- Date: ${u.date}` : ''}\n- Source: ${u.source}\n\nThe Office Holder page updates after merge and Run now.\n\nCloses #${n}` })).data;
+                body: `From office update #${n}, opened by @${issue.user.login}, verified by @${commenter} on ${today}.\n\n- Seat: ${u.seat}\n- Field: ${u.label}\n- New value: ${u.value}${u.date ? `\n- Date: ${u.date}` : ''}\n- Source: ${u.source}\n- Found by: ${u.callsign} (${(u.team || '').trim() || 'Team America'})\n\nThe Office Holder page updates after merge and Run now.\n\nCloses #${n}` })).data;
             } catch (e) {
               await say(`Verified by ${commenter}, and the change is on branch \`${branch}\`, but the bot couldn't open the pull request (${e.message}). The Human Engineer can open it from that branch.`);
             }

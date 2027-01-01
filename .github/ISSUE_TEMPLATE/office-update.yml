@@ -50,6 +50,20 @@ body:
       label: Date (candidates and events)
       description: YYYY-MM-DD. For a candidate, the date they said it. For an event, the event date.
   - type: input
+    id: callsign
+    attributes:
+      label: Your call sign
+      description: Credit goes to the member who found it. Call signs only, never your real name.
+      placeholder: Longbow
+    validations:
+      required: true
+  - type: input
+    id: team
+    attributes:
+      label: Your team
+      description: The team you found it for. Left empty, it counts for Team America.
+      placeholder: Team America
+  - type: input
     id: source
     attributes:
       label: Official source link
