@@ -85,6 +85,11 @@ jobs:
               await github.rest.repos.createOrUpdateFileContents({ owner, repo, path: L.dutyPath(r), branch,
                 message: `[Team-America] - Added - office watch ${L.dutyId(r)} (watch report #${n})`,
                 content: Buffer.from(JSON.stringify(L.newDuty(r, sources), null, 2) + '\n').toString('base64') });
+            } else if (duty.json && duty.json.cadence !== r.cadence) { // the member changed weekly/daily
+              const nd = Object.assign({}, duty.json, { cadence: r.cadence });
+              await github.rest.repos.createOrUpdateFileContents({ owner, repo, path: L.dutyPath(r), branch, sha: duty.sha,
+                message: `[Team-America] - Changed - ${L.dutyId(r)} runs ${r.cadence} (watch report #${n})`,
+                content: Buffer.from(JSON.stringify(nd, null, 2) + '\n').toString('base64') });
             }
             const old = await read(L.reportPath(r), branch);
             const rep = L.merge(old ? old.json : null, r, aiName);

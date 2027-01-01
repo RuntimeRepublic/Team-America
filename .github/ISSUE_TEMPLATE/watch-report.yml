@@ -40,6 +40,13 @@ body:
       options: [Claude, ChatGPT, Grok, Gemini, Copilot, Other]
     validations:
       required: true
+  - type: dropdown
+    id: cadence
+    attributes:
+      label: How often your robot runs
+      description: Your choice. Weekly is the standard; daily is for members who want it.
+      options: [Weekly, Daily]
+      default: 0
   - type: textarea
     id: items
     attributes:

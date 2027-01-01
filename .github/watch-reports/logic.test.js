@@ -57,3 +57,11 @@ test('you cannot verify your own report, even one filed from the website', () =>
   assert.ok(L.canVerify({ commenter: 'FAIRTaxFrank', author: 'blueprint-bot[bot]', filedFor: 'jhodges07', isMember: true }).ok);
   assert.ok(!L.canVerify({ commenter: 'stranger', author: 'x', isMember: false }).ok);
 });
+
+test('robot cadence: the member picks weekly or daily (weekly when not given)', () => {
+  const base = ['### Office ID', 'ks-04', '### Report date', '2027-01-04', '### Your call sign', 'Longbow', '### Your AI', 'Claude', '### Items', '_No response_', '### Summary', 'No change.'];
+  assert.equal(L.parseReport(base.join('\n\n')).cadence, 'weekly');
+  const d = L.parseReport(base.concat(['### How often your robot runs', 'Daily']).join('\n\n'));
+  assert.equal(d.cadence, 'daily');
+  assert.equal(L.newDuty(d, []).cadence, 'daily');
+});
