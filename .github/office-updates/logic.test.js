@@ -5,7 +5,7 @@ const L = require('./logic.js');
 
 const data = { format: 'officials/2', officials: [{ id: 'ks-04', name: 'Ron Estes', phones: [], committees: [], candidates: [], watch: [] }] };
 function body(o) {
-  const f = Object.assign({ 'Seat ID': 'ks-04', 'What to update': 'Official portrait', 'New value': 'https://bioguide.congress.gov/photo/abc.jpg', 'Date (candidates and events)': '_No response_', 'Official source link': 'https://bioguide.congress.gov/search/bio/E000298' }, o);
+  const f = Object.assign({ 'Seat ID': 'ks-04', 'What to update': 'Official portrait', 'New value': 'https://bioguide.congress.gov/photo/abc.jpg', 'Date (candidates and events)': '_No response_', 'Official source link': 'https://bioguide.congress.gov/search/bio/E000298', 'Your call sign': 'Longbow' }, o);
   return Object.keys(f).map((k) => `### ${k}\r\n\r\n${f[k]}`).join('\r\n\r\n');
 }
 const u = (o) => L.parseUpdate(body(o));
@@ -53,4 +53,13 @@ test('verify needs a different member', () => {
   assert.equal(L.canVerify({ commenter: 'a', author: 'A', isMember: true }).ok, false);
   assert.equal(L.canVerify({ commenter: 'b', author: 'a', isMember: false }).ok, false);
   assert.equal(L.canVerify({ commenter: 'b', author: 'a', isMember: true }).ok, true);
+});
+
+test('portrait credit: the finder and team are recorded', () => {
+  const data = { officials: [{ id: 'ks-sen-c3', phones: [] }] };
+  const body = ['### Seat ID', 'ks-sen-c3', '### What to update', 'Official portrait', '### New value', 'https://bioguide.congress.gov/photo/abc.jpg', '### Official source link', 'https://bioguide.congress.gov/search/bio/M000934', '### Your call sign', 'Longbow', '### Your team', '_No response_'].join('\n\n');
+  const u = L.parseUpdate(body);
+  assert.deepEqual(L.problems(u, data.officials), []);
+  assert.deepEqual(L.apply(data, u, '2027-01-01').officials[0].photo_by, { member: 'Longbow', team: 'Team America', date: '2027-01-01' });
+  assert.ok(L.problems(Object.assign({}, u, { callsign: '' }), data.officials).some((x) => /call sign/.test(x)));
 });

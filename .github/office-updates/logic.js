@@ -50,7 +50,9 @@ function parseUpdate(body) {
     key: FIELDS[label] || '',
     value: field(body, 'New value'),
     date: field(body, 'Date (candidates and events)'),
-    source: field(body, 'Official source link')
+    source: field(body, 'Official source link'),
+    callsign: field(body, 'Your call sign'),
+    team: field(body, 'Your team')
   };
 }
 
@@ -62,6 +64,8 @@ function problems(u, officials) {
   if (!u.key) p.push('Pick what to update from the list.');
   if (!u.value) p.push('New value is missing.');
   if (!hostOf(u.source)) p.push('Official source link must be an https link.');
+  if (!/^[A-Za-z0-9]{3,20}$/.test(u.callsign || '')) p.push('Your call sign: 3 to 20 letters and numbers. It is how we credit you.');
+  if ((u.team || '').length > 60) p.push('Your team: 60 characters at most.');
   const v = u.value;
   switch (u.key) {
     case 'photo':
@@ -120,6 +124,7 @@ function apply(data, u, today) {
     default:
       o[u.key] = v;
   }
+  if (u.key === 'photo') o.photo_by = { member: u.callsign, team: (u.team || '').trim() || 'Team America', date: today }; // credit the finder (James, 2027-01-01)
   o.checked = today;
   return d;
 }
