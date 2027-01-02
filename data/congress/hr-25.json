@@ -6,6 +6,135 @@
   "introduced": "2025-01-03",
   "sponsor": "Rep. Carter, Earl L. \"Buddy\" [R-GA-1]",
   "cosponsors": 14,
+  "sponsor_bioguide": "C001103",
+  "cosponsor_list": [
+    {
+      "name": "Rep. Moore, Barry [R-AL-1]",
+      "bioguide": "M001212",
+      "party": "R",
+      "state": "AL",
+      "district": "1",
+      "date": "2025-03-31",
+      "withdrawn": ""
+    },
+    {
+      "name": "Rep. Collins, Mike [R-GA-10]",
+      "bioguide": "C001129",
+      "party": "R",
+      "state": "GA",
+      "district": "10",
+      "date": "2025-02-14",
+      "withdrawn": ""
+    },
+    {
+      "name": "Rep. Harris, Mark [R-NC-8]",
+      "bioguide": "H001102",
+      "party": "R",
+      "state": "NC",
+      "district": "8",
+      "date": "2025-02-04",
+      "withdrawn": ""
+    },
+    {
+      "name": "Rep. Harris, Andy [R-MD-1]",
+      "bioguide": "H001052",
+      "party": "R",
+      "state": "MD",
+      "district": "1",
+      "date": "2025-01-07",
+      "withdrawn": ""
+    },
+    {
+      "name": "Rep. Loudermilk, Barry [R-GA-11]",
+      "bioguide": "L000583",
+      "party": "R",
+      "state": "GA",
+      "district": "11",
+      "date": "2025-01-06",
+      "withdrawn": ""
+    },
+    {
+      "name": "Rep. Biggs, Andy [R-AZ-5]",
+      "bioguide": "B001302",
+      "party": "R",
+      "state": "AZ",
+      "district": "5",
+      "date": "2025-01-03",
+      "withdrawn": ""
+    },
+    {
+      "name": "Rep. Burlison, Eric [R-MO-7]",
+      "bioguide": "B001316",
+      "party": "R",
+      "state": "MO",
+      "district": "7",
+      "date": "2025-01-03",
+      "withdrawn": ""
+    },
+    {
+      "name": "Rep. Carter, John R. [R-TX-31]",
+      "bioguide": "C001051",
+      "party": "R",
+      "state": "TX",
+      "district": "31",
+      "date": "2025-01-03",
+      "withdrawn": ""
+    },
+    {
+      "name": "Rep. Clyde, Andrew S. [R-GA-9]",
+      "bioguide": "C001116",
+      "party": "R",
+      "state": "GA",
+      "district": "9",
+      "date": "2025-01-03",
+      "withdrawn": ""
+    },
+    {
+      "name": "Rep. Davidson, Warren [R-OH-8]",
+      "bioguide": "D000626",
+      "party": "R",
+      "state": "OH",
+      "district": "8",
+      "date": "2025-01-03",
+      "withdrawn": ""
+    },
+    {
+      "name": "Rep. McCormick, Richard [R-GA-7]",
+      "bioguide": "M001218",
+      "party": "R",
+      "state": "GA",
+      "district": "6",
+      "date": "2025-01-03",
+      "withdrawn": ""
+    },
+    {
+      "name": "Rep. Perry, Scott [R-PA-10]",
+      "bioguide": "P000605",
+      "party": "R",
+      "state": "PA",
+      "district": "10",
+      "date": "2025-01-03",
+      "withdrawn": ""
+    },
+    {
+      "name": "Rep. Rutherford, John H. [R-FL-5]",
+      "bioguide": "R000609",
+      "party": "R",
+      "state": "FL",
+      "district": "5",
+      "date": "2025-01-03",
+      "withdrawn": ""
+    },
+    {
+      "name": "Rep. Strong, Dale W. [R-AL-5]",
+      "bioguide": "S001220",
+      "party": "R",
+      "state": "AL",
+      "district": "5",
+      "date": "2025-01-03",
+      "withdrawn": ""
+    }
+  ],
   "latest_action_date": "2025-01-03",
   "latest_action": "Referred to the House Committee on Ways and Means.",
   "actions": [
@@ -23,5 +152,5 @@
     }
   ],
   "link": "https://www.congress.gov/bill/119th-congress/house-bill/25",
-  "checked": "2027-01-01T23:53:05.744Z"
+  "checked": "2027-01-02T00:23:49.435Z"
 }
