@@ -94,4 +94,26 @@ function billsFile(biennium, list) {
   };
 }
 
-module.exports = { lastVersion, fileUrl, pick, str, newestBiennium, rows, billNo, bill, billsFile };
+/** One legislator, trimmed: id, name, chamber, district, party, links. Field names vary, so several are tried. */
+function legislator(r, biennium) {
+  const id = str(pick(r, ['kpid', 'KPID', 'id', 'slug']));
+  const full = str(pick(r, ['full_name', 'fullname', 'FULLNAME', 'display_name', 'name']));
+  const last = str(pick(r, ['last_name', 'lastname', 'LASTNAME'])) || (full.includes(',') ? full.split(',')[0].trim() : full.split(' ').slice(-1)[0] || '');
+  let chamber = str(pick(r, ['chamber', 'CHAMBER', 'body']));
+  if (!chamber && /^sen_/.test(id)) chamber = 'Senate';
+  if (!chamber && /^rep_/.test(id)) chamber = 'House';
+  const district = str(pick(r, ['district', 'DISTRICT', 'district_number'])).replace(/\D/g, '');
+  return {
+    id,
+    name: full,
+    last,
+    chamber: /sen/i.test(chamber) ? 'Senate' : /house|rep/i.test(chamber) ? 'House' : chamber,
+    district,
+    party: str(pick(r, ['party', 'PARTY'])),
+    email: str(pick(r, ['email', 'EMAIL'])),
+    phone: str(pick(r, ['phone', 'office_phone', 'capitol_phone', 'PHONE'])),
+    link: id ? `https://www.kslegislature.gov/li/${biennium}/members/${id}/` : '',
+  };
+}
+
+module.exports = { legislator, lastVersion, fileUrl, pick, str, newestBiennium, rows, billNo, bill, billsFile };

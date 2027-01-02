@@ -39,3 +39,14 @@ test('text and fiscal note links from the newest version', () => {
   assert.equal(b.fiscal_note_url, '');
   assert.equal(b.state, 'dead');
 });
+
+test('legislator: legacy and new shapes', () => {
+  const a = L.legislator({ KPID: 'rep_proctor_pat_1', FULLNAME: 'Pat Proctor', PARTY: 'Republican', DISTRICT: '41' }, 'b2025_26');
+  assert.equal(a.chamber, 'House');
+  assert.equal(a.last, 'Proctor');
+  assert.equal(a.district, '41');
+  assert.equal(a.link, 'https://www.kslegislature.gov/li/b2025_26/members/rep_proctor_pat_1/');
+  const b = L.legislator({ kpid: 'sen_x_1', last_name: 'Smith', full_name: 'Jo Smith', chamber: 'Senate', district: 'District 27' }, 'b2025_26');
+  assert.equal(b.chamber, 'Senate');
+  assert.equal(b.district, '27');
+});
