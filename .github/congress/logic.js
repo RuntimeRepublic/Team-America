@@ -83,4 +83,17 @@ function watched(officials) {
   return (officials || []).filter((o) => o && o.id && /^[A-Z]\d{6}$/.test(String(o.bioguide || '')));
 }
 
-module.exports = { ordinal, webUrl, label, daysAgo, recent, officeFile, watched, WEB_TYPE };
+/** H.R. 25 cosponsors, newest first: who, where, when they signed on, and whether they withdrew. */
+function cosponsorList(list) {
+  return (list || []).filter((x) => x && x.bioguideId).map((x) => ({
+    name: String(x.fullName || `${x.firstName || ''} ${x.lastName || ''}`).trim(),
+    bioguide: x.bioguideId,
+    party: x.party || '',
+    state: x.state || '',
+    district: x.district == null ? '' : String(x.district),
+    date: x.sponsorshipDate || '',
+    withdrawn: x.sponsorshipWithdrawnDate || '',
+  })).sort((a, b) => b.date.localeCompare(a.date) || a.name.localeCompare(b.name));
+}
+
+module.exports = { cosponsorList, ordinal, webUrl, label, daysAgo, recent, officeFile, watched, WEB_TYPE };

@@ -40,12 +40,14 @@ async function hr25() {
     const b = await get(`bill/${c}/hr/25`);
     if (!b || !b.bill) continue;
     const a = await get(`bill/${c}/hr/25/actions?limit=10`);
-    const cos = await get(`bill/${c}/hr/25/cosponsors?limit=1`);
+    const cos = await get(`bill/${c}/hr/25/cosponsors?limit=250`);
     return {
       format: 'congress-bill/1', bill: 'H.R. 25', congress: c,
       title: b.bill.title || '', introduced: b.bill.introducedDate || '',
       sponsor: ((b.bill.sponsors || [])[0] || {}).fullName || '',
       cosponsors: (cos && cos.pagination && cos.pagination.count) || 0,
+      sponsor_bioguide: ((b.bill.sponsors || [])[0] || {}).bioguideId || '',
+      cosponsor_list: logic.cosponsorList((cos && cos.cosponsors) || []),
       latest_action_date: (b.bill.latestAction || {}).actionDate || '',
       latest_action: (b.bill.latestAction || {}).text || '',
       actions: ((a && a.actions) || []).map((x) => ({ date: x.actionDate, text: String(x.text || '').slice(0, 300) })),
