@@ -69,7 +69,7 @@ function bill(r, biennium) {
     bill: no,
     title: str(pick(r, ['short_title', 'shorttitle', 'title'])).slice(0, 300),
     long_title: str(pick(r, ['long_title', 'longtitle'])).slice(0, 600),
-    sponsors: str(pick(r, ['sponsor_names', 'original_sponsor', 'sponsors', 'sponsor'])).slice(0, 300),
+    sponsors: str(pick(r, ['sponsor_names', 'original_sponsor', 'sponsors', 'sponsor'])).slice(0, 4000), // full list; the site shortens it
     status: str(pick(r, ['status', 'current_status', 'status_message'])).slice(0, 300) || (h[0] ? h[0].action : ''),
     last_action_date: h[0] ? h[0].date : str(pick(r, ['rev_date', 'last_action_date'])).slice(0, 10),
     history: h.slice(0, 12),
