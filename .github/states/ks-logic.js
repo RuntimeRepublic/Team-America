@@ -38,6 +38,20 @@ function billNo(r) {
   return str(pick(r, ['bill_no', 'billno', 'bill_number', 'measure'])).toUpperCase().replace(/\s+/g, '');
 }
 
+/** The newest version of a bill (the API lists them oldest first). */
+function lastVersion(r) {
+  const v = pick(r, ['versions']);
+  return Array.isArray(v) && v.length ? v[v.length - 1] : null;
+}
+
+/** Full https link for a version's document or fiscal note ("/api/v1/files/?apn=..."). */
+function fileUrl(v, which) {
+  if (!v) return '';
+  const p = which === 'document' ? str(pick(v, ['document'])) : str(pick(pick(v, ['associated_documents']) || {}, [which]));
+  if (!p) return '';
+  return p.startsWith('http') ? p : 'https://www.kslegislature.gov' + (p.startsWith('/') ? p : '/' + p);
+}
+
 /** One bill, trimmed to what a bill page and a robot need. */
 function bill(r, biennium) {
   const hist = pick(r, ['history', 'actions']) || [];
@@ -56,6 +70,9 @@ function bill(r, biennium) {
     status: str(pick(r, ['status', 'current_status', 'status_message'])).slice(0, 300) || (h[0] ? h[0].action : ''),
     last_action_date: h[0] ? h[0].date : str(pick(r, ['rev_date', 'last_action_date'])).slice(0, 10),
     history: h.slice(0, 12),
+    state: str(pick(r, ['measure_state'])),
+    text_url: fileUrl(lastVersion(r), 'document'),
+    fiscal_note_url: fileUrl(lastVersion(r), 'fiscal_note'),
     link: no ? `https://www.kslegislature.gov/li/${biennium}/measures/${no.toLowerCase()}/` : '',
   };
 }
@@ -74,4 +91,4 @@ function billsFile(biennium, list) {
   };
 }
 
-module.exports = { pick, str, newestBiennium, rows, billNo, bill, billsFile };
+module.exports = { lastVersion, fileUrl, pick, str, newestBiennium, rows, billNo, bill, billsFile };
