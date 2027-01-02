@@ -1,0 +1,76 @@
+{
+  "BILLNO": "HB2001",
+  "NAME": "HB 2001",
+  "SHORTTITLE": "Continuing the reimbursement from the taxpayer notification costs fund for printing and postage costs of county clerks through calendar year 2029.",
+  "LONGTITLE": "AN ACT concerning the taxpayer notification costs fund; continuing the reimbursement from such fund for printing and postage costs of county clerks through calendar year 2029; amending K.S.A. 2024 Supp. 79-2989 and repealing the existing section.",
+  "EFFECTIVEDATE": "This act shall take effect and be in force from and after its publication in the Kansas register.",
+  "RELATEDRS": "25rs0028",
+  "STATUS": "Dead / Failed",
+  "measure_state": "dead",
+  "ORIGINAL_SPONSOR": [
+    "Representative Fairchild",
+    "Representative Rhiley",
+    "Representative Xu"
+  ],
+  "SPONSOR_NAMES": [
+    "Representative Fairchild",
+    "Representative Rhiley",
+    "Representative Xu"
+  ],
+  "REQUESTED_BY": "",
+  "REQUESTED_FOR": "",
+  "apn": "b2025_26/year2/ready_for_publication/hb_2001/hb2001_00_0000.pdf",
+  "versions": [
+    {
+      "VERSION": "As introduced",
+      "AMENDEDSTATUS": "",
+      "FILENAME": "hb2001_00_0000.odt",
+      "RELATEDRS": "25rs0028",
+      "document": "/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2001/hb2001_00_0000.pdf",
+      "revno": "",
+      "associated_documents": {
+        "fiscal_note": "/api/v1/files/?apn=b2025_26/ds_docs_li/fisc_note_hb2001_00_0000/fisc_note_hb2001_00_0000.pdf"
+      }
+    }
+  ],
+  "committee_reports": [],
+  "amendments": [],
+  "conference_committee_reports": [],
+  "HISTORY": [
+    {
+      "action_code": "dead_com_301",
+      "chamber": "House",
+      "journal_page_number": "",
+      "occurred_datetime": "2026-05-05T10:02:52",
+      "session_date": "2026-04-10",
+      "status": "Died in Committee"
+    },
+    {
+      "action_code": "ref_rbc_310",
+      "chamber": "House",
+      "journal_page_number": "20",
+      "occurred_datetime": "2025-01-13T15:47:52",
+      "session_date": "2025-01-13",
+      "status": "Referred to House Committee on Taxation",
+      "committee_names": [
+        "Committee on Taxation"
+      ]
+    },
+    {
+      "action_code": "intro_ibc_157",
+      "chamber": "House",
+      "journal_page_number": "18",
+      "occurred_datetime": "2025-01-13T15:07:40",
+      "session_date": "2025-01-13",
+      "status": "Introduced"
+    },
+    {
+      "action_code": "intro_ibc_156",
+      "chamber": "House",
+      "journal_page_number": "",
+      "occurred_datetime": "2024-12-23T10:11:34",
+      "session_date": "2025-01-13",
+      "status": "Prefiled for Introduction on Monday, December 23, 2024"
+    }
+  ]
+}
