@@ -1,0 +1,77 @@
+'use strict';
+// Kansas Legislature official API (kslegislature.gov /api/v1/), 2027-01-01 (James: "Kansas, then California").
+// Pure helpers. The field names are read case-insensitively because the bill_status shape follows the
+// legacy "v13" API; the first run also saves one raw record (sample.json) so we can check the shape.
+
+function pick(obj, names) {
+  if (!obj || typeof obj !== 'object') return undefined;
+  const keys = Object.keys(obj);
+  for (const n of names) {
+    const k = keys.find((x) => x.toLowerCase() === n.toLowerCase());
+    if (k !== undefined && obj[k] !== null && obj[k] !== '') return obj[k];
+  }
+  return undefined;
+}
+
+function str(v) {
+  if (v === undefined || v === null) return '';
+  if (Array.isArray(v)) return v.map(str).filter(Boolean).join('; ');
+  if (typeof v === 'object') return str(pick(v, ['name', 'full_name', 'display_name', 'title', 'text']));
+  return String(v).trim();
+}
+
+/** Newest biennium slug (b2027_28 beats b2025_26) from the /biennia/ answer. */
+function newestBiennium(answer) {
+  const rows = Array.isArray(answer) ? answer : (answer && (answer.results || answer.content)) || [];
+  const slugs = rows.map((r) => (typeof r === 'string' ? r : str(pick(r, ['slug', 'biennium', 'id', 'name'])))).filter((s) => /^b\d{4}_\d{2}$/.test(s));
+  slugs.sort();
+  return slugs[slugs.length - 1] || 'b2025_26';
+}
+
+/** Rows from a paged answer (new API: results; legacy: content). */
+function rows(answer) {
+  if (Array.isArray(answer)) return answer;
+  return (answer && (answer.results || answer.content)) || [];
+}
+
+function billNo(r) {
+  return str(pick(r, ['bill_no', 'billno', 'bill_number', 'measure'])).toUpperCase().replace(/\s+/g, '');
+}
+
+/** One bill, trimmed to what a bill page and a robot need. */
+function bill(r, biennium) {
+  const hist = pick(r, ['history', 'actions']) || [];
+  const h = (Array.isArray(hist) ? hist : []).map((x) => ({
+    date: str(pick(x, ['session_date', 'date', 'action_date'])).slice(0, 10),
+    chamber: str(pick(x, ['chamber'])),
+    action: str(pick(x, ['status', 'action', 'text', 'description'])).slice(0, 300),
+  })).filter((x) => x.date || x.action);
+  h.sort((a, b) => b.date.localeCompare(a.date));
+  const no = billNo(r);
+  return {
+    bill: no,
+    title: str(pick(r, ['short_title', 'shorttitle', 'title'])).slice(0, 300),
+    long_title: str(pick(r, ['long_title', 'longtitle'])).slice(0, 600),
+    sponsors: str(pick(r, ['sponsor_names', 'original_sponsor', 'sponsors', 'sponsor'])).slice(0, 300),
+    status: str(pick(r, ['status', 'current_status', 'status_message'])).slice(0, 300) || (h[0] ? h[0].action : ''),
+    last_action_date: h[0] ? h[0].date : str(pick(r, ['rev_date', 'last_action_date'])).slice(0, 10),
+    history: h.slice(0, 12),
+    link: no ? `https://www.kslegislature.gov/li/${biennium}/measures/${no.toLowerCase()}/` : '',
+  };
+}
+
+function billsFile(biennium, list) {
+  const seen = new Map();
+  for (const b of list) if (b.bill && !seen.has(b.bill)) seen.set(b.bill, b);
+  const bills = [...seen.values()].sort((a, b) => a.bill.localeCompare(b.bill, 'en', { numeric: true }));
+  return {
+    format: 'ks-bills/1',
+    biennium,
+    count: bills.length,
+    source: 'https://www.kslegislature.gov/api/v1/ (Kansas Legislature, official)',
+    note: 'Members still read the bill: open the link for the official text, fiscal note and history.',
+    bills,
+  };
+}
+
+module.exports = { pick, str, newestBiennium, rows, billNo, bill, billsFile };

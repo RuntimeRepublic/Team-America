@@ -1,0 +1,31 @@
+'use strict';
+const assert = require('node:assert/strict');
+const test = require('node:test');
+const L = require('./ks-logic.js');
+
+test('newest biennium', () => {
+  assert.equal(L.newestBiennium({ results: [{ slug: 'b2023_24' }, { slug: 'b2027_28' }, { slug: 'b2025_26' }] }), 'b2027_28');
+  assert.equal(L.newestBiennium(['b2025_26']), 'b2025_26');
+  assert.equal(L.newestBiennium(null), 'b2025_26');
+});
+
+test('legacy v13 shape is read', () => {
+  const b = L.bill({ BILLNO: 'SB 1', SHORTTITLE: 'Tax relief', SPONSOR_NAMES: ['Committee on Taxation'], HISTORY: [
+    { session_date: '2027-01-14', chamber: 'Senate', status: 'Introduced' },
+    { session_date: '2027-01-20', chamber: 'Senate', status: 'Hearing: Tuesday' },
+  ] }, 'b2027_28');
+  assert.equal(b.bill, 'SB1');
+  assert.equal(b.title, 'Tax relief');
+  assert.equal(b.sponsors, 'Committee on Taxation');
+  assert.equal(b.last_action_date, '2027-01-20');
+  assert.equal(b.status, 'Hearing: Tuesday');
+  assert.equal(b.link, 'https://www.kslegislature.gov/li/b2027_28/measures/sb1/');
+});
+
+test('new shape, paging rows, duplicates dropped', () => {
+  assert.equal(L.rows({ results: [1, 2] }).length, 2);
+  assert.equal(L.rows({ content: [1] }).length, 1);
+  const f = L.billsFile('b2027_28', [L.bill({ bill_no: 'HB2002', short_title: 'B' }, 'b2027_28'), L.bill({ bill_no: 'HB2002', short_title: 'B2' }, 'b2027_28'), L.bill({ bill_no: 'HB2001', short_title: 'A' }, 'b2027_28')]);
+  assert.deepEqual(f.bills.map((b) => b.bill), ['HB2001', 'HB2002']);
+  assert.equal(f.count, 2);
+});
