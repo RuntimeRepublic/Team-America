@@ -43,4 +43,27 @@ async function get(p) {
   if (JSON.stringify(old) !== JSON.stringify(file)) { fs.writeFileSync(out, JSON.stringify({ ...file, checked: new Date().toISOString() }, null, 1) + '\n'); console.log(`bills.json: ${file.count} bills`); }
   else console.log('bills.json: no change');
   if (sample) fs.writeFileSync(path.join(dir, 'sample.json'), JSON.stringify(sample, null, 2) + '\n');
+
+  // Legislators (2027-01-01: every bill sponsor links to a legislator page on BlueprintLiberty.com).
+  const people = [];
+  let lsample = null;
+  let lurl = `legislators/?biennium=${bien}&limit=1000`;
+  for (let page = 0; lurl && page < 5; page++) {
+    const ans = await get(lurl);
+    if (!ans) break;
+    const rs = L.rows(ans);
+    if (!lsample && rs[0]) lsample = rs[0];
+    for (const r of rs) { const p = L.legislator(r, bien); if (p.id && p.name) people.push(p); }
+    lurl = ans.next || '';
+    await new Promise((res) => setTimeout(res, 2500));
+  }
+  if (people.length) {
+    people.sort((a, b) => a.chamber.localeCompare(b.chamber) || Number(a.district) - Number(b.district));
+    const lf = { format: 'ks-legislators/1', biennium: bien, count: people.length, source: 'https://www.kslegislature.gov/api/v1/legislators/ (Kansas Legislature, official)', legislators: people };
+    const lout = path.join(dir, 'legislators.json');
+    let lold = null; try { lold = JSON.parse(fs.readFileSync(lout, 'utf8')); delete lold.checked; } catch { /* first run */ }
+    if (JSON.stringify(lold) !== JSON.stringify(lf)) { fs.writeFileSync(lout, JSON.stringify({ ...lf, checked: new Date().toISOString() }, null, 1) + '\n'); console.log(`legislators.json: ${people.length}`); }
+    else console.log('legislators.json: no change');
+  }
+  if (lsample) fs.writeFileSync(path.join(dir, 'legislator-sample.json'), JSON.stringify(lsample, null, 2) + '\n');
 })().catch((e) => { console.error(e.message); process.exit(1); });
