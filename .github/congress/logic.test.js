@@ -43,3 +43,14 @@ test('office file shape', () => {
   assert.deepEqual(f.sponsored, []);
   assert.equal('checked' in f, false);
 });
+
+test('cosponsor list: newest first, keeps withdrawn date', () => {
+  const l = c.cosponsorList([
+    { bioguideId: 'A000001', fullName: 'Rep. A [R-TX-1]', party: 'R', state: 'TX', district: 1, sponsorshipDate: '2025-02-01' },
+    { bioguideId: 'B000002', fullName: 'Rep. B [R-GA-9]', party: 'R', state: 'GA', district: 9, sponsorshipDate: '2025-06-10', sponsorshipWithdrawnDate: '2025-07-01' },
+    { fullName: 'no id' },
+  ]);
+  assert.deepEqual(l.map((x) => x.bioguide), ['B000002', 'A000001']);
+  assert.equal(l[0].withdrawn, '2025-07-01');
+  assert.equal(l[1].district, '1');
+});
