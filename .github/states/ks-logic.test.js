@@ -32,10 +32,10 @@ test('new shape, paging rows, duplicates dropped', () => {
 
 test('text and fiscal note links from the newest version', () => {
   const b = L.bill({ BILLNO: 'HB2001', measure_state: 'dead', versions: [
-    { document: '/api/v1/files/?apn=a.pdf', associated_documents: { fiscal_note: '/api/v1/files/?apn=f1.pdf' } },
-    { document: '/api/v1/files/?apn=b.pdf', associated_documents: {} },
+    { document: '/api/v1/files/?apn=b2025_26/a.pdf', associated_documents: { fiscal_note: '/api/v1/files/?apn=b2025_26/f1.pdf' } },
+    { document: '/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2005/hb2005_00_0000.pdf', associated_documents: {} },
   ] }, 'b2025_26');
-  assert.equal(b.text_url, 'https://www.kslegislature.gov/api/v1/files/?apn=b.pdf');
+  assert.equal(b.text_url, 'https://www.kslegislature.gov/b2025_26/documents/view-leg/?apn=b2025_26/year2/ready_for_publication/hb_2005/hb2005_00_0000.pdf');
   assert.equal(b.fiscal_note_url, '');
   assert.equal(b.state, 'dead');
 });

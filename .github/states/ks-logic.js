@@ -44,11 +44,14 @@ function lastVersion(r) {
   return Array.isArray(v) && v.length ? v[v.length - 1] : null;
 }
 
-/** Full https link for a version's document or fiscal note ("/api/v1/files/?apn=..."). */
+/** Reader link for a version's document or fiscal note. The API gives "/api/v1/files/?apn=<biennium>/...";
+ *  members and AIs read the Legislature's viewer page for the same apn (James, 2027-01-01: Claude can read it). */
 function fileUrl(v, which) {
   if (!v) return '';
   const p = which === 'document' ? str(pick(v, ['document'])) : str(pick(pick(v, ['associated_documents']) || {}, [which]));
   if (!p) return '';
+  const m = p.match(/[?&]apn=((b\d{4}_\d{2})\/[^&]+)/);
+  if (m) return `https://www.kslegislature.gov/${m[2]}/documents/view-leg/?apn=${m[1]}`;
   return p.startsWith('http') ? p : 'https://www.kslegislature.gov' + (p.startsWith('/') ? p : '/' + p);
 }
 
